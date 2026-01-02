@@ -1,0 +1,31 @@
+{
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "NVDA",
+    "TSLA",
+    "BRK-B",
+    "JPM",
+    "UNH"
+  ],
+  "start_date": "2022-01-01",
+  "rebalance_frequency": "ME",
+
+  "previous_holdings_sek": {
+    "AAPL": 100000,
+    "MSFT": 100000,
+    "GOOGL": 100000,
+    "AMZN": 100000,
+    "META": 100000,
+    "NVDA": 100000,
+    "TSLA": 100000,
+    "BRK-B": 100000,
+    "JPM": 100000,
+    "UNH": 100000
+  },
+
+  "total_portfolio_value_sek": 1000000
+}

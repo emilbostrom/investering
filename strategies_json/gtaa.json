@@ -1,0 +1,41 @@
+{
+    "tickers": [
+    "4GLD.DE", 
+    "^OMX",
+    "0P0001NBFP",
+    "XEM.TO"
+  ],
+  "start_date": "2022-01-01",
+  "rebalance_frequency": "D",
+
+  "previous_holdings_sek": {
+    "4GLD.DE": 1,
+    "^OMX": 1,
+    "0P0001NBFP": 1,
+    "XEM.TO": 1
+  },
+
+  "bounds": {
+    "4GLD.DE":  { "min": 0.2, "max": 0.5 },
+    "^OMX":  { "min": 0.2, "max": 0.5 },
+    "0P0001NBFP":  { "min": 0.0, "max": 0.0 },
+    "XEM.TO":  { "min": 0.2, "max": 0.5 }
+  },
+
+  "asset_groups": {
+    "4GLD.DE": "gold",
+    "^OMX": "equity",
+    "0P0001NBFP": "equity",
+    "XEM.TO": "equity"
+  },
+
+  "group_expected_performance": {
+    "equity": 0.07,
+    "bonds": 0.02,
+    "gold": 0.07,
+    "crypto": 0.10
+  },
+
+
+  "total_portfolio_value_sek": 93000
+}
