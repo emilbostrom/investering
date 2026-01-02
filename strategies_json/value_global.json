@@ -1,0 +1,61 @@
+{
+  "tickers": [
+    "VCT.PA",
+    "MT.AS",
+    "OPM.PA",
+    "AYV.PA",
+    "7AAN.F",
+    "NAS.OL",
+    "EN.PA",
+    "DHLGY",
+    "PST.MI",
+    "REP.MC"
+  ],
+  "start_date": "2022-01-01",
+  "rebalance_frequency": "D",
+
+  "previous_holdings_sek": {
+    "VCT.PA": 1,
+    "MT.AS": 1,
+    "OPM.PA": 1,
+    "AYV.PA": 1,
+    "7AAN.F": 1,
+    "NAS.OL": 1,
+    "EN.PA": 1,
+    "DHLGY": 1,
+    "PST.MI": 1,
+    "REP.MC": 1
+  },
+
+  "bounds": {
+    "VCT.PA":  { "min": 0.05, "max": 0.2 },
+    "MT.AS":  { "min": 0.05, "max": 0.2 },
+    "OPM.PA":  { "min": 0.05, "max": 0.2 },
+    "AYV.PA":  { "min": 0.05, "max": 0.2 },
+    "7AAN.F":  { "min": 0.05, "max": 0.2 },
+    "NAS.OL":  { "min": 0.05, "max": 0.2 },
+    "EN.PA":  { "min": 0.05, "max": 0.2 },
+    "DHLGY":  { "min": 0.05, "max": 0.2 },
+    "PST.MI":  { "min": 0.05, "max": 0.2 },
+    "REP.MC":  { "min": 0.05, "max": 0.2 }
+  },
+
+  "asset_groups": {
+    "VCT.PA": "equity",
+    "MT.AS": "equity",
+    "OPM.PA": "equity",
+    "AYV.PA": "equity",
+    "7AAN.F": "equity",
+    "NAS.OL": "equity",
+    "EN.PA": "equity",
+    "DHLGY": "equity",
+    "PST.MI": "equity",
+    "REP.MC": "equity"
+  },
+
+  "group_expected_performance": {
+    "equity": 0.07
+  },
+
+  "total_portfolio_value_sek": 45930
+}

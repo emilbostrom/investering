@@ -1,0 +1,61 @@
+{
+  "tickers": [
+    "VWS.CO",
+    "BAB.L",
+    "KCR.HE",
+    "HOLN.SW",
+    "MEDI.OL",
+    "ISS.CO",
+    "GMAB.CO",
+    "GAW.L",
+    "GSK.L",
+    "NORBT.OL"
+  ],
+  "start_date": "2022-01-01",
+  "rebalance_frequency": "D",
+
+  "previous_holdings_sek": {
+    "VWS.CO": 1,
+    "BAB.L": 1,
+    "KCR.HE": 1,
+    "HOLN.SW": 1,
+    "MEDI.OL": 1,
+    "ISS.CO": 1,
+    "GMAB.CO": 1,
+    "GAW.L": 1,
+    "GSK.L": 1,
+    "NORBT.OL": 1
+  },
+
+  "bounds": {
+    "VWS.CO":  { "min": 0.05, "max": 0.2 },
+    "BAB.L":  { "min": 0.05, "max": 0.2 },
+    "KCR.HE":  { "min": 0.05, "max": 0.2 },
+    "HOLN.SW":  { "min": 0.05, "max": 0.2 },
+    "MEDI.OL":  { "min": 0.05, "max": 0.2 },
+    "ISS.CO":  { "min": 0.05, "max": 0.2 },
+    "GMAB.CO":  { "min": 0.05, "max": 0.2 },
+    "GAW.L":  { "min": 0.05, "max": 0.2 },
+    "GSK.L":  { "min": 0.05, "max": 0.2 },
+    "NORBT.OL":  { "min": 0.05, "max": 0.2 }
+  },
+
+  "asset_groups": {
+    "VWS.CO": "equity",
+    "BAB.L": "equity",
+    "KCR.HE": "equity",
+    "HOLN.SW": "equity",
+    "MEDI.OL": "equity",
+    "ISS.CO": "equity",
+    "GMAB.CO": "equity",
+    "GAW.L": "equity",
+    "GSK.L": "equity",
+    "NORBT.OL": "equity"
+  },
+
+  "group_expected_performance": {
+    "equity": 0.07
+  },
+
+  "total_portfolio_value_sek": 45930
+}

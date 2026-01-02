@@ -29,12 +29,19 @@ def calculate_weights(tickers, total_cash=0):
     return df
 
 tickers = [
-   "BITCOIN-XBT.ST",  
-    "4GLD.DE",
-    "MJMT.DE"
+    "SANION.ST",
+    "ATIC.ST",
+    "NELLY.ST",
+    "CANTA.ST",
+    "ACAST.ST",
+    "LUG.ST",
+    "CHEF.ST",
+    "BERNER-B.ST",
+    "GOMX.ST",
+    "SVIK.ST"
 ]
 
-total_cash = 75000  # Set your total investment amount here
+total_cash = 46000  # Set your total investment amount here
 
 try:
     weights_df = calculate_weights(tickers, total_cash=total_cash)
