@@ -1,60 +1,86 @@
 {
   "tickers": [
-    "SANION.ST",
     "ATIC.ST",
-    "NELLY.ST",
-    "LUG.ST",
     "BERNER-B.ST",
-    "NREST.ST",
-    "AVT-B.ST",
     "BIOA-B.ST",
+    "BYGGP.ST",
     "CLAS-B.ST",
-    "ZZ-B.ST"
+    "ERIC-B.ST",
+    "LUG.ST",
+    "NREST.ST",
+    "RVRC.ST",
+    "RUSTA.ST"
   ],
   "start_date": "2022-01-01",
   "rebalance_frequency": "D",
-
   "previous_holdings_sek": {
-    "SANION.ST": 4093,
-    "ATIC.ST": 4534,
-    "NELLY.ST": 7728,
-    "LUG.ST": 6597,
-    "BERNER-B.ST": 7536,
-    "NREST.ST": 9424,
-    "AVT-B.ST": 4734,
-    "BIOA-B.ST": 5594,
-    "CLAS-B.ST": 7590,
-    "ZZ-B.ST": 5630
+    "ATIC.ST": 3550.4,
+    "BERNER-B.ST": 5175.0,
+    "BIOA-B.ST": 5569.2,
+    "BYGGP.ST": 4602.0,
+    "CLAS-B.ST": 6787.2,
+    "ERIC-B.ST": 7906.9,
+    "LUG.ST": 4797.0,
+    "NREST.ST": 5478.0,
+    "RVRC.ST": 6884.9,
+    "RUSTA.ST": 6473.9
   },
   "bounds": {
-    "SANION.ST":  { "min": 0.05, "max": 0.2 },
-    "ATIC.ST":  { "min": 0.05, "max": 0.2 },
-    "NELLY.ST":  { "min": 0.05, "max": 0.2 },
-    "LUG.ST":  { "min": 0.05, "max": 0.2 },
-    "BERNER-B.ST":  { "min": 0.05, "max": 0.2 },
-    "NREST.ST":  { "min": 0.05, "max": 0.2 },
-    "AVT-B.ST":  { "min": 0.05, "max": 0.2 },
-    "BIOA-B.ST":  { "min": 0.05, "max": 0.2 },
-    "CLAS-B.ST":  { "min": 0.05, "max": 0.2 },
-    "ZZ-B.ST":  { "min": 0.05, "max": 0.2 }
+    "ATIC.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "BERNER-B.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "BIOA-B.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "BYGGP.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "CLAS-B.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "ERIC-B.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "LUG.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "NREST.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "RVRC.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "RUSTA.ST": {
+      "min": 0.05,
+      "max": 0.2
+    }
   },
-
   "asset_groups": {
-    "SANION.ST": "equity",
     "ATIC.ST": "equity",
-    "NELLY.ST": "equity",
-    "LUG.ST": "equity",
     "BERNER-B.ST": "equity",
-    "NREST.ST": "equity",
-    "AVT-B.ST": "equity",
     "BIOA-B.ST": "equity",
+    "BYGGP.ST": "equity",
     "CLAS-B.ST": "equity",
-    "ZZ-B.ST": "equity"
+    "ERIC-B.ST": "equity",
+    "LUG.ST": "equity",
+    "NREST.ST": "equity",
+    "RVRC.ST": "equity",
+    "RUSTA.ST": "equity"
   },
-
   "group_expected_performance": {
     "equity": 0.07
   },
-
-  "total_portfolio_value_sek": 93000
+  "total_portfolio_value_sek": 65285.27762
 }

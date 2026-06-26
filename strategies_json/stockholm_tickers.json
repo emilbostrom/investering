@@ -1,0 +1,2997 @@
+[
+  {
+    "company": "2cureX",
+    "sto_ticker": "2CUREX",
+    "yahoo_ticker": "2CUREX.ST"
+  },
+  {
+    "company": "4C Group",
+    "sto_ticker": "4C",
+    "yahoo_ticker": "4C.ST"
+  },
+  {
+    "company": "AAC Clyde Space",
+    "sto_ticker": "AAC",
+    "yahoo_ticker": "AAC.ST"
+  },
+  {
+    "company": "AAK",
+    "sto_ticker": "AAK",
+    "yahoo_ticker": "AAK.ST"
+  },
+  {
+    "company": "ABB",
+    "sto_ticker": "ABB",
+    "yahoo_ticker": "ABB.ST"
+  },
+  {
+    "company": "Absolent Air Care",
+    "sto_ticker": "ABSO",
+    "yahoo_ticker": "ABSO.ST"
+  },
+  {
+    "company": "AcadeMedia",
+    "sto_ticker": "ACAD",
+    "yahoo_ticker": "ACAD.ST"
+  },
+  {
+    "company": "Acarix",
+    "sto_ticker": "ACARIX",
+    "yahoo_ticker": "ACARIX.ST"
+  },
+  {
+    "company": "Acast",
+    "sto_ticker": "ACAST",
+    "yahoo_ticker": "ACAST.ST"
+  },
+  {
+    "company": "Acconeer",
+    "sto_ticker": "ACO",
+    "yahoo_ticker": "ACO.ST"
+  },
+  {
+    "company": "Acenta Group",
+    "sto_ticker": "ACENTA",
+    "yahoo_ticker": "ACENTA.ST"
+  },
+  {
+    "company": "AcouSort",
+    "sto_ticker": "ACOUST",
+    "yahoo_ticker": "ACOUST.ST"
+  },
+  {
+    "company": "Acroud",
+    "sto_ticker": "ACROUD",
+    "yahoo_ticker": "ACROUD.ST"
+  },
+  {
+    "company": "Actic Group",
+    "sto_ticker": "ACTIC",
+    "yahoo_ticker": "ATIC.ST"
+  },
+  {
+    "company": "Active Biotech",
+    "sto_ticker": "ACTI",
+    "yahoo_ticker": "ACTI.ST"
+  },
+  {
+    "company": "Acuvi",
+    "sto_ticker": "ACUVI",
+    "yahoo_ticker": "ACUVI.ST"
+  },
+  {
+    "company": "AddLife",
+    "sto_ticker": "ALIF.B",
+    "yahoo_ticker": "ALIF-B.ST"
+  },
+  {
+    "company": "Addnode",
+    "sto_ticker": "ANOD.B",
+    "yahoo_ticker": "ANOD-B.ST"
+  },
+  {
+    "company": "Addtech",
+    "sto_ticker": "ADDT.B",
+    "yahoo_ticker": "ADDT-B.ST"
+  },
+  {
+    "company": "Adtraction",
+    "sto_ticker": "ADTR",
+    "yahoo_ticker": "ADTR.ST"
+  },
+  {
+    "company": "Advenica",
+    "sto_ticker": "ADVE",
+    "yahoo_ticker": "ADVE.ST"
+  },
+  {
+    "company": "Africa Energy",
+    "sto_ticker": "AEC",
+    "yahoo_ticker": "AEC.ST"
+  },
+  {
+    "company": "AFRY",
+    "sto_ticker": "AFRY",
+    "yahoo_ticker": "AFRY.ST"
+  },
+  {
+    "company": "Ages Industri",
+    "sto_ticker": "AGES",
+    "yahoo_ticker": "AGES.ST"
+  },
+  {
+    "company": "Agtira",
+    "sto_ticker": "AGTIRA",
+    "yahoo_ticker": "AGTIRA.ST"
+  },
+  {
+    "company": "Aino Health",
+    "sto_ticker": "AINO",
+    "yahoo_ticker": "AINO.ST"
+  },
+  {
+    "company": "Alcadon Group",
+    "sto_ticker": "ALCA",
+    "yahoo_ticker": "ALCA.ST"
+  },
+  {
+    "company": "Alfa Laval",
+    "sto_ticker": "ALFA",
+    "yahoo_ticker": "ALFA.ST"
+  },
+  {
+    "company": "Alimak",
+    "sto_ticker": "ALIG",
+    "yahoo_ticker": "ALIG.ST"
+  },
+  {
+    "company": "Alleima",
+    "sto_ticker": "ALLEI",
+    "yahoo_ticker": "ALLEI.ST"
+  },
+  {
+    "company": "Alligator Bioscience",
+    "sto_ticker": "ATORX",
+    "yahoo_ticker": "ATORX.ST"
+  },
+  {
+    "company": "Alligo",
+    "sto_ticker": "ALLIGO.B",
+    "yahoo_ticker": "ALLIGO-B.ST"
+  },
+  {
+    "company": "AlzeCure Pharma",
+    "sto_ticker": "ALZCUR",
+    "yahoo_ticker": "ALZCUR.ST"
+  },
+  {
+    "company": "Alzinova",
+    "sto_ticker": "ALZIN",
+    "yahoo_ticker": "ALZIN.ST"
+  },
+  {
+    "company": "Ambea",
+    "sto_ticker": "AMBEA",
+    "yahoo_ticker": "AMBEA.ST"
+  },
+  {
+    "company": "Annexin",
+    "sto_ticker": "ANNX",
+    "yahoo_ticker": "ANNX.ST"
+  },
+  {
+    "company": "Anoto",
+    "sto_ticker": "ANOT",
+    "yahoo_ticker": "ANOT.ST"
+  },
+  {
+    "company": "Apotea",
+    "sto_ticker": "APOTEA",
+    "yahoo_ticker": "APOTEA.ST"
+  },
+  {
+    "company": "AQ Group",
+    "sto_ticker": "AQ",
+    "yahoo_ticker": "AQ.ST"
+  },
+  {
+    "company": "Arcoma",
+    "sto_ticker": "ARCOMA",
+    "yahoo_ticker": "ARCOMA.ST"
+  },
+  {
+    "company": "Arctic Blue Beverages",
+    "sto_ticker": "ABB2",
+    "yahoo_ticker": "ABB2.ST"
+  },
+  {
+    "company": "Arctic Minerals",
+    "sto_ticker": "ARCT",
+    "yahoo_ticker": "ARCT.ST"
+  },
+  {
+    "company": "Arctic Paper",
+    "sto_ticker": "ARCP",
+    "yahoo_ticker": "ARCP.ST"
+  },
+  {
+    "company": "Arjo",
+    "sto_ticker": "ARJO.B",
+    "yahoo_ticker": "ARJO-B.ST"
+  },
+  {
+    "company": "Arla Plast",
+    "sto_ticker": "ARLA",
+    "yahoo_ticker": "ARLA.ST"
+  },
+  {
+    "company": "Ascelia Pharma",
+    "sto_ticker": "ACE",
+    "yahoo_ticker": "ACE.ST"
+  },
+  {
+    "company": "Asker Healthcare",
+    "sto_ticker": "ASKER",
+    "yahoo_ticker": "ASKER.ST"
+  },
+  {
+    "company": "Asmodee",
+    "sto_ticker": "ASMDEE.B",
+    "yahoo_ticker": "ASMDEE-B.ST"
+  },
+  {
+    "company": "Assa Abloy",
+    "sto_ticker": "ASSA.B",
+    "yahoo_ticker": "ASSA-B.ST"
+  },
+  {
+    "company": "AstraZeneca",
+    "sto_ticker": "AZN",
+    "yahoo_ticker": "AZN.ST"
+  },
+  {
+    "company": "Atlas Copco A",
+    "sto_ticker": "ATCO.A",
+    "yahoo_ticker": "ATCO-A.ST"
+  },
+  {
+    "company": "Atlas Copco B",
+    "sto_ticker": "ATCO.B",
+    "yahoo_ticker": "ATCO-B.ST"
+  },
+  {
+    "company": "Attendo",
+    "sto_ticker": "ATT",
+    "yahoo_ticker": "ATT.ST"
+  },
+  {
+    "company": "Autoliv",
+    "sto_ticker": "ALIV.SDB",
+    "yahoo_ticker": "ALIV-SDB.ST"
+  },
+  {
+    "company": "Avensia",
+    "sto_ticker": "AVE",
+    "yahoo_ticker": "AVE.ST"
+  },
+  {
+    "company": "Avtech",
+    "sto_ticker": "AVTECH",
+    "yahoo_ticker": "AVTECH.ST"
+  },
+  {
+    "company": "Axfood",
+    "sto_ticker": "AXFO",
+    "yahoo_ticker": "AXFO.ST"
+  },
+  {
+    "company": "aXichem",
+    "sto_ticker": "AXIC.B",
+    "yahoo_ticker": "AXIC-B.ST"
+  },
+  {
+    "company": "Axolot Solutions",
+    "sto_ticker": "AXOL",
+    "yahoo_ticker": "AXOL.ST"
+  },
+  {
+    "company": "B3 Consulting",
+    "sto_ticker": "B3",
+    "yahoo_ticker": "B3.ST"
+  },
+  {
+    "company": "Bactiguard",
+    "sto_ticker": "BACTI.B",
+    "yahoo_ticker": "BACTI-B.ST"
+  },
+  {
+    "company": "Bahnhof",
+    "sto_ticker": "BAHN.B",
+    "yahoo_ticker": "BAHN-B.ST"
+  },
+  {
+    "company": "Balco Group",
+    "sto_ticker": "BALCO",
+    "yahoo_ticker": "BALCO.ST"
+  },
+  {
+    "company": "Bambuser",
+    "sto_ticker": "BAM.B",
+    "yahoo_ticker": "BAM-B.ST"
+  },
+  {
+    "company": "Bawat Water",
+    "sto_ticker": "BAWAT",
+    "yahoo_ticker": "BAWAT.ST"
+  },
+  {
+    "company": "BE Group",
+    "sto_ticker": "BELE",
+    "yahoo_ticker": "BELE.ST"
+  },
+  {
+    "company": "BeammWave",
+    "sto_ticker": "BEAMM",
+    "yahoo_ticker": "BEAMM.ST"
+  },
+  {
+    "company": "Beijer Alma",
+    "sto_ticker": "BEIA.B",
+    "yahoo_ticker": "BEIA-B.ST"
+  },
+  {
+    "company": "Beijer Ref",
+    "sto_ticker": "BEIJ.B",
+    "yahoo_ticker": "BEIJ-B.ST"
+  },
+  {
+    "company": "Bergman & Beving",
+    "sto_ticker": "BERG.B",
+    "yahoo_ticker": "BERG-B.ST"
+  },
+  {
+    "company": "Berner Industrier",
+    "sto_ticker": "BERN",
+    "yahoo_ticker": "BERNER-B.ST"
+  },
+  {
+    "company": "Betsson",
+    "sto_ticker": "BETS.B",
+    "yahoo_ticker": "BETS-B.ST"
+  },
+  {
+    "company": "Better Collective",
+    "sto_ticker": "BETCO",
+    "yahoo_ticker": "BETCO.ST"
+  },
+  {
+    "company": "BHG Group",
+    "sto_ticker": "BHG",
+    "yahoo_ticker": "BHG.ST"
+  },
+  {
+    "company": "BICO Group",
+    "sto_ticker": "BICO",
+    "yahoo_ticker": "BICO.ST"
+  },
+  {
+    "company": "Bilia",
+    "sto_ticker": "BILI.A",
+    "yahoo_ticker": "BILI-A.ST"
+  },
+  {
+    "company": "Billerud",
+    "sto_ticker": "BILL",
+    "yahoo_ticker": "BILL.ST"
+  },
+  {
+    "company": "BIMobject",
+    "sto_ticker": "BIM",
+    "yahoo_ticker": "BIM.ST"
+  },
+  {
+    "company": "Binero Group",
+    "sto_ticker": "BINERO",
+    "yahoo_ticker": "BINERO.ST"
+  },
+  {
+    "company": "BioArctic",
+    "sto_ticker": "BIOA.B",
+    "yahoo_ticker": "BIOA-B.ST"
+  },
+  {
+    "company": "Bioextrax",
+    "sto_ticker": "BIOX",
+    "yahoo_ticker": "BIOX.ST"
+  },
+  {
+    "company": "BioGaia",
+    "sto_ticker": "BIOG.B",
+    "yahoo_ticker": "BIOG-B.ST"
+  },
+  {
+    "company": "Bioinvent",
+    "sto_ticker": "BINV",
+    "yahoo_ticker": "BINV.ST"
+  },
+  {
+    "company": "Biosergen",
+    "sto_ticker": "BIOS",
+    "yahoo_ticker": "BIOS.ST"
+  },
+  {
+    "company": "Biovica",
+    "sto_ticker": "BIOVIC.B",
+    "yahoo_ticker": "BIOVIC-B.ST"
+  },
+  {
+    "company": "Björn Borg",
+    "sto_ticker": "BORG",
+    "yahoo_ticker": "BORG.ST"
+  },
+  {
+    "company": "Bokusgruppen",
+    "sto_ticker": "BOKUS",
+    "yahoo_ticker": "BOKUS.ST"
+  },
+  {
+    "company": "Boliden",
+    "sto_ticker": "BOL",
+    "yahoo_ticker": "BOL.ST"
+  },
+  {
+    "company": "BoMill",
+    "sto_ticker": "BOMILL",
+    "yahoo_ticker": "BOMILL.ST"
+  },
+  {
+    "company": "Bonesupport",
+    "sto_ticker": "BONEX",
+    "yahoo_ticker": "BONEX.ST"
+  },
+  {
+    "company": "Bong Ljungdahl",
+    "sto_ticker": "BONG",
+    "yahoo_ticker": "BONG.ST"
+  },
+  {
+    "company": "Boozt",
+    "sto_ticker": "BOOZT",
+    "yahoo_ticker": "BOOZT.ST"
+  },
+  {
+    "company": "Botnia Gold",
+    "sto_ticker": "BOTG",
+    "yahoo_ticker": "BOTG.ST"
+  },
+  {
+    "company": "Boule Diagnostics",
+    "sto_ticker": "BOUL",
+    "yahoo_ticker": "BOUL.ST"
+  },
+  {
+    "company": "BrainCool",
+    "sto_ticker": "BRAIN",
+    "yahoo_ticker": "BRAIN.ST"
+  },
+  {
+    "company": "Bravida",
+    "sto_ticker": "BRAV",
+    "yahoo_ticker": "BRAV.ST"
+  },
+  {
+    "company": "BrightBid",
+    "sto_ticker": "BRIQ",
+    "yahoo_ticker": "BRIQ.ST"
+  },
+  {
+    "company": "Brilliant Future",
+    "sto_ticker": "BRIL",
+    "yahoo_ticker": "BRIL.ST"
+  },
+  {
+    "company": "BTS Group",
+    "sto_ticker": "BTS.B",
+    "yahoo_ticker": "BTS-B.ST"
+  },
+  {
+    "company": "Bubbleroom",
+    "sto_ticker": "BROOM",
+    "yahoo_ticker": "BROOM.ST"
+  },
+  {
+    "company": "Bufab",
+    "sto_ticker": "BUFAB",
+    "yahoo_ticker": "BUFAB.ST"
+  },
+  {
+    "company": "Bulten",
+    "sto_ticker": "BULTEN",
+    "yahoo_ticker": "BULTEN.ST"
+  },
+  {
+    "company": "Byggmax",
+    "sto_ticker": "BYGM",
+    "yahoo_ticker": "BMAX.ST"
+  },
+  {
+    "company": "Byggpartner",
+    "sto_ticker": "BYGG",
+    "yahoo_ticker": "BYGGP.ST"
+  },
+  {
+    "company": "CAG Group",
+    "sto_ticker": "CAG",
+    "yahoo_ticker": "CAG.ST"
+  },
+  {
+    "company": "Camurus",
+    "sto_ticker": "CAMX",
+    "yahoo_ticker": "CAMX.ST"
+  },
+  {
+    "company": "Candles Scandinavia",
+    "sto_ticker": "CAND",
+    "yahoo_ticker": "CAND.ST"
+  },
+  {
+    "company": "Cantargia",
+    "sto_ticker": "CANTA",
+    "yahoo_ticker": "CANTA.ST"
+  },
+  {
+    "company": "Carasent",
+    "sto_ticker": "CARA",
+    "yahoo_ticker": "CARA.ST"
+  },
+  {
+    "company": "Careium",
+    "sto_ticker": "CARE",
+    "yahoo_ticker": "CARE.ST"
+  },
+  {
+    "company": "Catena Media",
+    "sto_ticker": "CTM",
+    "yahoo_ticker": "CTM.ST"
+  },
+  {
+    "company": "Cavotec",
+    "sto_ticker": "CCC",
+    "yahoo_ticker": "CCC.ST"
+  },
+  {
+    "company": "CDON",
+    "sto_ticker": "CDON",
+    "yahoo_ticker": "CDON.ST"
+  },
+  {
+    "company": "Cedergrenska",
+    "sto_ticker": "CDG",
+    "yahoo_ticker": "CDG.ST"
+  },
+  {
+    "company": "Cell Impact",
+    "sto_ticker": "CELLI",
+    "yahoo_ticker": "CELLI.ST"
+  },
+  {
+    "company": "CellaVision",
+    "sto_ticker": "CEVI",
+    "yahoo_ticker": "CEVI.ST"
+  },
+  {
+    "company": "Cereno Scientific",
+    "sto_ticker": "CS2",
+    "yahoo_ticker": "CRNO-B.ST"
+  },
+  {
+    "company": "ChargePanel",
+    "sto_ticker": "CPANEL",
+    "yahoo_ticker": "CPANEL.ST"
+  },
+  {
+    "company": "checkin.com",
+    "sto_ticker": "CHECKIN",
+    "yahoo_ticker": "CHECKIN.ST"
+  },
+  {
+    "company": "Cheffelo",
+    "sto_ticker": "CHEF",
+    "yahoo_ticker": "CHEF.ST"
+  },
+  {
+    "company": "ChemoTech",
+    "sto_ticker": "CMOTK",
+    "yahoo_ticker": "CMOTK.ST"
+  },
+  {
+    "company": "Cinclus Pharma",
+    "sto_ticker": "CINC",
+    "yahoo_ticker": "CINC.ST"
+  },
+  {
+    "company": "Cint Group",
+    "sto_ticker": "CINT",
+    "yahoo_ticker": "CINT.ST"
+  },
+  {
+    "company": "CirChem",
+    "sto_ticker": "CIRCHEM",
+    "yahoo_ticker": "CIRCHEM.ST"
+  },
+  {
+    "company": "Clas Ohlson",
+    "sto_ticker": "CLAS.B",
+    "yahoo_ticker": "CLAS-B.ST"
+  },
+  {
+    "company": "Clavister",
+    "sto_ticker": "CLAV",
+    "yahoo_ticker": "CLAV.ST"
+  },
+  {
+    "company": "Clean Motion",
+    "sto_ticker": "CLEANM",
+    "yahoo_ticker": "CLEANM.ST"
+  },
+  {
+    "company": "Clemondo",
+    "sto_ticker": "CLEM",
+    "yahoo_ticker": "CLEM.ST"
+  },
+  {
+    "company": "Climeon",
+    "sto_ticker": "CLIME.B",
+    "yahoo_ticker": "CLIME-B.ST"
+  },
+  {
+    "company": "Clinical Laserthermia",
+    "sto_ticker": "CLB.B",
+    "yahoo_ticker": "CLB-B.ST"
+  },
+  {
+    "company": "Cloetta",
+    "sto_ticker": "CLA.B",
+    "yahoo_ticker": "CLA-B.ST"
+  },
+  {
+    "company": "CodeMill",
+    "sto_ticker": "CODE",
+    "yahoo_ticker": "CODE.ST"
+  },
+  {
+    "company": "CoinShares",
+    "sto_ticker": "CS",
+    "yahoo_ticker": "CS.ST"
+  },
+  {
+    "company": "CombinedX",
+    "sto_ticker": "COMX",
+    "yahoo_ticker": "COMX.ST"
+  },
+  {
+    "company": "Compodium",
+    "sto_ticker": "COMP",
+    "yahoo_ticker": "COMP.ST"
+  },
+  {
+    "company": "Concejo B",
+    "sto_ticker": "CONCE.B",
+    "yahoo_ticker": "CONCE-B.ST"
+  },
+  {
+    "company": "Coor Service Management",
+    "sto_ticker": "COOR",
+    "yahoo_ticker": "COOR.ST"
+  },
+  {
+    "company": "Corline Biomedical",
+    "sto_ticker": "CORL",
+    "yahoo_ticker": "CORL.ST"
+  },
+  {
+    "company": "C-RAD",
+    "sto_ticker": "CRAD.B",
+    "yahoo_ticker": "CRAD-B.ST"
+  },
+  {
+    "company": "Crunchfish",
+    "sto_ticker": "CFISH",
+    "yahoo_ticker": "CFISH.ST"
+  },
+  {
+    "company": "CTEK",
+    "sto_ticker": "CTEK",
+    "yahoo_ticker": "CTEK.ST"
+  },
+  {
+    "company": "CTT Systems",
+    "sto_ticker": "CTT",
+    "yahoo_ticker": "CTT.ST"
+  },
+  {
+    "company": "Cyber Security 1",
+    "sto_ticker": "CS1",
+    "yahoo_ticker": "CS1.ST"
+  },
+  {
+    "company": "Dedicare",
+    "sto_ticker": "DEDI",
+    "yahoo_ticker": "DEDI.ST"
+  },
+  {
+    "company": "Desenio",
+    "sto_ticker": "DESEN",
+    "yahoo_ticker": "DESEN.ST"
+  },
+  {
+    "company": "DevPort",
+    "sto_ticker": "DEVP",
+    "yahoo_ticker": "DEVP.ST"
+  },
+  {
+    "company": "Devyser Diagnostics",
+    "sto_ticker": "DEVYR",
+    "yahoo_ticker": "DVYSR.ST"
+  },
+  {
+    "company": "Diamyd Medical",
+    "sto_ticker": "DIAM.B",
+    "yahoo_ticker": "DIAM-B.ST"
+  },
+  {
+    "company": "Dicot Pharma",
+    "sto_ticker": "DICOT",
+    "yahoo_ticker": "DICOT.ST"
+  },
+  {
+    "company": "DistIT",
+    "sto_ticker": "DIST",
+    "yahoo_ticker": "DIST.ST"
+  },
+  {
+    "company": "District Metals",
+    "sto_ticker": "DMEG",
+    "yahoo_ticker": "DMEG.ST"
+  },
+  {
+    "company": "Divio Technologies",
+    "sto_ticker": "DIVIO",
+    "yahoo_ticker": "DIVIO.ST"
+  },
+  {
+    "company": "Dlaboratory",
+    "sto_ticker": "DLAB",
+    "yahoo_ticker": "DLAB.ST"
+  },
+  {
+    "company": "Dometic",
+    "sto_ticker": "DOM",
+    "yahoo_ticker": "DOM.ST"
+  },
+  {
+    "company": "Done.ai",
+    "sto_ticker": "DONE",
+    "yahoo_ticker": "DONE.ST"
+  },
+  {
+    "company": "Drillcon",
+    "sto_ticker": "DRIL",
+    "yahoo_ticker": "DRIL.ST"
+  },
+  {
+    "company": "Duni",
+    "sto_ticker": "DUNI",
+    "yahoo_ticker": "DUNI.ST"
+  },
+  {
+    "company": "Duroc",
+    "sto_ticker": "DUROC.B",
+    "yahoo_ticker": "DUROC-B.ST"
+  },
+  {
+    "company": "Dustin Group",
+    "sto_ticker": "DUST",
+    "yahoo_ticker": "DUST.ST"
+  },
+  {
+    "company": "Dynavox Group",
+    "sto_ticker": "DYVOX",
+    "yahoo_ticker": "DYVOX.ST"
+  },
+  {
+    "company": "eEducation Albert",
+    "sto_ticker": "EEDU",
+    "yahoo_ticker": "EEDU.ST"
+  },
+  {
+    "company": "Effnetplattformen",
+    "sto_ticker": "EFFN.B",
+    "yahoo_ticker": "EFFN-B.ST"
+  },
+  {
+    "company": "Egetis Therapeutics",
+    "sto_ticker": "EGTX",
+    "yahoo_ticker": "EGTX.ST"
+  },
+  {
+    "company": "Elanders",
+    "sto_ticker": "ELAN.B",
+    "yahoo_ticker": "ELAN-B.ST"
+  },
+  {
+    "company": "Electrolux A",
+    "sto_ticker": "ELUX.A",
+    "yahoo_ticker": "ELUX-A.ST"
+  },
+  {
+    "company": "Electrolux B",
+    "sto_ticker": "ELUX.B",
+    "yahoo_ticker": "ELUX-B.ST"
+  },
+  {
+    "company": "Electrolux Professional B",
+    "sto_ticker": "EPRO.B",
+    "yahoo_ticker": "EPRO-B.ST"
+  },
+  {
+    "company": "Elekta",
+    "sto_ticker": "EKTA.B",
+    "yahoo_ticker": "EKTA-B.ST"
+  },
+  {
+    "company": "Elicera Therapeutics",
+    "sto_ticker": "ELICERA",
+    "yahoo_ticker": "ELICERA.ST"
+  },
+  {
+    "company": "Elon",
+    "sto_ticker": "ELON",
+    "yahoo_ticker": "ELON.ST"
+  },
+  {
+    "company": "Eltel",
+    "sto_ticker": "ELTEL",
+    "yahoo_ticker": "ELTEL.ST"
+  },
+  {
+    "company": "EMB Mission Bound",
+    "sto_ticker": "EMB",
+    "yahoo_ticker": "EMB.ST"
+  },
+  {
+    "company": "Embellence",
+    "sto_ticker": "EMBE",
+    "yahoo_ticker": "EMBE.ST"
+  },
+  {
+    "company": "Embracer",
+    "sto_ticker": "EMBRAC.B",
+    "yahoo_ticker": "EMBRAC-B.ST"
+  },
+  {
+    "company": "Enad Global 7",
+    "sto_ticker": "EG7",
+    "yahoo_ticker": "EG7.ST"
+  },
+  {
+    "company": "Enea",
+    "sto_ticker": "ENEA",
+    "yahoo_ticker": "ENEA.ST"
+  },
+  {
+    "company": "Enersize",
+    "sto_ticker": "ENERS",
+    "yahoo_ticker": "ENERS.ST"
+  },
+  {
+    "company": "Engcon",
+    "sto_ticker": "ENGCON.B",
+    "yahoo_ticker": "ENGCON-B.ST"
+  },
+  {
+    "company": "Eniro",
+    "sto_ticker": "ENRO",
+    "yahoo_ticker": "ENRO.ST"
+  },
+  {
+    "company": "Enorama Pharma",
+    "sto_ticker": "ENORA",
+    "yahoo_ticker": "ENORA.ST"
+  },
+  {
+    "company": "Envar",
+    "sto_ticker": "ENVAR",
+    "yahoo_ticker": "ENVAR.ST"
+  },
+  {
+    "company": "Enzymatica",
+    "sto_ticker": "ENZY",
+    "yahoo_ticker": "ENZY.ST"
+  },
+  {
+    "company": "Eolus",
+    "sto_ticker": "EOLU.B",
+    "yahoo_ticker": "EOLU-B.ST"
+  },
+  {
+    "company": "Ependion",
+    "sto_ticker": "EPEN",
+    "yahoo_ticker": "EPEN.ST"
+  },
+  {
+    "company": "Epiroc A",
+    "sto_ticker": "EPI.A",
+    "yahoo_ticker": "EPI-A.ST"
+  },
+  {
+    "company": "Epiroc B",
+    "sto_ticker": "EPI.B",
+    "yahoo_ticker": "EPI-B.ST"
+  },
+  {
+    "company": "Episurf Medical",
+    "sto_ticker": "ESURF.B",
+    "yahoo_ticker": "ESURF-B.ST"
+  },
+  {
+    "company": "EQL Pharma",
+    "sto_ticker": "EQL",
+    "yahoo_ticker": "EQL.ST"
+  },
+  {
+    "company": "Ericsson A",
+    "sto_ticker": "ERIC.A",
+    "yahoo_ticker": "ERIC-A.ST"
+  },
+  {
+    "company": "Ericsson B",
+    "sto_ticker": "ERIC.B",
+    "yahoo_ticker": "ERIC-B.ST"
+  },
+  {
+    "company": "ES Energy Save",
+    "sto_ticker": "ESES",
+    "yahoo_ticker": "ESES.ST"
+  },
+  {
+    "company": "Essity A",
+    "sto_ticker": "ESSITY.A",
+    "yahoo_ticker": "ESSITY-A.ST"
+  },
+  {
+    "company": "Essity B",
+    "sto_ticker": "ESSITY.B",
+    "yahoo_ticker": "ESSITY-B.ST"
+  },
+  {
+    "company": "Evolution",
+    "sto_ticker": "EVO",
+    "yahoo_ticker": "EVO.ST"
+  },
+  {
+    "company": "eWork",
+    "sto_ticker": "EWRK",
+    "yahoo_ticker": "EWRK.ST"
+  },
+  {
+    "company": "ExpreS2ion Biotech",
+    "sto_ticker": "EXPRES2",
+    "yahoo_ticker": "EXPRES2.ST"
+  },
+  {
+    "company": "Exsitec",
+    "sto_ticker": "EXSI",
+    "yahoo_ticker": "EXSI.ST"
+  },
+  {
+    "company": "Fagerhult",
+    "sto_ticker": "FAG",
+    "yahoo_ticker": "FAG.ST"
+  },
+  {
+    "company": "Fasadgruppen",
+    "sto_ticker": "FASAD",
+    "yahoo_ticker": "FG.ST"
+  },
+  {
+    "company": "Fenix Outdoor",
+    "sto_ticker": "FOI.B",
+    "yahoo_ticker": "FOI-B.ST"
+  },
+  {
+    "company": "Ferroamp",
+    "sto_ticker": "FERRO",
+    "yahoo_ticker": "FERRO.ST"
+  },
+  {
+    "company": "Ferronordic",
+    "sto_ticker": "FNM",
+    "yahoo_ticker": "FNM.ST"
+  },
+  {
+    "company": "Fingerprint Cards",
+    "sto_ticker": "FING.B",
+    "yahoo_ticker": "FING-B.ST"
+  },
+  {
+    "company": "Firefly",
+    "sto_ticker": "FIRE",
+    "yahoo_ticker": "FIRE.ST"
+  },
+  {
+    "company": "Flerie",
+    "sto_ticker": "FLERIE",
+    "yahoo_ticker": "FLERIE.ST"
+  },
+  {
+    "company": "Flexion Mobile",
+    "sto_ticker": "FLEX",
+    "yahoo_ticker": "FLEX.ST"
+  },
+  {
+    "company": "Flexqube",
+    "sto_ticker": "FLEXQ",
+    "yahoo_ticker": "FLEXQ.ST"
+  },
+  {
+    "company": "Flowscape",
+    "sto_ticker": "FLOWS",
+    "yahoo_ticker": "FLOWS.ST"
+  },
+  {
+    "company": "Fluicell",
+    "sto_ticker": "FLUI",
+    "yahoo_ticker": "FLUI.ST"
+  },
+  {
+    "company": "FluoGuide",
+    "sto_ticker": "FLUO",
+    "yahoo_ticker": "FLUO.ST"
+  },
+  {
+    "company": "FM Mattsson",
+    "sto_ticker": "FMM.B",
+    "yahoo_ticker": "FMM-B.ST"
+  },
+  {
+    "company": "Formpipe Software",
+    "sto_ticker": "FPIP",
+    "yahoo_ticker": "FPIP.ST"
+  },
+  {
+    "company": "Fractal Gaming",
+    "sto_ticker": "FRACT",
+    "yahoo_ticker": "FRACTL.ST"
+  },
+  {
+    "company": "Fragbite",
+    "sto_ticker": "FBGR",
+    "yahoo_ticker": "FBGR.ST"
+  },
+  {
+    "company": "Fram Skandinavien",
+    "sto_ticker": "FRAM",
+    "yahoo_ticker": "FRAM.ST"
+  },
+  {
+    "company": "Freemelt",
+    "sto_ticker": "FREEMELT.B",
+    "yahoo_ticker": "FREEMELT-B.ST"
+  },
+  {
+    "company": "Freja eID",
+    "sto_ticker": "FREJA",
+    "yahoo_ticker": "FREJA.ST"
+  },
+  {
+    "company": "FSport",
+    "sto_ticker": "FSPORT",
+    "yahoo_ticker": "FSPORT.ST"
+  },
+  {
+    "company": "G5 Entertainment",
+    "sto_ticker": "G5EN",
+    "yahoo_ticker": "G5EN.ST"
+  },
+  {
+    "company": "Gabather",
+    "sto_ticker": "GABA",
+    "yahoo_ticker": "GABA.ST"
+  },
+  {
+    "company": "Gaming Corps",
+    "sto_ticker": "GCOR",
+    "yahoo_ticker": "GCOR.ST"
+  },
+  {
+    "company": "Gapwaves",
+    "sto_ticker": "GAPW.B",
+    "yahoo_ticker": "GAPW-B.ST"
+  },
+  {
+    "company": "Garo",
+    "sto_ticker": "GARO",
+    "yahoo_ticker": "GARO.ST"
+  },
+  {
+    "company": "Gasporox",
+    "sto_ticker": "GPX",
+    "yahoo_ticker": "GPX.ST"
+  },
+  {
+    "company": "Generic Sweden",
+    "sto_ticker": "GENR",
+    "yahoo_ticker": "GENR.ST"
+  },
+  {
+    "company": "Genovis",
+    "sto_ticker": "GENO",
+    "yahoo_ticker": "GENO.ST"
+  },
+  {
+    "company": "Gentoo Media",
+    "sto_ticker": "GTOO",
+    "yahoo_ticker": "GTOO.ST"
+  },
+  {
+    "company": "Getinge",
+    "sto_ticker": "GETI.B",
+    "yahoo_ticker": "GETI-B.ST"
+  },
+  {
+    "company": "GiG Software",
+    "sto_ticker": "GIGSW",
+    "yahoo_ticker": "GIGSW.ST"
+  },
+  {
+    "company": "Gigasun",
+    "sto_ticker": "GIGA",
+    "yahoo_ticker": "GIGA.ST"
+  },
+  {
+    "company": "GomSpace",
+    "sto_ticker": "GOMX",
+    "yahoo_ticker": "GOMX.ST"
+  },
+  {
+    "company": "Goodbye Kansas",
+    "sto_ticker": "GBK",
+    "yahoo_ticker": "GBK.ST"
+  },
+  {
+    "company": "Gotlandsbolaget A",
+    "sto_ticker": "GOTL.A",
+    "yahoo_ticker": "GOTL-A.ST"
+  },
+  {
+    "company": "Gotlandsbolaget B",
+    "sto_ticker": "GOTL.B",
+    "yahoo_ticker": "GOTL-B.ST"
+  },
+  {
+    "company": "Grangex",
+    "sto_ticker": "GRNG2",
+    "yahoo_ticker": "GRANGX.ST"
+  },
+  {
+    "company": "Greater Than",
+    "sto_ticker": "GTG",
+    "yahoo_ticker": "GTG.ST"
+  },
+  {
+    "company": "Green Landscaping",
+    "sto_ticker": "GRLA",
+    "yahoo_ticker": "GREEN.ST"
+  },
+  {
+    "company": "Gruvaktiebolaget Viscaria",
+    "sto_ticker": "VISC",
+    "yahoo_ticker": "VISC.ST"
+  },
+  {
+    "company": "Gränges",
+    "sto_ticker": "GRNG",
+    "yahoo_ticker": "GRNG.ST"
+  },
+  {
+    "company": "Guard Therapeutics",
+    "sto_ticker": "GUARD",
+    "yahoo_ticker": "GUARD.ST"
+  },
+  {
+    "company": "Guideline Geo",
+    "sto_ticker": "GGEO",
+    "yahoo_ticker": "GGEO.ST"
+  },
+  {
+    "company": "Hansa Biopharma",
+    "sto_ticker": "HNSA",
+    "yahoo_ticker": "HNSA.ST"
+  },
+  {
+    "company": "Hanza",
+    "sto_ticker": "HANZA",
+    "yahoo_ticker": "HANZA.ST"
+  },
+  {
+    "company": "Haypp Group",
+    "sto_ticker": "HAYPP",
+    "yahoo_ticker": "HAYPP.ST"
+  },
+  {
+    "company": "Hedera",
+    "sto_ticker": "HEDR",
+    "yahoo_ticker": "HEDR.ST"
+  },
+  {
+    "company": "Heliospectra",
+    "sto_ticker": "HELIO",
+    "yahoo_ticker": "HELIO.ST"
+  },
+  {
+    "company": "Hemnet",
+    "sto_ticker": "HEM",
+    "yahoo_ticker": "HEM.ST"
+  },
+  {
+    "company": "Hennes & Mauritz",
+    "sto_ticker": "HM.B",
+    "yahoo_ticker": "HM-B.ST"
+  },
+  {
+    "company": "Hernö Gin",
+    "sto_ticker": "HERNO",
+    "yahoo_ticker": "HERNO.ST"
+  },
+  {
+    "company": "Hexagon",
+    "sto_ticker": "HEXA.B",
+    "yahoo_ticker": "HEXA-B.ST"
+  },
+  {
+    "company": "Hexatronic",
+    "sto_ticker": "HTRO",
+    "yahoo_ticker": "HTRO.ST"
+  },
+  {
+    "company": "Hexicon",
+    "sto_ticker": "HEXI",
+    "yahoo_ticker": "HEXI.ST"
+  },
+  {
+    "company": "Hexpol",
+    "sto_ticker": "HPOL.B",
+    "yahoo_ticker": "HPOL-B.ST"
+  },
+  {
+    "company": "High Coast Distillery",
+    "sto_ticker": "HCD",
+    "yahoo_ticker": "HCD.ST"
+  },
+  {
+    "company": "HMS Networks",
+    "sto_ticker": "HMS",
+    "yahoo_ticker": "HMS.ST"
+  },
+  {
+    "company": "Holmen A",
+    "sto_ticker": "HOLM.A",
+    "yahoo_ticker": "HOLM-A.ST"
+  },
+  {
+    "company": "Holmen B",
+    "sto_ticker": "HOLM.B",
+    "yahoo_ticker": "HOLM-B.ST"
+  },
+  {
+    "company": "Hotel Fast",
+    "sto_ticker": "HTFA",
+    "yahoo_ticker": "HTFA.ST"
+  },
+  {
+    "company": "Hultström",
+    "sto_ticker": "HULT",
+    "yahoo_ticker": "HULT.ST"
+  },
+  {
+    "company": "Humana",
+    "sto_ticker": "HUM",
+    "yahoo_ticker": "HUM.ST"
+  },
+  {
+    "company": "Humble Group",
+    "sto_ticker": "HUMBLE",
+    "yahoo_ticker": "HUMBLE.ST"
+  },
+  {
+    "company": "Husqvarna A",
+    "sto_ticker": "HUSQ.A",
+    "yahoo_ticker": "HUSQ-A.ST"
+  },
+  {
+    "company": "Husqvarna B",
+    "sto_ticker": "HUSQ.B",
+    "yahoo_ticker": "HUSQ-B.ST"
+  },
+  {
+    "company": "Iconovo",
+    "sto_ticker": "ICO",
+    "yahoo_ticker": "ICO.ST"
+  },
+  {
+    "company": "IDL Diagnostics",
+    "sto_ticker": "IDL",
+    "yahoo_ticker": "IDL.ST"
+  },
+  {
+    "company": "Image Systems",
+    "sto_ticker": "IS",
+    "yahoo_ticker": "IS.ST"
+  },
+  {
+    "company": "Immunovia",
+    "sto_ticker": "IMMNOV",
+    "yahoo_ticker": "IMMNOV.ST"
+  },
+  {
+    "company": "Impact Coatings",
+    "sto_ticker": "IMPC",
+    "yahoo_ticker": "IMPC.ST"
+  },
+  {
+    "company": "Implantica",
+    "sto_ticker": "IMPL.B",
+    "yahoo_ticker": "IMPL-B.ST"
+  },
+  {
+    "company": "InCoax Networks",
+    "sto_ticker": "INCOAX",
+    "yahoo_ticker": "INCOAX.ST"
+  },
+  {
+    "company": "Indutrade",
+    "sto_ticker": "INDT",
+    "yahoo_ticker": "INDT.ST"
+  },
+  {
+    "company": "Infant Bacterial",
+    "sto_ticker": "IBST",
+    "yahoo_ticker": "IBST.ST"
+  },
+  {
+    "company": "Infrea",
+    "sto_ticker": "INFREA",
+    "yahoo_ticker": "INFREA.ST"
+  },
+  {
+    "company": "Inission",
+    "sto_ticker": "INISS.B",
+    "yahoo_ticker": "INISS-B.ST"
+  },
+  {
+    "company": "Initiator Pharma",
+    "sto_ticker": "INIT",
+    "yahoo_ticker": "INIT.ST"
+  },
+  {
+    "company": "Insplorion",
+    "sto_ticker": "INSPI",
+    "yahoo_ticker": "INSPI.ST"
+  },
+  {
+    "company": "Instalco",
+    "sto_ticker": "INSTAL",
+    "yahoo_ticker": "INSTAL.ST"
+  },
+  {
+    "company": "Integrum",
+    "sto_ticker": "INTEG.B",
+    "yahoo_ticker": "INTEG-B.ST"
+  },
+  {
+    "company": "International Petroleum",
+    "sto_ticker": "IPCO",
+    "yahoo_ticker": "IPCO.ST"
+  },
+  {
+    "company": "Intervacc",
+    "sto_ticker": "IVACC",
+    "yahoo_ticker": "IVACC.ST"
+  },
+  {
+    "company": "Inwido",
+    "sto_ticker": "INWI",
+    "yahoo_ticker": "INWI.ST"
+  },
+  {
+    "company": "Invisio",
+    "sto_ticker": "IVSO",
+    "yahoo_ticker": "IVSO.ST"
+  },
+  {
+    "company": "Irisity",
+    "sto_ticker": "IRIS",
+    "yahoo_ticker": "IRIS.ST"
+  },
+  {
+    "company": "IRLAB Therapeutics",
+    "sto_ticker": "IRLAB.A",
+    "yahoo_ticker": "IRLAB-A.ST"
+  },
+  {
+    "company": "Isofol Medical",
+    "sto_ticker": "ISOFOL",
+    "yahoo_ticker": "ISOFOL.ST"
+  },
+  {
+    "company": "ITAB Shop Concept",
+    "sto_ticker": "ITAB",
+    "yahoo_ticker": "ITAB.ST"
+  },
+  {
+    "company": "I-Tech",
+    "sto_ticker": "ITECH",
+    "yahoo_ticker": "ITECH.ST"
+  },
+  {
+    "company": "iZafe",
+    "sto_ticker": "IZAFE.B",
+    "yahoo_ticker": "IZAFE-B.ST"
+  },
+  {
+    "company": "JLT Mobile",
+    "sto_ticker": "JLT",
+    "yahoo_ticker": "JLT.ST"
+  },
+  {
+    "company": "JM",
+    "sto_ticker": "JM",
+    "yahoo_ticker": "JM.ST"
+  },
+  {
+    "company": "K33",
+    "sto_ticker": "K33",
+    "yahoo_ticker": "K33.ST"
+  },
+  {
+    "company": "Kabe",
+    "sto_ticker": "KABE.B",
+    "yahoo_ticker": "KABE-B.ST"
+  },
+  {
+    "company": "Kakel Max",
+    "sto_ticker": "KAKEL",
+    "yahoo_ticker": "KAKEL.ST"
+  },
+  {
+    "company": "Kambi",
+    "sto_ticker": "KAMBI",
+    "yahoo_ticker": "KAMBI.ST"
+  },
+  {
+    "company": "Karnell Group",
+    "sto_ticker": "KARNL",
+    "yahoo_ticker": "KARNL.ST"
+  },
+  {
+    "company": "Karnov",
+    "sto_ticker": "KAR",
+    "yahoo_ticker": "KAR.ST"
+  },
+  {
+    "company": "KB Components",
+    "sto_ticker": "KBC",
+    "yahoo_ticker": "KBC.ST"
+  },
+  {
+    "company": "KebNi",
+    "sto_ticker": "KEBNI.B",
+    "yahoo_ticker": "KEBNI-B.ST"
+  },
+  {
+    "company": "Kentima",
+    "sto_ticker": "KENT",
+    "yahoo_ticker": "KENT.ST"
+  },
+  {
+    "company": "Kinda Brave",
+    "sto_ticker": "KBRAVE",
+    "yahoo_ticker": "KBRAVE.ST"
+  },
+  {
+    "company": "Kjell Group",
+    "sto_ticker": "KJELL",
+    "yahoo_ticker": "KJELL.ST"
+  },
+  {
+    "company": "Klaria Pharma",
+    "sto_ticker": "KLARIA",
+    "yahoo_ticker": "KLARIA.ST"
+  },
+  {
+    "company": "Klimator",
+    "sto_ticker": "KLIMA",
+    "yahoo_ticker": "KLIMA.ST"
+  },
+  {
+    "company": "KnowIT",
+    "sto_ticker": "KNOW",
+    "yahoo_ticker": "KNOW.ST"
+  },
+  {
+    "company": "Lagercrantz",
+    "sto_ticker": "LAGR.B",
+    "yahoo_ticker": "LAGR-B.ST"
+  },
+  {
+    "company": "Lammhults Design",
+    "sto_ticker": "LAMM.B",
+    "yahoo_ticker": "LAMM-B.ST"
+  },
+  {
+    "company": "Leading Edge Materials",
+    "sto_ticker": "LEM",
+    "yahoo_ticker": "LEM.ST"
+  },
+  {
+    "company": "Lifco",
+    "sto_ticker": "LIFCO.B",
+    "yahoo_ticker": "LIFCO-B.ST"
+  },
+  {
+    "company": "Lifeclean",
+    "sto_ticker": "LCLEAN",
+    "yahoo_ticker": "LCLEAN.ST"
+  },
+  {
+    "company": "Lime Technologies",
+    "sto_ticker": "LIME",
+    "yahoo_ticker": "LIME.ST"
+  },
+  {
+    "company": "Lindab",
+    "sto_ticker": "LIAB",
+    "yahoo_ticker": "LIAB.ST"
+  },
+  {
+    "company": "Lipigon Pharmaceuticals",
+    "sto_ticker": "LPGN",
+    "yahoo_ticker": "LPGN.ST"
+  },
+  {
+    "company": "Litium",
+    "sto_ticker": "LITI",
+    "yahoo_ticker": "LITI.ST"
+  },
+  {
+    "company": "Loomis",
+    "sto_ticker": "LOOMIS",
+    "yahoo_ticker": "LOOMIS.ST"
+  },
+  {
+    "company": "Loyal Solutions",
+    "sto_ticker": "LOYAL",
+    "yahoo_ticker": "LOYAL.ST"
+  },
+  {
+    "company": "Lucara Diamond",
+    "sto_ticker": "LUC",
+    "yahoo_ticker": "LUC.ST"
+  },
+  {
+    "company": "LumenRadio",
+    "sto_ticker": "LUMEN",
+    "yahoo_ticker": "LUMEN.ST"
+  },
+  {
+    "company": "Lundin Gold",
+    "sto_ticker": "LUG",
+    "yahoo_ticker": "LUG.ST"
+  },
+  {
+    "company": "Lundin Mining",
+    "sto_ticker": "LUMI",
+    "yahoo_ticker": "LUMI.ST"
+  },
+  {
+    "company": "Luxbright",
+    "sto_ticker": "LUXB",
+    "yahoo_ticker": "LUXB.ST"
+  },
+  {
+    "company": "Lyckegård",
+    "sto_ticker": "LYCLK",
+    "yahoo_ticker": "LYCLK.ST"
+  },
+  {
+    "company": "Lyko",
+    "sto_ticker": "LYKO.A",
+    "yahoo_ticker": "LYKO-A.ST"
+  },
+  {
+    "company": "MAG Interactive",
+    "sto_ticker": "MAGI",
+    "yahoo_ticker": "MAGI.ST"
+  },
+  {
+    "company": "Magle Chemoswed",
+    "sto_ticker": "MAGLE",
+    "yahoo_ticker": "MAGLE.ST"
+  },
+  {
+    "company": "Maha Capital",
+    "sto_ticker": "MAHA.A",
+    "yahoo_ticker": "MAHA-A.ST"
+  },
+  {
+    "company": "Malmbergs Elektriska",
+    "sto_ticker": "MALM",
+    "yahoo_ticker": "MALM.ST"
+  },
+  {
+    "company": "Mantex",
+    "sto_ticker": "MANT",
+    "yahoo_ticker": "MANT.ST"
+  },
+  {
+    "company": "Mashup Ireland",
+    "sto_ticker": "MASH",
+    "yahoo_ticker": "MASH.ST"
+  },
+  {
+    "company": "Maven Wireless",
+    "sto_ticker": "MAVEN",
+    "yahoo_ticker": "MAVEN.ST"
+  },
+  {
+    "company": "Mavshack",
+    "sto_ticker": "MAV",
+    "yahoo_ticker": "MAV.ST"
+  },
+  {
+    "company": "Maximum Entertainment",
+    "sto_ticker": "MXENT",
+    "yahoo_ticker": "MXENT.ST"
+  },
+  {
+    "company": "MedCap",
+    "sto_ticker": "MCAP",
+    "yahoo_ticker": "MCAP.ST"
+  },
+  {
+    "company": "Medicover",
+    "sto_ticker": "MCOV.B",
+    "yahoo_ticker": "MCOV-B.ST"
+  },
+  {
+    "company": "Medivir",
+    "sto_ticker": "MVIR.B",
+    "yahoo_ticker": "MVIR.ST"
+  },
+  {
+    "company": "MEKO",
+    "sto_ticker": "MEKO",
+    "yahoo_ticker": "MEKO.ST"
+  },
+  {
+    "company": "Mendus",
+    "sto_ticker": "MEND",
+    "yahoo_ticker": "MEND.ST"
+  },
+  {
+    "company": "Mentice",
+    "sto_ticker": "MNTC",
+    "yahoo_ticker": "MNTC.ST"
+  },
+  {
+    "company": "Meren Energy",
+    "sto_ticker": "MER",
+    "yahoo_ticker": "MER.ST"
+  },
+  {
+    "company": "Metacon",
+    "sto_ticker": "MCON",
+    "yahoo_ticker": "MCON.ST"
+  },
+  {
+    "company": "Micro Systemation",
+    "sto_ticker": "MSAB.B",
+    "yahoo_ticker": "MSAB-B.ST"
+  },
+  {
+    "company": "Midsona A",
+    "sto_ticker": "MID.A",
+    "yahoo_ticker": "MID-A.ST"
+  },
+  {
+    "company": "Midsona B",
+    "sto_ticker": "MID.B",
+    "yahoo_ticker": "MSON-B.ST"
+  },
+  {
+    "company": "Midsummer",
+    "sto_ticker": "MIDS",
+    "yahoo_ticker": "MIDS.ST"
+  },
+  {
+    "company": "Mildef Group",
+    "sto_ticker": "MILDEF",
+    "yahoo_ticker": "MILDEF.ST"
+  },
+  {
+    "company": "Minesto",
+    "sto_ticker": "MINEST",
+    "yahoo_ticker": "MINEST.ST"
+  },
+  {
+    "company": "Mips",
+    "sto_ticker": "MIPS",
+    "yahoo_ticker": "MIPS.ST"
+  },
+  {
+    "company": "MOBA Network",
+    "sto_ticker": "MOBA",
+    "yahoo_ticker": "MOBA.ST"
+  },
+  {
+    "company": "Moberg Pharma",
+    "sto_ticker": "MOB",
+    "yahoo_ticker": "MOB.ST"
+  },
+  {
+    "company": "Modelon",
+    "sto_ticker": "MODEL",
+    "yahoo_ticker": "MODEL.ST"
+  },
+  {
+    "company": "Modern Times Group A",
+    "sto_ticker": "MTG.A",
+    "yahoo_ticker": "MTG-A.ST"
+  },
+  {
+    "company": "Modern Times Group B",
+    "sto_ticker": "MTG.B",
+    "yahoo_ticker": "MTG-B.ST"
+  },
+  {
+    "company": "Modus Therapeutics",
+    "sto_ticker": "MODUS",
+    "yahoo_ticker": "MODUS.ST"
+  },
+  {
+    "company": "Moment Group",
+    "sto_ticker": "MOMENT.B",
+    "yahoo_ticker": "MOMENT-B.ST"
+  },
+  {
+    "company": "Momentum Group",
+    "sto_ticker": "MMGR.B",
+    "yahoo_ticker": "MMGR-B.ST"
+  },
+  {
+    "company": "Munters",
+    "sto_ticker": "MTRS",
+    "yahoo_ticker": "MTRS.ST"
+  },
+  {
+    "company": "Mycronic",
+    "sto_ticker": "MYCR",
+    "yahoo_ticker": "MYCR.ST"
+  },
+  {
+    "company": "mySafety",
+    "sto_ticker": "MYSAF",
+    "yahoo_ticker": "MYSAF.ST"
+  },
+  {
+    "company": "Nanexa",
+    "sto_ticker": "NANX",
+    "yahoo_ticker": "NANEXA.ST"
+  },
+  {
+    "company": "NanoEcho",
+    "sto_ticker": "NANEO",
+    "yahoo_ticker": "NANEO.ST"
+  },
+  {
+    "company": "Nanoform",
+    "sto_ticker": "NANOFM",
+    "yahoo_ticker": "NANOFM.ST"
+  },
+  {
+    "company": "Nanologica",
+    "sto_ticker": "NNLG",
+    "yahoo_ticker": "NNLG.ST"
+  },
+  {
+    "company": "NCAB Group",
+    "sto_ticker": "NCAB",
+    "yahoo_ticker": "NCAB.ST"
+  },
+  {
+    "company": "NCC A",
+    "sto_ticker": "NCC.A",
+    "yahoo_ticker": "NCC-A.ST"
+  },
+  {
+    "company": "NCC B",
+    "sto_ticker": "NCC.B",
+    "yahoo_ticker": "NCC-B.ST"
+  },
+  {
+    "company": "Nederman",
+    "sto_ticker": "NMAN",
+    "yahoo_ticker": "NMAN.ST"
+  },
+  {
+    "company": "Nelly Group",
+    "sto_ticker": "NELLY",
+    "yahoo_ticker": "NELLY.ST"
+  },
+  {
+    "company": "Neola Medical",
+    "sto_ticker": "NEOLA",
+    "yahoo_ticker": "NEOLA.ST"
+  },
+  {
+    "company": "Neovici Holding B",
+    "sto_ticker": "NEOV.B",
+    "yahoo_ticker": "NEOV-B.ST"
+  },
+  {
+    "company": "Nepa",
+    "sto_ticker": "NEPA",
+    "yahoo_ticker": "NEPA.ST"
+  },
+  {
+    "company": "Net Insight",
+    "sto_ticker": "NETI.B",
+    "yahoo_ticker": "NETI-B.ST"
+  },
+  {
+    "company": "Netel Holding",
+    "sto_ticker": "NETEL",
+    "yahoo_ticker": "NETEL.ST"
+  },
+  {
+    "company": "New Nordic Healthbrands",
+    "sto_ticker": "NNH",
+    "yahoo_ticker": "NNH.ST"
+  },
+  {
+    "company": "New Wave",
+    "sto_ticker": "NEWA.B",
+    "yahoo_ticker": "NEWA-B.ST"
+  },
+  {
+    "company": "Newbury Pharmaceuticals",
+    "sto_ticker": "NEWB",
+    "yahoo_ticker": "NEWB.ST"
+  },
+  {
+    "company": "Nexam Chemical",
+    "sto_ticker": "NEXAM",
+    "yahoo_ticker": "NEXAM.ST"
+  },
+  {
+    "company": "NextCell Pharma",
+    "sto_ticker": "NEXT",
+    "yahoo_ticker": "NEXT.ST"
+  },
+  {
+    "company": "NIBE Industrier",
+    "sto_ticker": "NIBE.B",
+    "yahoo_ticker": "NIBE-B.ST"
+  },
+  {
+    "company": "Nicoccino",
+    "sto_ticker": "NICC.B",
+    "yahoo_ticker": "NICC-B.ST"
+  },
+  {
+    "company": "Nilörngruppen",
+    "sto_ticker": "NIL.B",
+    "yahoo_ticker": "NIL-B.ST"
+  },
+  {
+    "company": "Nimbus",
+    "sto_ticker": "NIMBUS",
+    "yahoo_ticker": "NIMBUS.ST"
+  },
+  {
+    "company": "Nitro Games",
+    "sto_ticker": "NITRO",
+    "yahoo_ticker": "NITRO.ST"
+  },
+  {
+    "company": "Nobia",
+    "sto_ticker": "NOBI",
+    "yahoo_ticker": "NOBI.ST"
+  },
+  {
+    "company": "Nokia",
+    "sto_ticker": "NOKIA.SEK",
+    "yahoo_ticker": "NOKIA-SEK.ST"
+  },
+  {
+    "company": "Nolato",
+    "sto_ticker": "NOLA.B",
+    "yahoo_ticker": "NOLA-B.ST"
+  },
+  {
+    "company": "Nordic Flanges",
+    "sto_ticker": "NFLA",
+    "yahoo_ticker": "NFLA.ST"
+  },
+  {
+    "company": "Nordic Iron Ore",
+    "sto_ticker": "NIO",
+    "yahoo_ticker": "NIO.ST"
+  },
+  {
+    "company": "Nordic LEVEL",
+    "sto_ticker": "NIVEL",
+    "yahoo_ticker": "NIVEL.ST"
+  },
+  {
+    "company": "Nordisk Bergteknik",
+    "sto_ticker": "NORB",
+    "yahoo_ticker": "NORB.ST"
+  },
+  {
+    "company": "Norditek",
+    "sto_ticker": "NORDI",
+    "yahoo_ticker": "NORDI.ST"
+  },
+  {
+    "company": "Nordrest",
+    "sto_ticker": "NREST",
+    "yahoo_ticker": "NREST.ST"
+  },
+  {
+    "company": "Nosa Plugs",
+    "sto_ticker": "NOSA",
+    "yahoo_ticker": "NOSA.ST"
+  },
+  {
+    "company": "NOTE",
+    "sto_ticker": "NOTE",
+    "yahoo_ticker": "NOTE.ST"
+  },
+  {
+    "company": "Novakand Pharma",
+    "sto_ticker": "NOVAK",
+    "yahoo_ticker": "NOVAK.ST"
+  },
+  {
+    "company": "Novotek",
+    "sto_ticker": "NOVOT",
+    "yahoo_ticker": "NOVOT.ST"
+  },
+  {
+    "company": "NYAB",
+    "sto_ticker": "NYAB",
+    "yahoo_ticker": "NYAB.ST"
+  },
+  {
+    "company": "Observit",
+    "sto_ticker": "OBS",
+    "yahoo_ticker": "OBS.ST"
+  },
+  {
+    "company": "OEM International",
+    "sto_ticker": "OEM.B",
+    "yahoo_ticker": "OEM-B.ST"
+  },
+  {
+    "company": "Ogunsen",
+    "sto_ticker": "OGN",
+    "yahoo_ticker": "OGN.ST"
+  },
+  {
+    "company": "Oncopeptides",
+    "sto_ticker": "ONCO",
+    "yahoo_ticker": "ONCO.ST"
+  },
+  {
+    "company": "OncoZenge",
+    "sto_ticker": "ONCOZ",
+    "yahoo_ticker": "ONCOZ.ST"
+  },
+  {
+    "company": "Oneflow",
+    "sto_ticker": "ONE",
+    "yahoo_ticker": "ONE.ST"
+  },
+  {
+    "company": "Online Brands Nordic",
+    "sto_ticker": "ONLI",
+    "yahoo_ticker": "ONLI.ST"
+  },
+  {
+    "company": "OODA AI",
+    "sto_ticker": "OODA",
+    "yahoo_ticker": "OODA.ST"
+  },
+  {
+    "company": "Opter",
+    "sto_ticker": "OPTER",
+    "yahoo_ticker": "OPTER.ST"
+  },
+  {
+    "company": "OptiCept Technologies",
+    "sto_ticker": "OPTI",
+    "yahoo_ticker": "OPTI.ST"
+  },
+  {
+    "company": "Orexo",
+    "sto_ticker": "ORX",
+    "yahoo_ticker": "ORX.ST"
+  },
+  {
+    "company": "OrganoClick",
+    "sto_ticker": "ORGC",
+    "yahoo_ticker": "ORGC.ST"
+  },
+  {
+    "company": "Orrön Energy",
+    "sto_ticker": "ORRON",
+    "yahoo_ticker": "ORRON.ST"
+  },
+  {
+    "company": "Ortelius International",
+    "sto_ticker": "ORTEL",
+    "yahoo_ticker": "ORTEL.ST"
+  },
+  {
+    "company": "Ortivus A",
+    "sto_ticker": "ORTO.A",
+    "yahoo_ticker": "ORTO-A.ST"
+  },
+  {
+    "company": "Ortivus B",
+    "sto_ticker": "ORTO.B",
+    "yahoo_ticker": "ORTO-B.ST"
+  },
+  {
+    "company": "Ortoma",
+    "sto_ticker": "ORT",
+    "yahoo_ticker": "ORT.ST"
+  },
+  {
+    "company": "OssDsign",
+    "sto_ticker": "OSSD",
+    "yahoo_ticker": "OSSD.ST"
+  },
+  {
+    "company": "Ovzon",
+    "sto_ticker": "OVZON",
+    "yahoo_ticker": "OVZON.ST"
+  },
+  {
+    "company": "OXE Marine",
+    "sto_ticker": "OXE",
+    "yahoo_ticker": "OXE.ST"
+  },
+  {
+    "company": "Paradox Interactive",
+    "sto_ticker": "PDX",
+    "yahoo_ticker": "PDX.ST"
+  },
+  {
+    "company": "Paxman",
+    "sto_ticker": "PAX",
+    "yahoo_ticker": "PAX.ST"
+  },
+  {
+    "company": "Peab",
+    "sto_ticker": "PEAB.B",
+    "yahoo_ticker": "PEAB-B.ST"
+  },
+  {
+    "company": "Perpetua Medical",
+    "sto_ticker": "PERP",
+    "yahoo_ticker": "PERP.ST"
+  },
+  {
+    "company": "Physitrack",
+    "sto_ticker": "PHYS",
+    "yahoo_ticker": "PHYS.ST"
+  },
+  {
+    "company": "Pierce Group",
+    "sto_ticker": "PIERCE",
+    "yahoo_ticker": "PIERCE.ST"
+  },
+  {
+    "company": "Pila Pharma",
+    "sto_ticker": "PILA",
+    "yahoo_ticker": "PILA.ST"
+  },
+  {
+    "company": "PION Group",
+    "sto_ticker": "PION",
+    "yahoo_ticker": "PION.ST"
+  },
+  {
+    "company": "Polygiene",
+    "sto_ticker": "POLY",
+    "yahoo_ticker": "POLY.ST"
+  },
+  {
+    "company": "PowerCell",
+    "sto_ticker": "PCELL",
+    "yahoo_ticker": "PCELL.ST"
+  },
+  {
+    "company": "Precio Fishbone",
+    "sto_ticker": "PREC",
+    "yahoo_ticker": "PREC.ST"
+  },
+  {
+    "company": "Precise Biometrics",
+    "sto_ticker": "PREC.B",
+    "yahoo_ticker": "PREC-B.ST"
+  },
+  {
+    "company": "Precomp Solutions",
+    "sto_ticker": "PRCO",
+    "yahoo_ticker": "PRCO.ST"
+  },
+  {
+    "company": "Premium Snacks",
+    "sto_ticker": "PSNX",
+    "yahoo_ticker": "PSNX.ST"
+  },
+  {
+    "company": "Prevas",
+    "sto_ticker": "PREV.B",
+    "yahoo_ticker": "PREV-B.ST"
+  },
+  {
+    "company": "Pricer",
+    "sto_ticker": "PRIC.B",
+    "yahoo_ticker": "PRIC-B.ST"
+  },
+  {
+    "company": "Proact IT",
+    "sto_ticker": "PACT",
+    "yahoo_ticker": "PACT.ST"
+  },
+  {
+    "company": "ProfilGruppen",
+    "sto_ticker": "PROF.B",
+    "yahoo_ticker": "PROF-B.ST"
+  },
+  {
+    "company": "Profoto",
+    "sto_ticker": "FOTO.B",
+    "yahoo_ticker": "FOTO-B.ST"
+  },
+  {
+    "company": "Promimic",
+    "sto_ticker": "PROMI",
+    "yahoo_ticker": "PROMI.ST"
+  },
+  {
+    "company": "Prostatype Genomics",
+    "sto_ticker": "PROGEN",
+    "yahoo_ticker": "PROGEN.ST"
+  },
+  {
+    "company": "Qben Infra",
+    "sto_ticker": "QBEN",
+    "yahoo_ticker": "QBEN.ST"
+  },
+  {
+    "company": "Qiiwi Games",
+    "sto_ticker": "QIIWI",
+    "yahoo_ticker": "QIIWI.ST"
+  },
+  {
+    "company": "QleanAir",
+    "sto_ticker": "QAIR",
+    "yahoo_ticker": "QAIR.ST"
+  },
+  {
+    "company": "QLife",
+    "sto_ticker": "QLIF",
+    "yahoo_ticker": "QLIF.ST"
+  },
+  {
+    "company": "Q-Linea",
+    "sto_ticker": "QLIN",
+    "yahoo_ticker": "QLIN.ST"
+  },
+  {
+    "company": "Qlucore",
+    "sto_ticker": "QLCO",
+    "yahoo_ticker": "QLCO.ST"
+  },
+  {
+    "company": "Qualisys",
+    "sto_ticker": "QUALI",
+    "yahoo_ticker": "QUALI.ST"
+  },
+  {
+    "company": "Railcare",
+    "sto_ticker": "RAIL",
+    "yahoo_ticker": "RAIL.ST"
+  },
+  {
+    "company": "Raketech",
+    "sto_ticker": "RAKE",
+    "yahoo_ticker": "RAKE.ST"
+  },
+  {
+    "company": "Ranplan",
+    "sto_ticker": "RANP",
+    "yahoo_ticker": "RANP.ST"
+  },
+  {
+    "company": "RaySearch Laboratories",
+    "sto_ticker": "RAY.B",
+    "yahoo_ticker": "RAY-B.ST"
+  },
+  {
+    "company": "Realfiction",
+    "sto_ticker": "REFIC",
+    "yahoo_ticker": "REFIC.ST"
+  },
+  {
+    "company": "Refine Group",
+    "sto_ticker": "RFINE",
+    "yahoo_ticker": "RFINE.ST"
+  },
+  {
+    "company": "Rejlers",
+    "sto_ticker": "REJL.B",
+    "yahoo_ticker": "REJL-B.ST"
+  },
+  {
+    "company": "Revolutionrace",
+    "sto_ticker": "RVRC",
+    "yahoo_ticker": "RVRC.ST"
+  },
+  {
+    "company": "Rottneros",
+    "sto_ticker": "RROS",
+    "yahoo_ticker": "RROS.ST"
+  },
+  {
+    "company": "RugVista",
+    "sto_ticker": "RUG",
+    "yahoo_ticker": "RUG.ST"
+  },
+  {
+    "company": "Rusta",
+    "sto_ticker": "RUSTA",
+    "yahoo_ticker": "RUSTA.ST"
+  },
+  {
+    "company": "S2Medical",
+    "sto_ticker": "S2MED",
+    "yahoo_ticker": "S2MED.ST"
+  },
+  {
+    "company": "Saab",
+    "sto_ticker": "SAAB.B",
+    "yahoo_ticker": "SAAB-B.ST"
+  },
+  {
+    "company": "Safello Group",
+    "sto_ticker": "SAFELLO",
+    "yahoo_ticker": "SAFELLO.ST"
+  },
+  {
+    "company": "Safeture",
+    "sto_ticker": "SFTR",
+    "yahoo_ticker": "SFTR.ST"
+  },
+  {
+    "company": "SaltX Technology",
+    "sto_ticker": "SALT.B",
+    "yahoo_ticker": "SALT-B.ST"
+  },
+  {
+    "company": "Sandvik",
+    "sto_ticker": "SAND",
+    "yahoo_ticker": "SAND.ST"
+  },
+  {
+    "company": "Saniona",
+    "sto_ticker": "SANION",
+    "yahoo_ticker": "SANION.ST"
+  },
+  {
+    "company": "Saxlund",
+    "sto_ticker": "SAXG",
+    "yahoo_ticker": "SAXG.ST"
+  },
+  {
+    "company": "SCA A",
+    "sto_ticker": "SCA.A",
+    "yahoo_ticker": "SCA-A.ST"
+  },
+  {
+    "company": "SCA B",
+    "sto_ticker": "SCA.B",
+    "yahoo_ticker": "SCA-B.ST"
+  },
+  {
+    "company": "ScandBook",
+    "sto_ticker": "SCAB",
+    "yahoo_ticker": "SCAB.ST"
+  },
+  {
+    "company": "Scandi Standard",
+    "sto_ticker": "SCST",
+    "yahoo_ticker": "SCST.ST"
+  },
+  {
+    "company": "Scandic Hotels",
+    "sto_ticker": "SHOT",
+    "yahoo_ticker": "SHOT.ST"
+  },
+  {
+    "company": "ScandiDos",
+    "sto_ticker": "SDOS",
+    "yahoo_ticker": "SDOS.ST"
+  },
+  {
+    "company": "Scandinavian Enviro",
+    "sto_ticker": "SENS",
+    "yahoo_ticker": "SENS.ST"
+  },
+  {
+    "company": "Scandinavian Real Heart",
+    "sto_ticker": "SRH",
+    "yahoo_ticker": "SRH.ST"
+  },
+  {
+    "company": "Scibase",
+    "sto_ticker": "SCIB",
+    "yahoo_ticker": "SCIB.ST"
+  },
+  {
+    "company": "Scout Gaming",
+    "sto_ticker": "SCOUT",
+    "yahoo_ticker": "SCOUT.ST"
+  },
+  {
+    "company": "Sdiptech",
+    "sto_ticker": "SDIP.B",
+    "yahoo_ticker": "SDIP-B.ST"
+  },
+  {
+    "company": "SeaTwirl",
+    "sto_ticker": "STW",
+    "yahoo_ticker": "STW.ST"
+  },
+  {
+    "company": "Sectra",
+    "sto_ticker": "SECT.B",
+    "yahoo_ticker": "SECT-B.ST"
+  },
+  {
+    "company": "Securitas",
+    "sto_ticker": "SECU.B",
+    "yahoo_ticker": "SECU-B.ST"
+  },
+  {
+    "company": "Sedana Medical",
+    "sto_ticker": "SEDA",
+    "yahoo_ticker": "SEDA.ST"
+  },
+  {
+    "company": "Sensys Gatso",
+    "sto_ticker": "SGT.B",
+    "yahoo_ticker": "SGT-B.ST"
+  },
+  {
+    "company": "SenzaGen",
+    "sto_ticker": "SENZA",
+    "yahoo_ticker": "SENZA.ST"
+  },
+  {
+    "company": "Senzime",
+    "sto_ticker": "SEZI",
+    "yahoo_ticker": "SEZI.ST"
+  },
+  {
+    "company": "Serstech",
+    "sto_ticker": "SERT",
+    "yahoo_ticker": "SERT.ST"
+  },
+  {
+    "company": "ShaMaran",
+    "sto_ticker": "SNM",
+    "yahoo_ticker": "SNM.ST"
+  },
+  {
+    "company": "Sibek",
+    "sto_ticker": "SIBEK",
+    "yahoo_ticker": "SIBEK.ST"
+  },
+  {
+    "company": "Siljansvik",
+    "sto_ticker": "SILJAN",
+    "yahoo_ticker": "SILJAN.ST"
+  },
+  {
+    "company": "Simris Alg",
+    "sto_ticker": "SIMRIS",
+    "yahoo_ticker": "SIMRIS.ST"
+  },
+  {
+    "company": "Sinch",
+    "sto_ticker": "SINCH",
+    "yahoo_ticker": "SINCH.ST"
+  },
+  {
+    "company": "SinterCast",
+    "sto_ticker": "SINT",
+    "yahoo_ticker": "SINT.ST"
+  },
+  {
+    "company": "Sivers Semiconductors",
+    "sto_ticker": "SIVE",
+    "yahoo_ticker": "SIVE.ST"
+  },
+  {
+    "company": "Skanska",
+    "sto_ticker": "SKA.B",
+    "yahoo_ticker": "SKA-B.ST"
+  },
+  {
+    "company": "SKF A",
+    "sto_ticker": "SKF.A",
+    "yahoo_ticker": "SKF-A.ST"
+  },
+  {
+    "company": "SKF B",
+    "sto_ticker": "SKF.B",
+    "yahoo_ticker": "SKF-B.ST"
+  },
+  {
+    "company": "SkiStar",
+    "sto_ticker": "SKIS.B",
+    "yahoo_ticker": "SKIS-B.ST"
+  },
+  {
+    "company": "Skolon",
+    "sto_ticker": "SKOL",
+    "yahoo_ticker": "SKOL.ST"
+  },
+  {
+    "company": "Skåne-möllan",
+    "sto_ticker": "SKMOL",
+    "yahoo_ticker": "SKMOL.ST"
+  },
+  {
+    "company": "Sleep Cycle",
+    "sto_ticker": "SLCYC",
+    "yahoo_ticker": "SLCYC.ST"
+  },
+  {
+    "company": "Smart Eye",
+    "sto_ticker": "SEYE",
+    "yahoo_ticker": "SEYE.ST"
+  },
+  {
+    "company": "Softronic",
+    "sto_ticker": "SOFT.B",
+    "yahoo_ticker": "SOFT-B.ST"
+  },
+  {
+    "company": "SolTech Energy",
+    "sto_ticker": "SOLT",
+    "yahoo_ticker": "SOLT.ST"
+  },
+  {
+    "company": "Sonetel",
+    "sto_ticker": "SONE",
+    "yahoo_ticker": "SONE.ST"
+  },
+  {
+    "company": "Spago Nanomedical",
+    "sto_ticker": "SPAGO",
+    "yahoo_ticker": "SPAGO.ST"
+  },
+  {
+    "company": "SpectraCure",
+    "sto_ticker": "SPEC",
+    "yahoo_ticker": "SPEC.ST"
+  },
+  {
+    "company": "SpectrumOne",
+    "sto_ticker": "SPEC1",
+    "yahoo_ticker": "SPEC1.ST"
+  },
+  {
+    "company": "Spotr Group",
+    "sto_ticker": "SPOTR",
+    "yahoo_ticker": "SPOTR.ST"
+  },
+  {
+    "company": "Sprint Bioscience",
+    "sto_ticker": "SPRINT",
+    "yahoo_ticker": "SPRINT.ST"
+  },
+  {
+    "company": "SSAB A",
+    "sto_ticker": "SSAB.A",
+    "yahoo_ticker": "SSAB-A.ST"
+  },
+  {
+    "company": "SSAB B",
+    "sto_ticker": "SSAB.B",
+    "yahoo_ticker": "SSAB-B.ST"
+  },
+  {
+    "company": "Starbreeze A",
+    "sto_ticker": "STAR.A",
+    "yahoo_ticker": "STAR-A.ST"
+  },
+  {
+    "company": "Starbreeze B",
+    "sto_ticker": "STAR.B",
+    "yahoo_ticker": "STAR-B.ST"
+  },
+  {
+    "company": "Stayble Therapeutics",
+    "sto_ticker": "STAYBL",
+    "yahoo_ticker": "STAYBL.ST"
+  },
+  {
+    "company": "Stille",
+    "sto_ticker": "STIL",
+    "yahoo_ticker": "STIL.ST"
+  },
+  {
+    "company": "Stillfront",
+    "sto_ticker": "SF",
+    "yahoo_ticker": "SF.ST"
+  },
+  {
+    "company": "Stora Enso A",
+    "sto_ticker": "STE.A",
+    "yahoo_ticker": "STE-A.ST"
+  },
+  {
+    "company": "Stora Enso R",
+    "sto_ticker": "STE.R",
+    "yahoo_ticker": "STE-R.ST"
+  },
+  {
+    "company": "Storytel",
+    "sto_ticker": "STORY.B",
+    "yahoo_ticker": "STORY-B.ST"
+  },
+  {
+    "company": "Studsvik",
+    "sto_ticker": "SVIK",
+    "yahoo_ticker": "SVIK.ST"
+  },
+  {
+    "company": "Subgen AI",
+    "sto_ticker": "SUBGEN",
+    "yahoo_ticker": "SUBGEN.ST"
+  },
+  {
+    "company": "Summa Defence",
+    "sto_ticker": "SUMMA",
+    "yahoo_ticker": "SUMMA.ST"
+  },
+  {
+    "company": "Surgical Science",
+    "sto_ticker": "SUS",
+    "yahoo_ticker": "SUS.ST"
+  },
+  {
+    "company": "Sweco A",
+    "sto_ticker": "SWEC.A",
+    "yahoo_ticker": "SWEC-A.ST"
+  },
+  {
+    "company": "Sweco B",
+    "sto_ticker": "SWEC.B",
+    "yahoo_ticker": "SWEC-B.ST"
+  },
+  {
+    "company": "Svedbergs Group",
+    "sto_ticker": "SVED.B",
+    "yahoo_ticker": "SVED-B.ST"
+  },
+  {
+    "company": "Sweden BuyersClub",
+    "sto_ticker": "SWBC",
+    "yahoo_ticker": "SWBC.ST"
+  },
+  {
+    "company": "Swedencare",
+    "sto_ticker": "SWED.B",
+    "yahoo_ticker": "SWED-B.ST"
+  },
+  {
+    "company": "Swedish Orphan Biovitrum",
+    "sto_ticker": "SOBI",
+    "yahoo_ticker": "SOBI.ST"
+  },
+  {
+    "company": "Svenska Aerogel",
+    "sto_ticker": "AERO",
+    "yahoo_ticker": "AERO.ST"
+  },
+  {
+    "company": "SynAct Pharma",
+    "sto_ticker": "SYNACT",
+    "yahoo_ticker": "SYNACT.ST"
+  },
+  {
+    "company": "Synsam",
+    "sto_ticker": "SYNSAM",
+    "yahoo_ticker": "SYNSAM.ST"
+  },
+  {
+    "company": "Systemair",
+    "sto_ticker": "SYSR",
+    "yahoo_ticker": "SYSR.ST"
+  },
+  {
+    "company": "Söder Sportfiske",
+    "sto_ticker": "SODER",
+    "yahoo_ticker": "SODER.ST"
+  },
+  {
+    "company": "TagMaster",
+    "sto_ticker": "TAGM.B",
+    "yahoo_ticker": "TAGM-B.ST"
+  },
+  {
+    "company": "Talkpool",
+    "sto_ticker": "TLPO",
+    "yahoo_ticker": "TLPO.ST"
+  },
+  {
+    "company": "Tele2 A",
+    "sto_ticker": "TEL2.A",
+    "yahoo_ticker": "TEL2-A.ST"
+  },
+  {
+    "company": "Tele2 B",
+    "sto_ticker": "TEL2.B",
+    "yahoo_ticker": "TEL2-B.ST"
+  },
+  {
+    "company": "Telia Company",
+    "sto_ticker": "TELIA",
+    "yahoo_ticker": "TELIA.ST"
+  },
+  {
+    "company": "Tellusgruppen",
+    "sto_ticker": "TELLUS",
+    "yahoo_ticker": "TELLUS.ST"
+  },
+  {
+    "company": "Tempest Security",
+    "sto_ticker": "TSEC.B",
+    "yahoo_ticker": "TSEC-B.ST"
+  },
+  {
+    "company": "Teneo AI",
+    "sto_ticker": "TENEO",
+    "yahoo_ticker": "TENEO.ST"
+  },
+  {
+    "company": "Teqnion",
+    "sto_ticker": "TEQ",
+    "yahoo_ticker": "TEQ.ST"
+  },
+  {
+    "company": "TerraNet",
+    "sto_ticker": "TERRNT.B",
+    "yahoo_ticker": "TERRNT-B.ST"
+  },
+  {
+    "company": "Thule",
+    "sto_ticker": "THULE",
+    "yahoo_ticker": "THULE.ST"
+  },
+  {
+    "company": "TietoEVRY",
+    "sto_ticker": "TIETOS",
+    "yahoo_ticker": "TIETOS.ST"
+  },
+  {
+    "company": "Tobii",
+    "sto_ticker": "TOBII",
+    "yahoo_ticker": "TOBII.ST"
+  },
+  {
+    "company": "Tourn",
+    "sto_ticker": "TOURN",
+    "yahoo_ticker": "TOURN.ST"
+  },
+  {
+    "company": "TradeDoubler",
+    "sto_ticker": "TRAD",
+    "yahoo_ticker": "TRAD.ST"
+  },
+  {
+    "company": "Transtema",
+    "sto_ticker": "TRAN",
+    "yahoo_ticker": "TRAN.ST"
+  },
+  {
+    "company": "Traton",
+    "sto_ticker": "8TRA",
+    "yahoo_ticker": "8TRA.ST"
+  },
+  {
+    "company": "Trelleborg",
+    "sto_ticker": "TREL.B",
+    "yahoo_ticker": "TREL-B.ST"
+  },
+  {
+    "company": "Tribox Group",
+    "sto_ticker": "TRIBOX",
+    "yahoo_ticker": "TRIBOX.ST"
+  },
+  {
+    "company": "Troax Group",
+    "sto_ticker": "TROAX",
+    "yahoo_ticker": "TROAX.ST"
+  },
+  {
+    "company": "Truecaller",
+    "sto_ticker": "TRUE.B",
+    "yahoo_ticker": "TRUE-B.ST"
+  },
+  {
+    "company": "Unibap Space Solutions",
+    "sto_ticker": "UNIBAP",
+    "yahoo_ticker": "UNIBAP.ST"
+  },
+  {
+    "company": "Unlimited Travel Group",
+    "sto_ticker": "UTG",
+    "yahoo_ticker": "UTG.ST"
+  },
+  {
+    "company": "Upsales",
+    "sto_ticker": "UPS.B",
+    "yahoo_ticker": "UPS-B.ST"
+  },
+  {
+    "company": "USWE Sports",
+    "sto_ticker": "USWE",
+    "yahoo_ticker": "USWE.ST"
+  },
+  {
+    "company": "W5 Solutions",
+    "sto_ticker": "W5",
+    "yahoo_ticker": "W5.ST"
+  },
+  {
+    "company": "Wall to Wall",
+    "sto_ticker": "WTW",
+    "yahoo_ticker": "WTW.ST"
+  },
+  {
+    "company": "Waystream",
+    "sto_ticker": "WAYS",
+    "yahoo_ticker": "WAYS.ST"
+  },
+  {
+    "company": "VBG Group",
+    "sto_ticker": "VBG.B",
+    "yahoo_ticker": "VBG-B.ST"
+  },
+  {
+    "company": "Vertiseit",
+    "sto_ticker": "VERT",
+    "yahoo_ticker": "VERT.ST"
+  },
+  {
+    "company": "Verve Group",
+    "sto_ticker": "VERVE",
+    "yahoo_ticker": "VER.ST"
+  },
+  {
+    "company": "Westpay",
+    "sto_ticker": "WPAY",
+    "yahoo_ticker": "WPAY.ST"
+  },
+  {
+    "company": "White Pearl Technology",
+    "sto_ticker": "WHITE",
+    "yahoo_ticker": "WHITE.ST"
+  },
+  {
+    "company": "Viaplay A",
+    "sto_ticker": "VPLAY.A",
+    "yahoo_ticker": "VPLAY-A.ST"
+  },
+  {
+    "company": "Viaplay B",
+    "sto_ticker": "VPLAY.B",
+    "yahoo_ticker": "VPLAY-B.ST"
+  },
+  {
+    "company": "Vicore Pharma",
+    "sto_ticker": "VICO",
+    "yahoo_ticker": "VICO.ST"
+  },
+  {
+    "company": "Viking Supply",
+    "sto_ticker": "VSUP",
+    "yahoo_ticker": "VSUP.ST"
+  },
+  {
+    "company": "Vimab Group",
+    "sto_ticker": "VIMAB",
+    "yahoo_ticker": "VIMAB.ST"
+  },
+  {
+    "company": "Vimian Group",
+    "sto_ticker": "VIMIAN",
+    "yahoo_ticker": "VIMIAN.ST"
+  },
+  {
+    "company": "Wise Group",
+    "sto_ticker": "WISE",
+    "yahoo_ticker": "WISE.ST"
+  },
+  {
+    "company": "Vitec Software",
+    "sto_ticker": "VIT.B",
+    "yahoo_ticker": "VIT-B.ST"
+  },
+  {
+    "company": "Vitrolife",
+    "sto_ticker": "VITR",
+    "yahoo_ticker": "VITR.ST"
+  },
+  {
+    "company": "Viva Wine",
+    "sto_ticker": "VIVA",
+    "yahoo_ticker": "VIVA.ST"
+  },
+  {
+    "company": "Vivesto",
+    "sto_ticker": "VIVE",
+    "yahoo_ticker": "VIVE.ST"
+  },
+  {
+    "company": "Volvo A",
+    "sto_ticker": "VOLV.A",
+    "yahoo_ticker": "VOLV-A.ST"
+  },
+  {
+    "company": "Volvo B",
+    "sto_ticker": "VOLV.B",
+    "yahoo_ticker": "VOLV-B.ST"
+  },
+  {
+    "company": "Volvo Car",
+    "sto_ticker": "VOLCAR.B",
+    "yahoo_ticker": "VOLCAR-B.ST"
+  },
+  {
+    "company": "Vuxen Group",
+    "sto_ticker": "VUXEN",
+    "yahoo_ticker": "VUXEN.ST"
+  },
+  {
+    "company": "Wyld Networks",
+    "sto_ticker": "WYLD",
+    "yahoo_ticker": "WYLD.ST"
+  },
+  {
+    "company": "Wästbygg",
+    "sto_ticker": "WBGP",
+    "yahoo_ticker": "WBGP.ST"
+  },
+  {
+    "company": "XANO Industri",
+    "sto_ticker": "XANO.B",
+    "yahoo_ticker": "XANO-B.ST"
+  },
+  {
+    "company": "Xbrane Biopharma",
+    "sto_ticker": "XBRANE",
+    "yahoo_ticker": "XBRANE.ST"
+  },
+  {
+    "company": "Xintela",
+    "sto_ticker": "XINT",
+    "yahoo_ticker": "XINT.ST"
+  },
+  {
+    "company": "XMReality",
+    "sto_ticker": "XMR",
+    "yahoo_ticker": "XMR.ST"
+  },
+  {
+    "company": "XP Chemistries",
+    "sto_ticker": "XPC",
+    "yahoo_ticker": "XPC.ST"
+  },
+  {
+    "company": "Xspray Pharma",
+    "sto_ticker": "XSPRAY",
+    "yahoo_ticker": "XSPRAY.ST"
+  },
+  {
+    "company": "Xvivo Perfusion",
+    "sto_ticker": "XVIVO",
+    "yahoo_ticker": "XVIVO.ST"
+  },
+  {
+    "company": "Yubico",
+    "sto_ticker": "YUBICO",
+    "yahoo_ticker": "YUBICO.ST"
+  },
+  {
+    "company": "Zaplox",
+    "sto_ticker": "ZAPLOX",
+    "yahoo_ticker": "ZAPLOX.ST"
+  },
+  {
+    "company": "Zinzino",
+    "sto_ticker": "ZZ.B",
+    "yahoo_ticker": "ZZ-B.ST"
+  },
+  {
+    "company": "Coffee Stain",
+    "sto_ticker": "COFFEE",
+    "yahoo_ticker": "COFFEE.ST"
+  },
+  {
+    "company": "Hacksaw",
+    "sto_ticker": "HACK",
+    "yahoo_ticker": "HACK.ST"
+  },
+  {
+    "company": "Tieto",
+    "sto_ticker": "TIETO",
+    "yahoo_ticker": "TIETOS.ST"
+  },
+  {
+    "company": "Verisure",
+    "sto_ticker": "VERI",
+    "yahoo_ticker": "VERI.ST"
+  },
+  {
+    "company": "Berner Industrier B",
+    "sto_ticker": "BERN",
+    "yahoo_ticker": "BERNER-B.ST"
+  },
+  {
+    "company": "BioArctic B",
+    "sto_ticker": "BIOA.B",
+    "yahoo_ticker": "BIOA-B.ST"
+  },
+  {
+    "company": "ByggPartner Gruppen",
+    "sto_ticker": "BYGG",
+    "yahoo_ticker": "BYGGP.ST"
+  },
+  {
+    "company": "Clas Ohlson B",
+    "sto_ticker": "CLAS.B",
+    "yahoo_ticker": "CLAS-B.ST"
+  },
+  {
+    "company": "Lundin Mining Corporation",
+    "sto_ticker": "LUMI",
+    "yahoo_ticker": "LUMI.ST"
+  },
+  {
+    "company": "Peab B",
+    "sto_ticker": "PEAB.B",
+    "yahoo_ticker": "PEAB-B.ST"
+  }
+]

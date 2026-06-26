@@ -1,60 +1,86 @@
 {
   "tickers": [
-    "ATIC.ST",
     "ACAD.ST",
-    "ATT.ST",
-    "CLA-B.ST",
     "AMBEA.ST",
-    "VOLCAR-B.ST",
-    "NCC-B.ST",
-    "SSAB-B.ST",
+    "ATT.ST",
+    "BYGGP.ST",
+    "GRNG.ST",
     "HUM.ST",
-    "LOOMIS.ST"
+    "LOOMIS.ST",
+    "PEAB-B.ST",
+    "SSAB-B.ST",
+    "SYNSAM.ST"
   ],
   "start_date": "2022-01-01",
   "rebalance_frequency": "D",
-
   "previous_holdings_sek": {
-    "ATIC.ST": 2477,
-    "ACAD.ST": 7205,
-    "ATT.ST": 7173,
-    "CLA-B.ST": 8601,
-    "AMBEA.ST": 7356,
-    "VOLCAR-B.ST": 3603,
-    "NCC-B.ST": 8155,
-    "SSAB-B.ST": 4004,
-    "HUM.ST": 6653,
-    "LOOMIS.ST": 8768
+    "ACAD.ST": 7078.7,
+    "AMBEA.ST": 6214.5,
+    "ATT.ST": 7365.6,
+    "BYGGP.ST": 3510.0,
+    "GRNG.ST": 6098.4,
+    "HUM.ST": 5362.5,
+    "LOOMIS.ST": 8037.6,
+    "PEAB-B.ST": 8235.0,
+    "SSAB-B.ST": 3193.4,
+    "SYNSAM.ST": 6540.0
   },
   "bounds": {
-    "ATIC.ST":  { "min": 0.05, "max": 0.2 },
-    "ACAD.ST":  { "min": 0.05, "max": 0.2 },
-    "ATT.ST":  { "min": 0.05, "max": 0.2 },
-    "CLA-B.ST":  { "min": 0.05, "max": 0.2 },
-    "AMBEA.ST":  { "min": 0.05, "max": 0.2 },
-    "VOLCAR-B.ST":  { "min": 0.05, "max": 0.2 },
-    "NCC-B.ST":  { "min": 0.05, "max": 0.2 },
-    "SSAB-B.ST":  { "min": 0.05, "max": 0.2 },
-    "HUM.ST":  { "min": 0.05, "max": 0.2 },
-    "LOOMIS.ST":  { "min": 0.05, "max": 0.2 }
+    "ACAD.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "AMBEA.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "ATT.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "BYGGP.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "GRNG.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "HUM.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "LOOMIS.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "PEAB-B.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "SSAB-B.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "SYNSAM.ST": {
+      "min": 0.05,
+      "max": 0.2
+    }
   },
-
   "asset_groups": {
-    "ATIC.ST": "equity",
     "ACAD.ST": "equity",
-    "ATT.ST": "equity",
-    "CLA-B.ST": "equity",
     "AMBEA.ST": "equity",
-    "VOLCAR-B.ST": "equity",
-    "NCC-B.ST": "equity",
-    "SSAB-B.ST": "equity",
+    "ATT.ST": "equity",
+    "BYGGP.ST": "equity",
+    "GRNG.ST": "equity",
     "HUM.ST": "equity",
-    "LOOMIS.ST": "equity"
+    "LOOMIS.ST": "equity",
+    "PEAB-B.ST": "equity",
+    "SSAB-B.ST": "equity",
+    "SYNSAM.ST": "equity"
   },
-
   "group_expected_performance": {
     "equity": 0.07
   },
-
-  "total_portfolio_value_sek": 93000
+  "total_portfolio_value_sek": 65285.27762
 }

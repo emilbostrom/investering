@@ -1,64 +1,89 @@
 {
   "tickers": [
-    "SANION.ST",
     "ATIC.ST",
-    "NELLY.ST",
-    "CANTA.ST",
-    "ACAST.ST",
-    "LUG.ST",
-    "CHEF.ST",
     "BERNER-B.ST",
-    "GOMX.ST",
+    "BYGGP.ST",
+    "CANTA.ST",
+    "CHEF.ST",
+    "LUMI.ST",
+    "NREST.ST",
+    "OVZON.ST",
+    "SCST.ST",
     "SVIK.ST"
   ],
   "start_date": "2022-01-01",
   "rebalance_frequency": "D",
-
   "previous_holdings_sek": {
-    "SANION.ST": 4461,
-    "ATIC.ST": 4877,
-    "NELLY.ST": 8103,
-    "CANTA.ST": 0,
-    "ACAST.ST": 8648,
-    "LUG.ST": 7915,
-    "BERNER-B.ST": 0,
-    "GOMX.ST": 4991,
-    "SVIK.ST": 6394,
-    "CHEF.ST": 7507
+    "ATIC.ST": 2155.6,
+    "BERNER-B.ST": 3150.0,
+    "BYGGP.ST": 2964.0,
+    "CANTA.ST": 302.302,
+    "CHEF.ST": 3342.6,
+    "LUMI.ST": 3021.2,
+    "NREST.ST": 3486.0,
+    "OVZON.ST": 1468.6,
+    "SCST.ST": 6969.6,
+    "SVIK.ST": 2090.0
   },
-
+  "bounds": {
+    "ATIC.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "BERNER-B.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "BYGGP.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "CANTA.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "CHEF.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "LUMI.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "NREST.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "OVZON.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "SCST.ST": {
+      "min": 0.05,
+      "max": 0.2
+    },
+    "SVIK.ST": {
+      "min": 0.05,
+      "max": 0.2
+    }
+  },
   "asset_groups": {
-    "SANION.ST": "equity",
-    "ATIC.ST": "equity",
-    "NELLY.ST": "equity",
-    "CANTA.ST": "equity",
-    "ACAST.ST": "equity",
-    "LUG.ST": "equity",
+    "ATIC.ST": "crypto",
     "BERNER-B.ST": "equity",
-    "GOMX.ST": "equity",
-    "SVIK.ST": "equity",
-    "CHEF.ST": "equity"
+    "BYGGP.ST": "equity",
+    "CANTA.ST": "equity",
+    "CHEF.ST": "equity",
+    "LUMI.ST": "equity",
+    "NREST.ST": "bonds",
+    "OVZON.ST": "equity",
+    "SCST.ST": "gold",
+    "SVIK.ST": "equity"
   },
-
   "group_expected_performance": {
     "equity": 0.07,
     "bonds": 0.02,
     "gold": 0.07,
-    "crypto": 0.10
+    "crypto": 0.1
   },
-
-  "bounds": {
-    "SANION.ST":  { "min": 0.05, "max": 0.2 },
-    "ATIC.ST":  { "min": 0.05, "max": 0.2 },
-    "NELLY.ST":  { "min": 0.05, "max": 0.2 },
-    "CANTA.ST":  { "min": 0.05, "max": 0.2 },
-    "ACAST.ST":  { "min": 0.05, "max": 0.2 },
-    "LUG.ST":  { "min": 0.05, "max": 0.2 },
-    "BERNER-B.ST":  { "min": 0.05, "max": 0.2 },
-    "GOMX.ST":  { "min": 0.05, "max": 0.2 },
-    "SVIK.ST":  { "min": 0.05, "max": 0.2 },
-    "CHEF.ST":  { "min": 0.05, "max": 0.2 }
-  },
-
-  "total_portfolio_value_sek": 46000
+  "total_portfolio_value_sek": 32642.63881
 }
