@@ -32,7 +32,7 @@ The chart shows the month-end trade day only, which was one of the luckier days.
 - **There was an edge over the average stock**, about 4 percentage points a year. The month-end version beat 96%
   of 400 random 10-stock portfolios.
 - **It is not statistically solid.** The t-stat for the month-end version is 1.2; about 2 is the usual minimum.
-- **It hangs on a few winners.** Without its best 5 stocks (G5, Sinch, Hoist, Bonesupport, Stillfront) the
+- **It hangs on a few winners.** Without its best 5 stocks (G5, Sinch, Hexatronic, Bonesupport, Stillfront) the
   month-end version falls from 13.8% to 2.6% a year.
 - **Capital preservation is the weak point.** Every variant had a worst fall of more than 40%. Going to cash sold
   after the 2020 crash and missed the rebound.
