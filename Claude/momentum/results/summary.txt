@@ -1,0 +1,52 @@
+Period 2016-12-02 to 2025-11-13
+
+                                              CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %  Turnover x/yr
+Base: your rules                               13.77  28.75    0.59   -52.13       -23.72           1.94
++ positive momentum only                       13.77  28.75    0.59   -52.13       -23.72           1.94
++ no new buys in downtrend                     14.20  26.06    0.64   -49.68       -23.86           1.60
++ inverse-vol sizing                           10.74  23.82    0.55   -46.05       -21.17           1.84
++ cash in downtrend                             7.77  23.31    0.44   -50.70       -23.72           1.94
++ 20% vol target                                9.85  21.03    0.55   -43.38       -15.31           1.94
++ vol target & cash in downtrend                5.97  18.05    0.41   -41.85       -15.31           1.94
+Benchmark: all eligible stocks, equal weight    7.05  19.40    0.45   -43.01       -17.22            NaN
+Benchmark: OMX Nordic index (SEK)               7.70  14.98    0.57   -30.82       -11.52            NaN
+
+      Base: your rules  + positive momentum only  + no new buys in downtrend  + inverse-vol sizing  + cash in downtrend  + 20% vol target  + vol target & cash in downtrend  All eligible (EW)  OMX Nordic
+2016               1.7                       1.7                         1.7                   1.5                  1.7               1.7                               1.7                3.8         3.7
+2017              18.8                      18.8                        18.8                   4.5                 18.8              18.5                              18.5                4.5        10.2
+2018             -18.2                     -18.2                       -16.1                 -16.5                 -5.6             -18.2                              -7.6               -9.1        -6.3
+2019              28.5                      28.5                        21.3                  26.6                 14.2              23.4                              12.6               38.1        27.0
+2020              96.1                      96.1                       108.9                  81.3                 47.6              46.7                              28.7               29.2        15.5
+2021              54.2                      54.2                        68.7                  43.8                 54.2              36.8                              36.8               25.9        28.7
+2022             -23.6                     -23.6                       -20.1                 -21.8                -25.6             -13.8                             -16.4              -30.2       -14.8
+2023             -13.3                     -13.3                       -19.8                 -11.3                -24.7             -11.4                             -22.6                6.3        12.1
+2024              24.8                      24.8                        27.0                  19.2                 20.4              23.3                              19.8                6.9         2.2
+2025              -0.3                      -0.3                        -7.3                   2.8                 -2.4               0.5                              -2.0                4.6        -1.7
+
+                                 CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %  Turnover x/yr
+Cost 0.00%/side                   15.33  28.73    0.64   -50.78       -23.70           1.94
+Cost 0.20%/side                   14.43  28.74    0.61   -51.56       -23.71           1.94
+Cost 0.75%/side                   12.01  28.78    0.54   -53.63       -23.75           1.94
+Cost 1.50%/side                    8.78  28.86    0.44   -56.33       -23.81           1.94
+Min turnover 1 MSEK/day            8.43  31.31    0.42   -65.18       -23.38           1.99
+Min turnover 2 MSEK/day           20.85  31.07    0.77   -56.58       -23.60           1.76
+Min turnover 10 MSEK/day          11.40  26.44    0.54   -48.27       -23.66           1.97
+Min turnover 20 MSEK/day           6.21  24.53    0.37   -49.90       -23.94           2.04
+Min turnover 50 MSEK/day           6.47  23.18    0.39   -41.95       -22.18           1.56
+Signal 4 days before month end    13.71  28.26    0.60   -56.15       -23.87           1.94
+Signal 8 days before month end     9.69  28.69    0.47   -49.93       -24.89           1.94
+Signal 12 days before month end    7.01  28.21    0.38   -65.95       -23.48           1.98
+Signal 16 days before month end   11.59  28.72    0.53   -60.30       -24.66           2.05
+Hold 5, sell below 10             15.15  35.34    0.58   -60.76       -25.71           2.29
+Hold 10, sell below 10            10.78  28.97    0.50   -62.39       -25.80           3.50
+Hold 10, sell below 30             9.99  28.42    0.48   -55.84       -24.60           1.58
+Hold 20, sell below 40             9.25  23.65    0.49   -58.52       -24.27           1.66
+Lookback 3m                       -2.49  28.45    0.05   -62.26       -24.57           4.97
+Lookback 6m                        4.80  29.66    0.31   -63.92       -26.01           2.87
+Lookback 12m                      12.35  28.59    0.55   -60.83       -23.92           1.48
+
+Excess vs equal weight: 0.66%/month, t-stat 1.23, 108 months
+
+CAGR excess by half (pp): {'to 2021-05': np.float64(7.0), 'from 2021-06': np.float64(6.4)}
+
+Random portfolios (400): CAGR 5/50/95 pct [-1.   5.4 13.3], median MaxDD -47.5, turnover 1.4; base beats 96%

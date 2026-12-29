@@ -1,0 +1,10 @@
+,CAGR %,Vol %,Sharpe,MaxDD %,Worst mth %,Turnover x/yr
+Base: your rules,13.77,28.75,0.59,-52.13,-23.72,1.94
++ positive momentum only,13.77,28.75,0.59,-52.13,-23.72,1.94
++ no new buys in downtrend,14.2,26.06,0.64,-49.68,-23.86,1.6
++ inverse-vol sizing,10.74,23.82,0.55,-46.05,-21.17,1.84
++ cash in downtrend,7.77,23.31,0.44,-50.7,-23.72,1.94
++ 20% vol target,9.85,21.03,0.55,-43.38,-15.31,1.94
++ vol target & cash in downtrend,5.97,18.05,0.41,-41.85,-15.31,1.94
+"Benchmark: all eligible stocks, equal weight",7.05,19.4,0.45,-43.01,-17.22,
+Benchmark: OMX Nordic index (SEK),7.7,14.98,0.57,-30.82,-11.52,

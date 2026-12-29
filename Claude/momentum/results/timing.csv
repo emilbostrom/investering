@@ -1,0 +1,9 @@
+,CAGR % (5 tranches),Vol % (5 tranches),Sharpe (5 tranches),MaxDD % (5 tranches),Worst mth % (5 tranches),Lowest CAGR,Highest CAGR
+Base: your rules,11.3,27.99,0.52,-57.06,-24.12,7.01,13.73
++ positive momentum only,11.3,27.99,0.52,-57.06,-24.12,7.01,13.73
++ no new buys in downtrend,12.58,25.15,0.6,-51.42,-24.04,9.79,14.37
++ inverse-vol sizing,10.5,23.12,0.55,-46.46,-19.58,7.12,14.3
++ cash in downtrend,5.25,21.8,0.34,-53.37,-24.16,0.85,7.58
++ 20% vol target,7.4,20.7,0.45,-46.75,-15.79,3.88,9.67
++ vol target & cash in downtrend,3.52,17.14,0.29,-43.96,-15.81,0.54,5.77
+All eligible (EW),6.97,19.41,0.44,-42.26,-17.2,6.82,7.1
