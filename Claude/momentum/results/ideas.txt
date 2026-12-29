@@ -1,0 +1,80 @@
+                                                   CAGR    Vol  Sharpe  MaxDD  DD worst day  CAGR min  CAGR max  Turnover  Base+cash same vol: CAGR  its MaxDD  t vs base  1st half  2nd half
+Base: hold 10, sell below 20                      12.44  27.82    0.56 -56.11        -65.95      7.01     17.36      1.95                     12.44     -56.11       0.00      0.00      0.00
+Hold 20, sell below 40                            10.00  23.77    0.52 -54.66        -59.68      7.93     13.12      1.64                     11.08     -49.91      -1.10     -0.45     -3.94
+Hold 30, sell below 60                             8.94  22.44    0.49 -53.30        -57.43      7.00     10.26      1.28                     10.60     -47.75      -1.14     -0.98     -5.39
+Skip latest month (Jegadeesh)                     12.47  27.54    0.57 -53.71        -59.68      8.95     16.50      2.15                     12.35     -55.69      -0.14     -0.64      0.55
+Rank by return / volatility                        9.90  25.38    0.50 -50.58        -56.00      6.15     15.38      2.56                     11.64     -52.45      -0.85     -5.58     -0.07
+Residual momentum (Blitz)                         16.43  25.95    0.72 -50.50        -56.46     12.37     18.92      2.01                     11.83     -53.32       0.81      6.03      2.35
+Drop most volatile third                           6.32  20.19    0.41 -49.29        -53.89      4.94      7.60      2.83                      9.74     -43.92      -1.04    -12.29     -0.99
+Drop stocks with a +15% day in 3m (lottery)        7.04  24.27    0.40 -58.08        -61.62      1.94      9.57      2.65                     11.25     -50.70      -1.26     -5.12     -5.55
+Within 20% of 52-week high                        10.70  24.29    0.54 -54.80        -62.27      4.43     15.61      2.79                     11.26     -50.74      -0.62     -4.23      0.27
+Smooth climbers only (frog in the pan)            16.25  25.16    0.73 -47.44        -52.29     12.64     19.44      2.14                     11.57     -52.11       0.60      6.15      1.93
+Max 2 stocks that move together                   12.69  27.64    0.57 -53.94        -60.44      8.02     18.08      1.94                     12.38     -55.84       0.33     -0.64      0.95
+Trailing stop 15% (Han)                           12.36  21.41    0.65 -52.84        -62.35      6.00     20.04      2.68                     10.21     -46.02      -0.33      3.51     -2.84
+Trailing stop 25%                                  9.97  24.15    0.51 -60.25        -66.66      5.36     14.82      2.15                     11.21     -50.52      -1.22     -3.39     -1.72
+No new buys in downtrend (Clenow)                 12.90  25.03    0.61 -51.63        -54.53      9.79     16.77      1.61                     11.52     -51.91      -0.12      0.07      0.75
+All cash in downtrend (Faber)                      5.63  21.82    0.36 -54.53        -64.75      0.85     12.20      1.95                     10.36     -46.70      -1.35    -11.57     -2.88
+Combo: hold 20, return/vol, no buys in downtrend  11.74  20.54    0.64 -45.65        -47.65      9.80     13.52      1.44                      9.87     -44.53      -0.49     -2.00      0.34
+EW                                                 7.03  19.41    0.45 -42.09        -43.01      6.82      7.19      0.00                      9.43     -42.53      -1.08     -9.59     -1.97
+
+Tracking error vs equal weight: 20%/yr for one trade day -> 95% range of a 9-year average +-13 pp/yr. Years needed for t=2 at a 5.4 pp gap: 55
+Shared holdings (of 10) with trade day 0, by days apart: {2: np.float64(8.6), 10: np.float64(7.8), 20: np.float64(8.2)}
+Std of next-month return of one top-10 stock vs average stock: 15%
+Share of top-10 stock-months beating the average stock: 48%
+
+Next-month return minus average stock, by momentum rank
+        excess %/m     t  median %  std %  worst 5% raw
+bucket                                                 
+1-5           0.64  1.02     -0.32  17.15        -25.38
+6-10          0.22  0.63     -0.49  12.81        -19.16
+11-20         0.02  0.07     -0.51  11.43        -17.97
+21-40         0.08  0.41     -0.03  10.36        -15.57
+rest         -0.10 -1.15     -0.23  10.32        -17.12
+
+Top 40 momentum split by vol
+       excess %/m     t  median %  std %  worst 5% raw
+vol_t                                                 
+low         -0.06 -0.24     -0.03   7.41        -13.20
+mid          0.30  1.14      0.05   9.48        -15.27
+high         0.21  0.51     -0.84  16.62        -23.55
+
+Top 40 momentum split by max
+       excess %/m     t  median %  std %  worst 5% raw
+max_t                                                 
+low          0.18  0.75      0.16   8.25        -14.40
+mid         -0.05 -0.23     -0.29  10.24        -16.76
+high         0.32  0.90     -0.65  15.81        -21.55
+
+Top 40 momentum split by high
+        excess %/m     t  median %  std %  worst 5% raw
+high_t                                                 
+low           0.35  0.97     -0.43  15.23        -21.65
+mid           0.30  1.28     -0.06  10.48        -16.06
+high         -0.16 -0.73     -0.18   9.63        -15.69
+
+Top 40 momentum split by smooth
+          excess %/m     t  median %  std %  worst 5% raw
+smooth_t                                                 
+low             0.06  0.15     -0.61  15.67        -21.61
+mid             0.19  0.78      0.02   9.86        -16.76
+high            0.20  0.87     -0.12   9.60        -15.53
+
+Top 40 momentum split by spike
+         excess %/m     t  median %  std %  worst 5% raw
+spike_t                                                 
+low           -0.05 -0.22     -0.46  10.46        -16.39
+mid            0.08  0.31      0.04  10.95        -16.63
+high           0.41  1.13     -0.24  14.05        -20.40
+
+Top 40 momentum split by beta
+        excess %/m     t  median %  std %  worst 5% raw
+beta_t                                                 
+low           0.74  2.44      0.28  11.51        -15.56
+mid          -0.14 -0.46     -0.31  11.17        -17.48
+high         -0.12 -0.40     -0.61  13.08        -20.19
+
+2018-08 to 2018-12: base -29%, equal weight -14%, index -13%
+
+2020-02-19 to 2020-03-23: base -38%, equal weight -39%, index -30%
+
+2021-11-15 to 2023-10-27: base -53%, equal weight -40%, index -13%

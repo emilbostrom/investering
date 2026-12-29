@@ -42,7 +42,7 @@ def main():
     start = max(r.index[0] for r in res.values())
     rows = {}
     for n in names:
-        rs = pd.concat([res[n, o][start:] for o in OFFSETS], axis=1).fillna(0)
+        rs = pd.concat([res[n, o][start:] for o in OFFSETS], axis=1, sort=True).fillna(0)
         cg = [stats(rs.iloc[:, i])["CAGR %"] for i in range(5)]
         rows[n] = {**{k + " (5 tranches)": v for k, v in stats(rs.mean(axis=1)).items()}, "Lowest CAGR": min(cg), "Highest CAGR": max(cg)}
     t = pd.DataFrame(rows).T.round(2)

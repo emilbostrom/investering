@@ -26,7 +26,8 @@ def test_no_lookahead():
     a = toy(); cut = 450
     p2 = a.price.copy(); p2.iloc[cut + 1:] *= np.random.default_rng(1).uniform(.5, 2, p2.iloc[cut + 1:].shape)
     b = Panel(p2, a.turnover, a.meta, p2.mean(axis=1))
-    for cfg in (Config(), Config(trend_exit=True, vol_target=.2, absolute=True, inverse_vol=True, no_buys_downtrend=True)):
+    for cfg in (Config(), Config(trend_exit=True, vol_target=.2, absolute=True, inverse_vol=True, no_buys_downtrend=True),
+                Config(stop=.15)):
         ra, rb = run(Data(a), cfg)[0], run(Data(b), cfg)[0]
         d = a.price.index[cut]
         assert np.allclose(ra[:d], rb[:d])
@@ -51,6 +52,13 @@ def test_independent_accounting():
             sh = {s: n * scale for s, n in sh.items()}; cash *= scale
         eq.append(cash + sum(n * px[s] for s, n in sh.items()))
     assert abs(eq[-1] / (1 + r).prod() - 1) < 1e-6, (eq[-1], (1 + r).prod())
+
+
+def test_stop():
+    pan = toy(seed=5); D = Data(pan)
+    assert np.allclose(run(D, Config(stop=.99))[0], run(D, Config())[0])      # never hit = no effect
+    calm, base = run(D, Config(stop=.05))[0], run(D, Config())[0]
+    assert calm.std() < base.std()                                            # hit often = more cash
 
 
 def test_split_vs_crash():

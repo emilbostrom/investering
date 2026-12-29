@@ -1,0 +1,63 @@
+### Sweden 2016-25 (ideas chosen here), from 2016-12-15
+                                  CAGR  CAGR min  CAGR max    Vol  Sharpe  MaxDD  worst DD   2020
+Base: your rules                 12.18      7.01     17.36  28.55    0.54 -56.16    -65.95 -38.17
+Hold 20, sell below 40            9.40      7.93     10.26  23.98    0.50 -54.31    -58.52 -37.77
+Residual momentum                16.47     15.07     17.53  26.43    0.71 -51.18    -56.46 -42.24
+Smooth climbers only             16.52     13.51     19.44  25.58    0.73 -48.64    -52.29 -38.12
+No new buys in downtrend         13.15      9.79     16.77  25.80    0.61 -50.94    -54.17 -37.85
+Trailing stop 15%                11.42      8.69     16.39  22.82    0.59 -52.10    -62.35 -19.32
+Half cash in downtrend            9.56      5.41     15.15  24.41    0.50 -53.83    -60.64 -36.60
+All cash in downtrend             6.23      0.85     12.20  22.86    0.38 -53.03    -56.85 -35.03
+20% vol target                    8.31      3.88     13.32  21.12    0.48 -45.70    -53.57 -32.84
+ROBUST stock picking only        11.77     10.45     13.45  23.51    0.59 -53.57    -55.74 -39.34
+ROBUST + half cash in downtrend  10.68      9.89     12.12  20.11    0.61 -46.34    -48.53 -37.50
+ROBUST + all cash in downtrend    9.07      7.51     11.08  18.85    0.56 -42.14    -46.69 -35.65
+EW                                7.00      6.82      7.12  19.41    0.45 -42.20    -43.01 -38.54
+
+### Denmark+Finland+Norway 2016-25, from 2016-12-09
+                                  CAGR  CAGR min  CAGR max    Vol  Sharpe  MaxDD  worst DD   2020
+Base: your rules                 14.86     12.13     17.39  24.54    0.69 -39.77    -45.00 -30.90
+Hold 20, sell below 40           13.10     12.22     14.97  20.43    0.71 -35.51    -37.21 -32.18
+Residual momentum                18.21     16.85     21.71  21.79    0.88 -34.32    -36.64 -27.86
+Smooth climbers only              9.32      8.46     10.27  22.52    0.51 -38.20    -41.93 -32.45
+No new buys in downtrend          8.90      6.53     11.53  22.09    0.50 -40.95    -44.08 -31.67
+Trailing stop 15%                11.23      7.79     13.48  19.82    0.63 -36.06    -41.02 -21.42
+Half cash in downtrend           10.31      8.68     12.03  21.08    0.57 -34.47    -36.86 -28.94
+All cash in downtrend             5.39      3.20      7.20  19.81    0.37 -37.00    -54.19 -26.97
+20% vol target                   11.70      8.99     13.11  19.95    0.65 -30.49    -33.24 -25.91
+ROBUST stock picking only        10.98      9.87     12.45  19.40    0.63 -32.23    -34.99 -27.09
+ROBUST + half cash in downtrend   8.21      6.97      9.47  16.44    0.56 -28.55    -31.10 -25.73
+ROBUST + all cash in downtrend    5.13      3.81      6.20  15.34    0.40 -31.49    -41.29 -24.37
+EW                                5.30      5.11      5.56  15.93    0.40 -35.95    -36.58 -34.83
+
+### Helsinki 2001-23, from 2001-01-23
+                                  CAGR  CAGR min  CAGR max    Vol  Sharpe  MaxDD  worst DD   2008   2020
+Base: your rules                 11.45     10.40     13.14  21.59    0.61 -67.28    -70.89 -65.06 -28.55
+Hold 20, sell below 40            9.58      9.27      9.95  20.79    0.54 -64.21    -64.53 -60.02 -27.58
+Residual momentum                10.72      9.67     12.38  20.97    0.59 -65.58    -66.57 -62.24 -24.53
+Smooth climbers only              8.44      7.37      9.22  20.54    0.50 -64.66    -67.34 -62.08 -28.97
+No new buys in downtrend         13.07     11.01     14.84  19.40    0.73 -49.21    -53.81 -46.08 -27.90
+Trailing stop 15%                 9.37      7.58     11.20  17.72    0.59 -60.70    -69.63 -58.52 -20.61
+Half cash in downtrend           12.40     11.08     13.70  17.68    0.75 -47.24    -50.45 -44.33 -27.22
+All cash in downtrend            12.78     10.02     14.11  16.17    0.82 -34.53    -41.43 -14.67 -25.88
+20% vol target                   10.46      9.59     12.18  18.75    0.62 -56.21    -59.10 -53.86 -28.44
+ROBUST stock picking only         8.15      7.38      9.10  18.78    0.51 -64.87    -65.86 -61.77 -25.81
+ROBUST + half cash in downtrend   9.39      8.67     10.41  15.15    0.67 -44.41    -45.87 -40.88 -24.92
+ROBUST + all cash in downtrend   10.19      8.62     11.32  13.74    0.77 -30.20    -32.16 -11.92 -24.03
+EW                                7.71      7.30      8.25  19.21    0.48 -63.29    -63.60 -59.30 -32.27
+
+### Europe large caps 2001-26, from 2001-01-23
+                                  CAGR  CAGR min  CAGR max    Vol  Sharpe  MaxDD  worst DD   2008   2020
+Base: your rules                 12.31     10.92     13.52  20.96    0.66 -53.22    -56.76 -48.04 -33.16
+Hold 20, sell below 40           11.05     10.79     11.70  18.79    0.65 -53.98    -56.33 -49.97 -35.97
+Residual momentum                10.46      9.50     11.76  19.09    0.62 -63.22    -64.85 -57.56 -32.25
+Smooth climbers only             10.13      9.20     10.95  20.42    0.57 -52.75    -55.36 -46.27 -34.07
+No new buys in downtrend         13.65     11.99     14.72  19.03    0.77 -38.08    -40.01 -19.93 -30.83
+Trailing stop 15%                 6.98      3.63      9.51  18.01    0.46 -53.23    -60.99 -49.97 -20.76
+Half cash in downtrend           11.95     11.15     12.49  18.38    0.71 -38.61    -40.59 -32.57 -27.66
+All cash in downtrend            11.21     10.35     11.99  17.43    0.70 -38.52    -40.84 -14.95 -21.95
+20% vol target                   10.69      9.63     11.49  18.74    0.64 -46.95    -49.80 -43.04 -32.46
+ROBUST stock picking only         9.83      9.52     10.47  18.36    0.60 -54.26    -55.89 -49.90 -33.32
+ROBUST + half cash in downtrend   9.58      9.18     10.11  15.61    0.66 -39.14    -41.05 -33.98 -27.49
+ROBUST + all cash in downtrend    9.00      7.96     10.23  14.58    0.67 -35.32    -38.03 -15.45 -21.35
+EW                                9.02      8.91      9.12  17.40    0.58 -53.66    -54.30 -45.57 -36.21

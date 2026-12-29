@@ -19,11 +19,16 @@ class Config:
     no_buys_downtrend: bool = False  # Clenow: no new buys when index is below its trend
     inverse_vol: bool = False   # size new positions by 1/volatility
     trend_exit: bool = False    # Faber: all cash when index is below its 10-month average
+    trend_months: int = 10      # length of the index average that defines a downtrend
+    trend_floor: float = 0.0    # share kept invested when trend_exit triggers (0.5 = half)
+    stop: float = 0.0           # sell a stock this far below its peak since purchase (next close)
     vol_target: float = 0.0     # Barroso & Santa-Clara: scale exposure down when vol is high
 
 
 class Data:
     """Panels plus the precomputed inputs every variant shares."""
+
+    liq_floor = 5e6
 
     def __init__(self, panel):
         self.p = panel.price
@@ -33,8 +38,11 @@ class Data:
         self.liq = panel.turnover.rolling(60, min_periods=60).median()
         self.vol = self.p.pct_change(fill_method=None).rolling(60).std()
         self.index = panel.index
-        self.trend = panel.index > panel.index.rolling(10 * MONTH).mean()
         self.company = panel.meta["company"].str.replace(r"\s+(ser\.?\s*)?[A-D]$", "", regex=True).reindex(self.p.columns)
+
+    def trend(self, months):
+        """True where the index is above its average of the last `months` months."""
+        return (self.index > self.index.rolling(months * MONTH).mean()).to_numpy()
 
     def signal_days(self, offset=0):
         """Row numbers of the last trading day of each complete month (minus offset)."""
@@ -65,15 +73,16 @@ def select(ranked, held, cfg, allow_buys=True):
 
 def run(data, cfg=Config(), score_fn=None):
     """Signal at close of day d, trade at close of d+1. Returns daily net returns, trades, holdings."""
-    days = data.signal_days(cfg.offset)
+    days, trend = data.signal_days(cfg.offset), data.trend(cfg.trend_months)
     col = {s: i for i, s in enumerate(data.p.columns)}
+    peak = {}                   # price peak since purchase, relative to the current price
     w, cash = {}, 1.0           # fractions of current equity
     out, traded, log = {}, {}, []
     for k, d in enumerate(days):
         t0 = d + 1
         t1 = days[k + 1] + 1 if k + 1 < len(days) else len(data.dates) - 1
         ranked = (score_fn or data.scores)(d, cfg)
-        up = bool(data.trend.iloc[d])
+        up = bool(trend[d])
         kept, bought = select(ranked, list(w), cfg, up or not cfg.no_buys_downtrend)
         sold = [s for s in w if s not in kept]
         proceeds = sum(w.pop(s) for s in sold)
@@ -95,6 +104,18 @@ def run(data, cfg=Config(), score_fn=None):
         idx = [col[s] for s in names]
         pos = np.array([w[s] for s in names])
         growth = np.cumprod(1 + data.ret[t0 + 1:t1 + 1][:, idx], axis=0)
+        stopped = []
+        if cfg.stop:
+            peak = {s: peak.get(s, 1.0) for s in names}
+            for j, s in enumerate(names):
+                g = growth[:, j]
+                high = np.maximum.accumulate(np.maximum(g, peak[s]))
+                hit = np.flatnonzero(g < high * (1 - cfg.stop))
+                if len(hit) and hit[0] + 1 < len(g):    # seen at one close, sold at the next
+                    x = hit[0] + 1
+                    growth[x:, j] = g[x] * (1 - cfg.cost)
+                    stopped.append(s)
+                peak[s] = high[-1] / g[-1]
         eq = (growth * pos).sum(axis=1) + cash if names else np.full(t1 - t0, cash)
         daily = eq / np.concatenate([[1.0], eq[:-1]]) - 1
         if len(daily):
@@ -102,6 +123,9 @@ def run(data, cfg=Config(), score_fn=None):
             out.update(zip(data.dates[t0 + 1:t1 + 1], daily))
             w = dict(zip(names, pos * growth[-1] / eq[-1])) if names else {}
             cash = cash / eq[-1]
+            for s in stopped:
+                cash += w.pop(s)
+                peak.pop(s)
         log.append({"date": data.dates[d], "held": names, "bought": bought, "sold": sold,
                     "eligible": len(ranked), "uptrend": up})
     r = pd.Series(out)
@@ -113,12 +137,12 @@ def overlay(r, data, cfg, days):
     """Scale the whole stock book down to cash (cash earns 0%)."""
     if not (cfg.trend_exit or cfg.vol_target):
         return r
-    exp = pd.Series(np.nan, index=r.index)
+    exp, trend = pd.Series(np.nan, index=r.index), data.trend(cfg.trend_months)
     for d in days:
         t = data.dates[d]
         e = 1.0
-        if cfg.trend_exit and not data.trend.iloc[d]:
-            e = 0.0
+        if cfg.trend_exit and not trend[d]:
+            e = cfg.trend_floor
         past = r[r.index <= t].tail(6 * MONTH)
         if cfg.vol_target and len(past) >= 60:
             e *= min(1.0, cfg.vol_target / (past.std() * np.sqrt(252)))
@@ -135,6 +159,8 @@ def equal_weight(data, cfg=Config()):
     for k, d in enumerate(days):
         t0, t1 = d + 1, (days[k + 1] + 1 if k + 1 < len(days) else len(data.dates) - 1)
         idx = [col[s] for s in data.scores(d, cfg).index]
+        if not idx:
+            continue
         eq = np.cumprod(1 + data.ret[t0 + 1:t1 + 1][:, idx], axis=0).mean(axis=1)
         out.update(zip(data.dates[t0 + 1:t1 + 1], eq / np.concatenate([[1.0], eq[:-1]]) - 1))
     return pd.Series(out)
