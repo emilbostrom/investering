@@ -1,0 +1,147 @@
+
+1997-04 to 2026-11
+                                    return  volatility  ratio  worst fall
+World index                           8.94       13.62   0.70      -48.33
+World 80 / bonds 20                   8.65       11.25   0.80      -38.20
+World 60 / bonds 40                   8.09        9.67   0.86      -30.54
+World 60 / bonds 20 / gold 20         8.95        9.72   0.93      -30.01
+Hold the seven assets                 9.40        9.80   0.97      -20.41
+World, cash below 10-month average    7.74        9.88   0.81      -16.00
+Rotation only                        11.63       11.89   0.99      -21.93
+PLAN 70/15/15                        12.00       11.34   1.06      -21.13
+World 50 / rotation 50               10.48       11.62   0.92      -32.85
+World 50 / rotation 30 / stocks 20   10.61       11.82   0.92      -32.64
+World 40 / rotation 40 / stocks 20   10.90       11.54   0.96      -30.01
+World 70 / rotation 30                9.91       12.16   0.84      -38.96
+World 60/20/20 borrowed to 1.25x      9.98       12.15   0.85      -37.40
+
+1997-04 to 2007-04
+                                    return  volatility  ratio  worst fall
+World index                           7.59       15.32   0.56      -48.33
+World 80 / bonds 20                   7.61       12.72   0.64      -38.20
+World 60 / bonds 40                   7.36       10.73   0.72      -30.54
+World 60 / bonds 20 / gold 20         7.38       10.71   0.72      -30.01
+Hold the seven assets                 9.87       10.54   0.95      -20.41
+World, cash below 10-month average    7.18       10.14   0.74      -14.05
+Rotation only                        12.06       13.11   0.94      -21.93
+PLAN 70/15/15                        14.69       12.42   1.17      -21.13
+World 50 / rotation 50                9.99       13.18   0.79      -32.85
+World 50 / rotation 30 / stocks 20   11.71       13.02   0.92      -32.64
+World 40 / rotation 40 / stocks 20   12.16       12.75   0.97      -30.01
+World 70 / rotation 30                9.07       13.80   0.70      -38.96
+World 60/20/20 borrowed to 1.25x      7.61       13.37   0.62      -37.40
+
+After Faber's paper, 2007-05 on
+                                    return  volatility  ratio  worst fall
+World index                           9.64       12.68   0.79      -39.23
+World 80 / bonds 20                   9.19       10.44   0.90      -24.47
+World 60 / bonds 40                   8.47        9.09   0.94      -15.93
+World 60 / bonds 20 / gold 20         9.77        9.19   1.06      -11.99
+Hold the seven assets                 9.17        9.41   0.98      -15.52
+World, cash below 10-month average    8.02        9.76   0.84      -16.00
+Rotation only                        11.41       11.24   1.02      -13.50
+PLAN 70/15/15                        10.63       10.74   1.00      -16.88
+World 50 / rotation 50               10.73       10.76   1.00      -15.65
+World 50 / rotation 30 / stocks 20   10.05       11.18   0.92      -27.26
+World 40 / rotation 40 / stocks 20   10.26       10.89   0.95      -22.36
+World 70 / rotation 30               10.35       11.25   0.93      -25.29
+World 60/20/20 borrowed to 1.25x     11.23       11.48   0.99      -16.15
+
+2010 on
+                                    return  volatility  ratio  worst fall
+World index                          12.40       12.01   1.04      -16.69
+World 80 / bonds 20                  10.96       10.19   1.08      -14.53
+World 60 / bonds 40                   9.43        9.05   1.04      -13.29
+World 60 / bonds 20 / gold 20        10.62        9.13   1.15      -10.70
+Hold the seven assets                 9.91        9.01   1.10      -12.20
+World, cash below 10-month average    8.53       10.14   0.86      -16.00
+Rotation only                        11.39       11.15   1.03      -13.50
+PLAN 70/15/15                        11.52       10.60   1.09      -16.88
+World 50 / rotation 50               11.96       10.72   1.11      -14.95
+World 50 / rotation 30 / stocks 20   12.00       10.91   1.10      -17.39
+World 40 / rotation 40 / stocks 20   11.91       10.71   1.11      -17.05
+World 70 / rotation 30               12.15       11.05   1.10      -15.65
+World 60/20/20 borrowed to 1.25x     12.32       11.41   1.08      -13.63
+
+Last ten years
+                                    return  volatility  ratio  worst fall
+World index                          13.27       12.55   1.06      -16.69
+World 80 / bonds 20                  11.30       10.67   1.06      -14.53
+World 60 / bonds 40                   9.21        9.26   1.00      -13.29
+World 60 / bonds 20 / gold 20        11.55        9.21   1.24      -10.70
+Hold the seven assets                10.31        9.10   1.13      -10.99
+World, cash below 10-month average    8.17       10.68   0.79      -16.00
+Rotation only                        10.85       10.50   1.04      -13.50
+PLAN 70/15/15                        11.32       10.35   1.09      -16.88
+World 50 / rotation 50               12.16       10.83   1.12      -14.95
+World 50 / rotation 30 / stocks 20   12.40       11.11   1.11      -17.39
+World 40 / rotation 40 / stocks 20   12.17       10.83   1.12      -17.05
+World 70 / rotation 30               12.63       11.38   1.11      -15.65
+World 60/20/20 borrowed to 1.25x     13.23       11.50   1.14      -13.63
+
+Ten-year periods: lowest and middle return %, share of them better than the world index
+                                     lowest  middle  beat world %
+World index                           -2.5     7.0           0.0
+World 80 / bonds 20                   -0.2     7.3          56.8
+World 60 / bonds 40                    0.6     7.7          50.0
+World 60 / bonds 20 / gold 20          2.7     8.1          54.7
+Hold the seven assets                  6.5     9.1          55.1
+World, cash below 10-month average     3.6     7.6          55.1
+Rotation only                          8.2    11.4          61.9
+PLAN 70/15/15                          8.5    11.3          61.0
+World 50 / rotation 50                 3.7     9.8          62.3
+World 50 / rotation 30 / stocks 20     3.5     9.8          61.0
+World 40 / rotation 40 / stocks 20     4.7    10.2          61.0
+World 70 / rotation 30                 1.3     8.8          62.3
+World 60/20/20 borrowed to 1.25x       2.3     9.3          73.7
+
+Longest time behind the world index since a previous best, months: {'Rotation only': 124, 'PLAN 70/15/15': 212, 'World 50 / rotation 50': 212}
+
+Years
+       World index  Rotation only  PLAN 70/15/15  World 60 / bonds 20 / gold 20
+1997           23             20             19                             14
+1998           25              5             11                             18
+1999           32             36             36                             20
+2000           -2              3              1                              5
+2001           -6             14             11                              3
+2002          -33            -16            -14                            -20
+2003           12             12             18                              4
+2004            6             10             14                              2
+2005           31             33             37                             31
+2006            4              7             14                              2
+2007            4             14             10                              7
+2008          -29              8             -6                             -6
+2009           20             16             19                             15
+2010            8             13             12                             10
+2011           -6              3             -5                              1
+2012           10              6              9                              5
+2013           21             16             24                              5
+2014           26             34             27                             24
+2015            6              4              7                              5
+2016           17             11             11                             15
+2017           13              8             12                              7
+2018           -1              1             -3                              3
+2019           32             26             28                             25
+2020            2             -9             -6                              4
+2021           31             35             32                             22
+2022           -6              5              2                              0
+2023           17              2              5                             11
+2024           30             27             23                             28
+2025            2              7             11                              6
+2026           19             14             14                             12
+
+Rotation's correlation with world 0.66 ; last ten years 0.76
+ten-year draws, active parts earn 0.0% less than tested: beats world in % {'Rotation only': 74, 'PLAN 70/15/15': 83, 'World 50 / rotation 50': 76}
+ten-year draws, active parts earn 1.5% less than tested: beats world in % {'Rotation only': 57, 'PLAN 70/15/15': 64, 'World 50 / rotation 50': 60}
+ten-year draws, active parts earn 3.0% less than tested: beats world in % {'Rotation only': 41, 'PLAN 70/15/15': 44, 'World 50 / rotation 50': 44}
+
+The rotation against the world index since its best point, March 2009: {'World index': 13.4, 'Rotation only': 11.3, 'PLAN 70/15/15': 11.7}
+
+Real funds, yearly return %, volatility %, worst fall % (month ends), in the fund's own currency
+2019-01 | GMOM 7.4 10.8 -16 | ACWI 13.4 15.6 -26
+2019-01 | GMOM 7.4 10.8 -16 | AOM 6.5 8.4 -19
+2014-11 | IWMO.L 11.9 15.7 -28 | IWDA.L 10.6 14.0 -24
+2014-11 | IWVL.L 9.4 16.1 -28 | IWDA.L 10.6 14.0 -24
+2014-04 | GVAL 5.0 18.8 -42 | ACWI 10.0 14.0 -26
+2014-11 | QVAL 9.4 21.2 -42 | ACWI 10.1 14.2 -26
+2016-01 | QMOM 10.5 21.8 -28 | ACWI 11.6 14.3 -26

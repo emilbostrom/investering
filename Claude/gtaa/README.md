@@ -126,3 +126,18 @@ with two halves for the rotation, and 5.3-12.1 against 2.4-4.4 for momentum. Eac
 are the same apart from minimum fees.
 
 Chosen: two halves for the rotation (the 1st, and the 15th with `today.py --now`), one trade day for momentum.
+
+## Outside review (`review.py`)
+
+The plan (70/15/15) against simple portfolios, monthly, SEK. The world index is ACWI from 2008.
+
+| | 1997-2026 | Since Faber's paper (May 2007) | Since 2010 | Last ten years |
+|---|---|---|---|---|
+| World index | 8.9%, fall -48% | 9.6%, -39% | 12.4%, -17% | 13.3%, -17% |
+| World 60, bonds 20, gold 20 | 9.0%, -30% | 9.8%, -12% | 10.6%, -11% | 11.6%, -11% |
+| Rotation only | 11.6%, -22% | 11.4%, -14% | 11.4%, -14% | 10.9%, -14% |
+| Plan 70/15/15 | 12.0%, -21% | 10.6%, -17% | 11.5%, -17% | 11.3%, -17% |
+
+- The lead over the world index was earned before March 2009. Since then: world 13.4%, plan 11.7%.
+- If the active parts earn 3 points less than tested, the plan beats the world index in 44% of simulated ten-year periods, against 83% without a cut.
+- Funds that run these ideas have mostly trailed the world index (end of `results/review.txt`).
