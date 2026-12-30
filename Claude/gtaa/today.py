@@ -10,7 +10,7 @@ import data
 from strategy import M, Config, select
 
 ASSETS = ("Sweden", "USA", "Emerging", "Property", "Commodities", "Gold", "Treasury 20y")
-RULES = Config(ASSETS, n=3, max_shares=2, sell_rank=4)
+RULES = Config(ASSETS, n=3, sell_rank=4)
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()

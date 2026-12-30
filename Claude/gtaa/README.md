@@ -5,7 +5,7 @@ Once a month, rank a few very different assets by their average 3, 6 and 12-mont
 ## Suggested rules
 
 1. Rank the seven assets below on the last trading day of the month. Trade the next day.
-2. Hold three, a third each, with at most two share markets.
+2. Hold three, a third each. No limit on how many are share markets.
 3. Keep a holding until it falls below rank 4.
 4. No extra trend filter.
 
@@ -31,10 +31,11 @@ In SEK, 0.25% cost on every purchase and sale, cash earns nothing. Each figure i
 
 | | Yearly return | Range over trade days | Worst fall | 1997-2011 | 2012-2026 | Turnover |
 |---|---|---|---|---|---|---|
-| **Suggested rules** | 11.7% | 10.6 to 12.4% | -26% | 10.9% | 12.4% | 119% |
+| **Suggested rules** | 11.6% | 9.5 to 12.8% | -27% | 11.4% | 11.8% | 116% |
+| At most two share markets, sell below 4 | 11.7% | 10.6 to 12.4% | -26% | 10.9% | 12.4% | 119% |
 | Same assets, plain top 3 | 11.7% | 10.4 to 12.8% | -27% | 12.0% | 11.4% | 206% |
 | At most one share market, sell below 4 | 10.7% | 9.9 to 11.9% | -25% | 10.2% | 11.2% | 135% |
-| Suggested rules + 10-month average | 10.3% | 8.6 to 11.7% | -24% | 11.2% | 9.4% | 141% |
+| Suggested rules + 10-month average | 10.2% | 8.1 to 12.0% | -26% | 11.4% | 9.0% | 141% |
 | Wider set of 11 assets, top 3 | 10.1% | 9.0 to 11.4% | -29% | 11.6% | 8.7% | 295% |
 | Hold the same 7, equal weights | 8.9% | | -25% | 7.9% | 9.8% | |
 | Swedish shares | 9.0% | | -73% | 6.5% | 11.6% | |
@@ -44,11 +45,11 @@ All variants: `results/variants.csv` and `results/seven_assets.csv`.
 
 ## How far to trust it
 
-- **Expect less than 11.7%.** The seven assets were fixed before any result was seen, one or two per class, but they beat 98% of 80 random 7-asset sets drawn from the 11. The middle random set made 10.3%. Sets that did well in one half did not do well in the other (rank correlation -0.43).
+- **Expect less than 11.6%.** The seven assets were fixed before any result was seen, one or two per class, but they beat 98% of 80 random 7-asset sets drawn from the 11. The middle random set made 10.3%. Sets that did well in one half did not do well in the other (rank correlation -0.43).
 - **The basic idea holds up better than the details.** Rotation beat holding the same assets in all 80 sets over the whole period, but only in 64% of them since 2012.
 - **Most differences between variants are within chance** (`results/chance.txt`). Top 1 is clearly worse.
 - Selling below rank 4 was tried after seeing the first round of results. It is chosen because it nearly halves trading, not for return.
-- **With the real ETFs** (December 2011 to December 2026): 10.8%, against 8.6% for holding the seven, 11.8% for Swedish shares and 17.7% for US shares. Worst fall -22%, against -32% and -30%.
+- **With the real ETFs** (December 2011 to December 2026): 10.7%, against 8.6% for holding the seven, 11.8% for Swedish shares and 17.7% for US shares. Worst fall -22%, against -32% and -30%.
 - The rules lagged shares for most of the last ten years. Their advantage came mostly from 2000-2002 and 2008.
 
 ## Compared with Börslabbet

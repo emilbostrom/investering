@@ -92,7 +92,7 @@ def etf():
                 if any(a not in src for a in s):
                     continue
                 for r in (0, 4):
-                    f = [run(src, Config(s, offset=o, sell_rank=r, max_shares=2), start) for o in OFFSETS]
+                    f = [run(src, Config(s, offset=o, sell_rank=r), start) for o in OFFSETS]
                     q = pd.DataFrame([stats(x[0]) for x in f])
                     print(f"  {n:28s} {lab:9s} {'sell below 4' if r else 'sell below 3'}  {q['return'].mean()*100:5.1f}% ({q['return'].min()*100:.1f} to {q['return'].max()*100:.1f})  worst fall {q['worst fall'].mean()*100:.0f}%")
             q = stats(hold(px, s, start)); print(f"  {n:28s} ETF       just hold     {q['return']*100:5.1f}%  worst fall {q['worst fall']*100:.0f}%")
