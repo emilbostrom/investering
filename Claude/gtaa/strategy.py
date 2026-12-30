@@ -22,6 +22,8 @@ class Config:
     fixed: str = ""            # an asset always held in one slot
     cost: float = 0.0025       # per side: commission, spread and currency fee
     cash: float = 0.0          # yearly interest on cash
+    costs: tuple = ()          # ((asset, cost per side), ...) where it differs from `cost`
+    gap: int = 0               # days new purchases wait in cash for the sale to settle
     offset: int = 0            # trading days after month end when the signal is read
 
 
@@ -65,16 +67,23 @@ def run(px, c, start=None):
     out, log, traded = np.full(len(idx), np.nan), {}, 0.0
     out[days[0] + 1] = 1.0
     day_cash = (1 + c.cash) ** (1 / 261) - 1
+    fee = np.array([dict(c.costs).get(a, c.cost) for a in px.columns])
     held = []
     for i, d in enumerate(days):
         t, end = d + 1, days[i + 1] + 1 if i + 1 < len(days) else len(idx) - 1
         held = select(mom.iloc[d], good.iloc[d], held, c)
         new = np.array([1 / c.n if a in held else 0.0 for a in px.columns])
         turn = np.abs(new - w).sum()
-        value *= 1 - turn * c.cost
+        value *= 1 - (np.abs(new - w) * fee).sum()
         traded += turn / 2
         log[idx[t]] = held
         seg = P[t:end + 1] / P[t]
+        if c.gap and i:
+            g = min(c.gap, end - t)
+            late = np.ones_like(seg)
+            late[g:] = P[t + g:end + 1] / P[t + g]
+            part = np.divide(np.minimum(w, new), new, out=np.zeros_like(new), where=new > 0)  # already owned
+            seg = seg * part + late * (1 - part)
         cash = (1 - new.sum()) * (1 + day_cash) ** np.arange(end - t + 1)
         grow = np.where(new > 0, np.nan_to_num(seg) * new, 0)
         path = grow.sum(1) + cash

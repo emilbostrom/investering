@@ -1,0 +1,48 @@
+Fund against ETF, yearly return in SEK after fees, over the time both existed
+  Sweden         XACT-SVERIGE.ST     11.9   LF Sverige Index            12.9   from 2009-02   correlation 0.98
+  Sweden         XACT-SVERIGE.ST     11.9   SEB Sverige Indexnära       13.5   from 2009-02   correlation 0.98
+  Sweden         XACT-SVERIGE.ST     11.9   Avanza Zero                 13.5   from 2009-02   correlation 0.95
+  USA            SXR8.DE             16.5   LF USA Index                16.2   from 2010-12   correlation 0.97
+  USA            SXR8.DE             16.5   DNB USA Index               15.4   from 2010-12   correlation 0.95
+  Emerging       EUNM.DE              8.7   LF Tillväxtmarknad Index     6.9   from 2014-08   correlation 0.96
+  Emerging       EUNM.DE              7.7   DNB Emerging Markets Index   6.9   from 2018-05   correlation 0.97
+  Europe         EUNK.DE              9.2   LF Europa Index              8.5   from 2009-11   correlation 0.97
+  Japan          EUNN.DE              9.6   LF Japan Index               9.2   from 2009-11   correlation 0.92
+  Property       SPYJ.DE              8.0   LF Fastighetsfond           13.7   from 2009-01   correlation 0.57
+  Treasury 20y   IS04.DE              1.0   AMF Räntefond Lång           1.2   from 2015-05   correlation 0.42
+  Swedish bonds  XACT-OBLIGATION.ST   0.6   AMF Räntefond Lång           1.2   from 2016-03   correlation 0.95
+  Swedish bonds  XACT-OBLIGATION.ST   0.6   SEB Obligationsfond SEK      0.6   from 2016-03   correlation 0.96
+  Swedish bonds  XACT-OBLIGATION.ST   0.6   LF Lång Räntefond            0.4   from 2016-03   correlation 0.85
+
+From 2011-12-01
+                                       return %  low  high  worst fall %  turnover %
+variant                                                                             
+7 ETFs                                     10.9  8.7  12.5         -22.5       113.9
+Funds for the 3 share markets, 4 ETFs      11.0  8.9  12.6         -22.2       111.6
+  same, no waiting days                    11.0  9.0  12.7         -22.4       111.6
+  same, 5 waiting days                     10.9  8.7  12.8         -22.1       111.6
+Funds for Sweden and USA, 5 ETFs           10.9  8.7  12.6         -22.5       112.1
+Funds for shares and bonds, 3 ETFs         10.3  8.9  12.7         -22.9       131.0
+Only funds (7)                             10.6  9.4  11.7         -35.3       149.0
+Only funds, no property (6)                 9.3  8.6  10.0         -29.3       132.7
+Funds + gold ETF (7)                        9.7  8.6  11.2         -25.5       146.5
+Hold the 7 ETFs                             8.7  NaN   NaN         -20.8         NaN
+
+From 2017-03-01
+                                       return %  low  high  worst fall %  turnover %
+variant                                                                             
+7 ETFs                                     10.6  8.0  12.4         -21.6       123.9
+Funds for the 3 share markets, 4 ETFs      10.4  8.4  12.9         -22.2       125.7
+  same, no waiting days                    10.4  8.5  13.1         -22.4       125.8
+  same, 5 waiting days                     10.4  7.8  13.2         -22.1       125.7
+Funds for Sweden and USA, 5 ETFs           10.4  7.8  12.9         -22.2       125.0
+Funds for shares and bonds, 3 ETFs         10.7  9.2  13.6         -22.9       128.7
+Only funds (7)                              9.2  7.9  10.3         -35.3       146.3
+Only funds, no property (6)                 7.7  7.0   8.5         -29.3       136.9
+Funds + gold ETF (7)                        9.2  8.0  11.0         -25.0       150.6
+Hold the 7 ETFs                             9.5  NaN   NaN         -20.8         NaN
+
+Same price data since 1997, only trading terms differ
+  ETF terms                            11.6%
+  share markets free, 3 waiting days   11.6%
+  share markets free, no waiting       11.9%

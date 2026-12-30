@@ -61,6 +61,19 @@ def test_rules():
     assert select(m, ok, [], Config(A)) == ["Sweden", "Emerging"]
 
 
+def test_costs_and_gap():
+    base, h, _ = run(px, Config(A, cost=.002), "2001-03-01")
+    same = run(px, Config(A, cost=9, costs=tuple((a, .002) for a in A)), "2001-03-01")[0]
+    assert np.allclose(base, same)
+    # With a gap, a purchase earns nothing for the first days while an old holding does.
+    c0, c3 = (run(px, Config(A, n=1, cost=0, gap=g), "2001-03-01")[0] for g in (0, 3))
+    k = list(h1 := run(px, Config(A, n=1, cost=0), "2001-03-01")[1])
+    i = next(j for j in range(1, len(k)) if h1[k[j]] != h1[k[j - 1]])
+    j = px.index.get_loc(k[i])
+    assert abs(c3.loc[px.index[j + 3]] / c3.loc[k[i]] - 1) < 1e-12
+    assert np.allclose(c3.loc[px.index[j + 3]:px.index[j + 9]].pct_change()[1:], c0.loc[px.index[j + 3]:px.index[j + 9]].pct_change()[1:])
+
+
 if __name__ == "__main__":
     for k, f in list(globals().items()):
         if k.startswith("test_"):

@@ -59,6 +59,31 @@ All variants: `results/variants.csv` and `results/seven_assets.csv`.
 
 My copy without small caps and short rates made 8.9% for 2010-2025 before costs, and 8.3% for 2000-2009 against their 13.2%. In 2000-2003 the copy had only two safe assets, so its third slot kept going to falling share markets. That is the likely reason for the gap, not a proven one. Like them, I found that a trend filter adds no return, and that top 3 beats top 1.
 
+## Funds instead of ETFs
+
+`python funds.py`, then `python fund_backtest.py`. Fees and daily prices come from Avanza's public fund pages. Full output: `results/funds.txt`.
+
+- Gold and broad commodities have no simple Swedish index fund that I found, so those stay as ETFs.
+- LF Sverige Index and LF USA Index did about as well as their ETFs. LF Tillväxtmarknad Index trailed EUNM by 1.8 points a year
+  since 2014, and DNB's emerging markets fund trailed it by 0.8 since 2018.
+- With three waiting days when switching, using funds for Sweden and USA gave the same result as only ETFs since December 2011: 10.9%.
+- Only funds gave 9.3 to 10.6% with worst falls of 29 to 35%, because gold and commodities are missing.
+- Assumed: no commission on funds, 0.25% per ETF trade in Germany, 0.10% for XACT. Minimum commissions are not included.
+
+## Together with the stock strategy
+
+`python ../momentum/curves.py`, then `python combine.py`. Full output: `results/combine.txt`.
+
+| Return / worst fall | Only stocks | 50/50 | Only rotation |
+|---|---|---|---|
+| Swedish momentum, real ETFs, Dec 2016 - Nov 2025 | 13.8% / -48% | 12.9% / -33% | 10.1% / -22% |
+| European large companies instead, 2001-2026 | 14.5% / -39% | 13.3% / -32% | 11.0% / -27% |
+| Helsinki instead, 2001-2023 | 11.1% / -58% | 11.7% / -31% | 10.6% / -27% |
+
+Money is moved back to the chosen split once a year. The monthly correlation is 0.26 to 0.33. The F-Score rule is not included.
+The stock figures are probably too high, as the data only holds companies that survived. European and Helsinki returns are in local currency.
+In the short Swedish period, simply holding the seven ETFs was almost as good a partner (12.2% / -33%) as rotation.
+
 ## Data
 
 - Yahoo Finance, dividends included. US funds with long histories stand in for the ETFs: EWD, VFINX, VEIEX, VGSIX, PCRIX then DBC, VUSTX. `results/etf.txt` compares them with the real ETFs. They match well for shares and bonds, less well for property and commodities.

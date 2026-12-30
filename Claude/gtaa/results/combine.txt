@@ -1,0 +1,41 @@
+
+Swedish momentum + rotation with the real ETFs, 2016-12-01 to 2025-11-13
+                                  return %   low  high  swings %  worst fall %  worst 12 months %  days >10% down %
+100% stocks / 0% rotation             13.8  10.9  15.8      24.4         -48.1              -26.8              64.1
+75% stocks / 25% rotation             13.5  10.5  15.6      19.5         -39.2              -20.3              54.9
+50% stocks / 50% rotation             12.9   9.6  15.0      15.0         -33.4              -14.1              37.1
+25% stocks / 75% rotation             11.8   8.4  13.9      11.6         -27.9               -9.0              13.9
+0% stocks / 100% rotation             10.1   6.6  12.2      10.5         -21.6               -8.3              11.6
+50% stocks / 50% cash                  8.3   6.8   9.3      12.7         -27.4              -14.1              49.9
+Swedish index                         10.6  10.6  10.6      16.0         -31.6              -20.9              28.0
+50% stocks / 50% Swedish index        12.9  11.4  14.0      18.1         -37.4              -22.7              42.6
+hold the 7 ETFs                        8.8   8.8   8.8       8.8         -20.8               -3.3               4.4
+50% stocks / 50% hold the 7 ETFs      12.2  10.7  13.3      14.4         -33.2              -14.1              36.9
+Monthly correlation 0.33. In the worst tenth of stock months (-10.5% on average) rotation made -0.9%
+Years: 2017 23/10  2018 -13/-5  2019 27/23  2020 86/-2  2021 62/33  2022 -24/0  2023 -11/4  2024 24/26  2025 -6/10
+
+European large-company momentum (stand-in) + rotation with long funds, 2000-12-27 to 2026-12-28
+                                return %   low  high  swings %  worst fall %  worst 12 months %  days >10% down %
+100% stocks / 0% rotation           14.5  13.1  15.5      16.9         -39.1              -28.0              37.8
+75% stocks / 25% rotation           14.1  12.7  15.0      13.9         -35.1              -20.6              29.4
+50% stocks / 50% rotation           13.3  12.0  14.3      11.7         -31.9              -20.7              16.8
+25% stocks / 75% rotation           12.3  10.9  13.3      10.8         -28.6              -21.2              11.8
+0% stocks / 100% rotation           11.0   9.5  11.9      11.6         -26.9              -22.3              15.5
+50% stocks / 50% cash                7.8   7.1   8.3       8.9         -21.6              -15.0              16.9
+Swedish index                        7.5   7.5   7.5      19.0         -63.1              -44.0              49.3
+50% stocks / 50% Swedish index      11.5  10.7  11.9      15.5         -43.6              -33.0              39.3
+Monthly correlation 0.29. In the worst tenth of stock months (-7.3% on average) rotation made -1.4%
+Years: 2001 2/16  2002 -8/-15  2003 14/12  2004 -0/10  2005 18/32  2006 47/9  2007 -7/14  2008 -15/8  2009 39/16  2010 41/13  2011 -12/3  2012 23/6  2013 46/16  2014 11/33  2015 7/4  2016 33/11  2017 13/7  2018 -12/1  2019 33/26  2020 36/-7  2021 42/35  2022 -22/5  2023 25/2  2024 26/27  2025 78/7  2026 -13/13
+
+Helsinki momentum (stand-in) + rotation with long funds, 2000-12-27 to 2023-11-13
+                                return %   low  high  swings %  worst fall %  worst 12 months %  days >10% down %
+100% stocks / 0% rotation           11.1  10.2  11.8      19.3         -58.2              -44.6              47.2
+75% stocks / 25% rotation           11.6  10.7  12.5      15.5         -44.0              -34.2              36.3
+50% stocks / 50% rotation           11.7  10.7  12.7      12.6         -31.1              -26.1              22.3
+25% stocks / 75% rotation           11.4  10.2  12.5      11.1         -27.7              -23.6              13.1
+0% stocks / 100% rotation           10.6   9.1  11.9      11.6         -26.9              -22.3              16.5
+50% stocks / 50% cash                6.5   6.1   7.0      10.0         -33.2              -23.5              27.1
+Swedish index                        6.2   6.2   6.2      19.6         -63.1              -44.0              55.4
+50% stocks / 50% Swedish index       8.9   8.5   9.3      17.7         -57.2              -44.3              46.6
+Monthly correlation 0.26. In the worst tenth of stock months (-9.4% on average) rotation made -1.0%
+Years: 2001 1/16  2002 -16/-15  2003 28/12  2004 36/10  2005 36/32  2006 43/9  2007 -10/14  2008 -41/8  2009 52/16  2010 42/13  2011 -28/3  2012 32/6  2013 15/16  2014 5/33  2015 32/4  2016 7/11  2017 1/7  2018 -16/1  2019 26/26  2020 66/-7  2021 54/35  2022 -18/5  2023 -7/5
