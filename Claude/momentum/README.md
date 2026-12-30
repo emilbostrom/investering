@@ -229,6 +229,9 @@ Rules used by default: average 3/6/12-month return, at least 5 MSEK traded per d
 below rank 30, no new buys while OMXSPI is below its 10-month average, and no new buys with an F-Score of 0-3. A low F-Score
 does not force a sale. A share with missing accounts is flagged, not removed.
 
+- **Prefer Börsdata's F-Score.** On 71 companies the score calculated from Yahoo was the same as Börsdata's for 23% and within one point
+  for 55%, so it is a poor substitute. (The comparison only held companies with at least 4 from Börsdata.)
+- Do not filter the export on F-Score: a share you own that drops below the limit would go missing instead of being kept.
 - The F-Score rule has **not been backtested**: Yahoo's account history is too short.
 - The script places no orders. `tickers.csv` stores the Yahoo ticker for each company. Tickers are matched by comparing Yahoo's
   returns with Börsdata's, and can be corrected by hand.
