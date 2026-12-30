@@ -12,7 +12,8 @@ Only a short Swedish backtest was possible, see below.
    of shares). The six ranks count equally, are averaged and ranked again, 100 = cheapest.
 3. Keep the cheapest 40% (`--cheapest 20` for a stricter limit).
 4. **Momentum**: sort those by the average 3, 6 and 12-month return and own the top 10, equally much in each.
-5. **Once a year**: sell what is no longer among the 20 strongest of the cheap ones, and buy the best new ones.
+5. **Every quarter** (end of February, May, August and November, after the reports): sell what is no longer among the 20 strongest
+   of the cheap ones, and buy the best new ones. Leave the rest alone.
 
 ## Export
 Börsdata ID, name, volume (50-day average, MSEK), market value, P/B, P/E, P/S, EV/EBITDA, P/FCF, dividend yield, number of shares
@@ -27,7 +28,7 @@ Do not commit the export, it is Börsdata's data.
 | Counts as cheap | cheapest 10% | cheapest 40% | cheapest 40% |
 | Momentum | 6 months | 3, 6 and 12 months | 3, 6 and 12 months |
 | Shares | 25 or 50 | 10 | 10 |
-| Rebalancing | yearly, average of 12 start months | yearly | yearly, with a sell limit |
+| Rebalancing | yearly, average of 12 start months | yearly | quarterly, with a sell limit |
 | Universe | over 200 MUSD | over 2 000 MSEK, no financials | the same as Börslabbet |
 
 - Börslabbet keeps the cheapest 40% and buys the strongest quarter of those, 10% of all companies
@@ -54,6 +55,11 @@ Free accounts from Yahoo, May 2023 to December 2026, 106-147 companies, 0.35% pe
   the average of 12 start months. The 20% limit did better here, but a limit should not be chosen from under four years.
 - Yahoo's ratios rank companies like Börsdata's for P/B, P/S and market value (0.95 or more), less so for P/E (0.69) and P/FCF (0.37), partly because
   Börsdata uses the last twelve months.
+
+## How often (`how_often.py`)
+Average of 12 start months, May 2023 to December 2026: renewing all ten yearly 21.3% a year (67% of the money replaced per year), quarterly with
+the sell limit 29.8% (111%), four sets of three shares held a year each 18.7% (88%). The gaps in return are mostly luck. Börslabbet's 2001-2021
+[study](https://borslabbet.se/studie-ombalansera-oftare-med-banding/), before costs, found 20.9% yearly and 22.0% quarterly with a sell limit.
 
 ## Published results
 Sweden 2001-2021, Börslabbet: 19.2% a year with yearly rebalancing, worst fall 58%, index 10.1% and 54%.
