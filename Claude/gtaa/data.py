@@ -21,9 +21,11 @@ LONG = {"Sweden": "EWD", "USA": "VFINX", "Europe": "VEURX", "Japan": "EWJ", "Eme
 # Asset -> ETF tradable from Sweden: (Yahoo ticker, currency). Gold is 4GLD because Yahoo mixes
 # another currency into the history of 8PSG.DE.
 ETF = {"Sweden": ("XACT-SVERIGE.ST", "SEK"), "USA": ("SXR8.DE", "EUR"), "Europe": ("EUNK.DE", "EUR"), "Japan": ("EUNN.DE", "EUR"),
-       "Emerging": ("EUNM.DE", "EUR"), "Swedish small": ("XACT-SMABOLAG.ST", "SEK"), "Property": ("IQQ6.DE", "EUR"),
-       "Commodities": ("EXXY.DE", "EUR"), "Gold": ("4GLD.DE", "EUR"), "Treasury 20y": ("IS04.DE", "EUR"),
+       "Emerging": ("EUNM.DE", "EUR"), "Swedish small": ("XACT-SMABOLAG.ST", "SEK"), "Property": ("SPYJ.DE", "EUR"),
+       "Commodities": ("SXRS.DE", "EUR"), "Gold": ("4GLD.DE", "EUR"), "Treasury 20y": ("IS04.DE", "EUR"),
        "Treasury 7-10y": ("IUSM.DE", "EUR"), "Swedish bonds": ("XACT-OBLIGATION.ST", "SEK")}
+# A near-identical older fund, for the years before the ETF started.
+OLDER = {"SPYJ.DE": "IQQ6.DE", "SXRS.DE": "EXXY.DE"}
 
 
 def yahoo(t):
@@ -52,7 +54,7 @@ def splice(new, old):
 
 
 def build(fx_file, gold_file):
-    names = {x for v in LONG.values() for x in ([v] if isinstance(v, str) else v)} | {t for t, _ in ETF.values()} | {"SEK=X", "EURSEK=X"}
+    names = {x for v in LONG.values() for x in ([v] if isinstance(v, str) else v)} | {t for t, _ in ETF.values()} | set(OLDER.values()) | {"SEK=X", "EURSEK=X"}
     with ThreadPoolExecutor(6) as ex:
         raw = dict(zip(names, ex.map(yahoo, names)))
     fed = pd.read_csv(fx_file, skiprows=lambda i: i in range(1, 6), index_col=0, low_memory=False)
@@ -63,6 +65,8 @@ def build(fx_file, gold_file):
     gold = pd.read_csv(gold_file, index_col=0, parse_dates=True)["US dollar (USD)"].dropna()
     usd, eur = splice(raw["SEK=X"], fed), raw["EURSEK=X"]
     raw["SXR8.DE"] = raw["SXR8.DE"]["2010-11-01":]  # quoted in another currency before this
+    for t, o in OLDER.items():
+        raw[t] = splice(raw[t], raw[o])
     days = pd.bdate_range("1995-01-02", max(s.index[-1] for s in raw.values()))
     on = lambda s: s.reindex(days.union(s.index)).ffill().reindex(days)
     long = {}

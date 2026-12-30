@@ -14,12 +14,13 @@ Once a month, rank a few very different assets by their average 3, 6 and 12-mont
 | Swedish shares | XACT Sverige | XACT-SVERIGE.ST | SE0001056045 | 0.15% |
 | US shares | iShares Core S&P 500 | SXR8, Xetra | IE00B5BMR087 | 0.07% |
 | Emerging markets | iShares MSCI EM (Acc) | EUNM, Xetra | IE00B4L5YC18 (*) | about 0.18% (*) |
-| Property | iShares Developed Markets Property Yield | IQQ6, Xetra | IE00B1FZS350 | 0.59% |
-| Commodities | iShares Diversified Commodity Swap | EXXY, Xetra | DE000A0H0728 | 0.46% |
+| Property | SPDR Dow Jones Global Real Estate | SPYJ, Xetra | IE00B8GF1M35 | 0.40% |
+| Commodities | iShares Diversified Commodity Swap | SXRS, Xetra | IE00BDFL4P12 | 0.19% |
 | Gold | Xetra-Gold | 4GLD, Xetra | DE000A0S9GB0 | 0%, custody may be charged |
 | Long US government bonds | iShares $ Treasury 20+yr | IS04, Xetra | IE00BSKRJZ44 | 0.07% |
 
-(*) From memory, not confirmed by a source. Fees are mostly from third-party sites. Whether your broker offers each one has not been checked.
+(*) From memory, not confirmed by a source. Fees are mostly from third-party sites. All seven were found in Montrose's instrument search on 30 December 2026. Minimum commission per ETF was not shown there.
+IQQ6 and EXXY, the first choices for property and commodities, were not listed. SPYJ and SXRS move almost identically (monthly correlation 0.99 and 1.00), and the ETF test uses the older funds for the years before they started.
 
     python today.py --held "Gold,Sweden,USA"
 
@@ -49,7 +50,7 @@ All variants: `results/variants.csv` and `results/seven_assets.csv`.
 - **The basic idea holds up better than the details.** Rotation beat holding the same assets in all 80 sets over the whole period, but only in 64% of them since 2012.
 - **Most differences between variants are within chance** (`results/chance.txt`). Top 1 is clearly worse.
 - Selling below rank 4 was tried after seeing the first round of results. It is chosen because it nearly halves trading, not for return.
-- **With the real ETFs** (December 2011 to December 2026): 10.7%, against 8.6% for holding the seven, 11.8% for Swedish shares and 17.7% for US shares. Worst fall -22%, against -32% and -30%.
+- **With the real ETFs** (December 2011 to December 2026): 10.9%, against 8.7% for holding the seven, 11.8% for Swedish shares and 17.7% for US shares. Worst fall -23%, against -32% and -30%.
 - The rules lagged shares for most of the last ten years. Their advantage came mostly from 2000-2002 and 2008.
 
 ## Compared with Börslabbet
