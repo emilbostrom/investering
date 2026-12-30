@@ -12,7 +12,7 @@ Only a short Swedish backtest was possible, see below.
    of shares). The six ranks count equally, are averaged and ranked again, 100 = cheapest.
 3. Keep the cheapest 40% (`--cheapest 20` for a stricter limit).
 4. **Momentum**: sort those by the average 3, 6 and 12-month return and own the top 10, equally much in each.
-5. **Every quarter** (end of February, May, August and November, after the reports): sell what is no longer among the 20 strongest
+5. **Every quarter** (the 15th of March, June, September and December, after the reports): sell what is no longer among the 20 strongest
    of the cheap ones, and buy the best new ones. Leave the rest alone.
 
 ## Export

@@ -124,3 +124,5 @@ Run each strategy as two halves with separate holdings, ten trading days apart (
 change, but the choice of day matters far less: over three years the best and worst day differed by 8.0 points a year with one day and 3.3-4.2
 with two halves for the rotation, and 5.3-12.1 against 2.4-4.4 for momentum. Each half follows the monthly rules, so the trading costs per krona
 are the same apart from minimum fees.
+
+Chosen: two halves for the rotation (the 1st, and the 15th with `today.py --now`), one trade day for momentum.
