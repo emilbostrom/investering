@@ -99,3 +99,15 @@ In the short Swedish period, simply holding the seven ETFs was almost as good a 
     python test_strategy.py
     python backtest.py
     python robust.py assets|chance|published|etf|combine
+
+## Value, quality and trend funds beside the rotation (`sleeves.py`)
+
+    python sleeves.py --french DIR
+
+European portfolios from Kenneth French's library stand in for Swedish shares, April 1997 to October 2026, in SEK. Two points a year are
+taken off for costs, and the luck of owning only ten shares is added to the volatility (not to the worst fall). Pure value, not trending value.
+
+- 70/30 momentum: 12.5% a year, volatility 11.8%. 70/15/15 momentum/value: 11.9% and 11.4%. Return per volatility is the same.
+- Splitting the 30% wins slightly when single-share luck is larger or momentum's lead halves. Quality adds nothing beyond that.
+- Trend funds after their own fees: 10% lowered both return and volatility with Lynx Dynamic and SEB Asset Selection. DBMF kept the
+  return, but has only existed since 2019.
