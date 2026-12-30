@@ -1,0 +1,72 @@
+
+se
+                              CAGR %  Vol %  Sharpe  MaxDD %  Turnover x/yr  lowest day
+yours: gain                    13.72  25.70    0.63   -48.12           1.29       10.97
+slope                          11.52  25.83    0.55   -49.15           1.24        8.38
+slope x smoothness (Clenow)    14.39  26.15    0.65   -47.00           1.22       12.98
+gain x smoothness              12.90  25.92    0.60   -47.88           1.24       10.90
+gain without the biggest day   12.75  25.46    0.60   -47.74           1.47       10.24
+residual                       14.56  24.26    0.68   -47.35           1.23       13.43
+gain and residual, half each   14.55  25.25    0.66   -46.81           1.17       12.13
+30 strongest shares by how much of the six-month gain came on one day: average gain after 1 and 3 months, %
+            one  three
+group                
+steady    0.96   2.91
+middle    1.19   3.32
+one jump  0.99   1.95 
+one jump minus steady after 3 months: -0.96 points, t about -0.6 
+biggest day's share of the gain, median per group {'steady': 0.19, 'middle': 0.33, 'one jump': 0.66}
+
+nordic
+                              CAGR %  Vol %  Sharpe  MaxDD %  Turnover x/yr  lowest day
+yours: gain                     9.79  22.02    0.54   -41.03           1.23        7.23
+slope                          10.49  22.64    0.55   -45.90           1.16        8.45
+slope x smoothness (Clenow)    10.09  22.38    0.54   -45.27           1.21        8.61
+gain x smoothness              10.62  22.01    0.57   -39.13           1.20        9.94
+gain without the biggest day   12.88  21.57    0.67   -37.46           1.21       11.54
+residual                       12.61  20.03    0.69   -33.70           1.10       10.35
+gain and residual, half each   12.81  20.80    0.68   -33.88           1.10       11.04
+30 strongest shares by how much of the six-month gain came on one day: average gain after 1 and 3 months, %
+            one  three
+group                
+steady    0.64   2.29
+middle    1.18   3.62
+one jump  1.37   3.23 
+one jump minus steady after 3 months: 0.94 points, t about 0.7 
+biggest day's share of the gain, median per group {'steady': 0.22, 'middle': 0.38, 'one jump': 0.81}
+
+europe
+                              CAGR %  Vol %  Sharpe  MaxDD %  Turnover x/yr  lowest day
+yours: gain                    14.21  19.26    0.79   -39.10           1.30       12.82
+slope                          14.56  19.76    0.79   -41.01           1.19       13.39
+slope x smoothness (Clenow)    13.49  19.53    0.75   -40.92           1.25       12.46
+gain x smoothness              13.06  19.04    0.74   -39.22           1.24       12.85
+gain without the biggest day   13.15  18.54    0.76   -38.12           1.40       13.06
+residual                       12.88  16.57    0.81   -36.12           1.22       11.96
+gain and residual, half each   11.58  17.99    0.70   -42.52           1.17       10.87
+30 strongest shares by how much of the six-month gain came on one day: average gain after 1 and 3 months, %
+            one  three
+group                
+steady    0.91   3.16
+middle    0.94   3.15
+one jump  0.91   3.16 
+one jump minus steady after 3 months: -0.00 points, t about -0.0 
+biggest day's share of the gain, median per group {'steady': 0.18, 'middle': 0.29, 'one jump': 0.58}
+
+helsinki
+                              CAGR %  Vol %  Sharpe  MaxDD %  Turnover x/yr  lowest day
+yours: gain                    10.98  20.79    0.60   -58.20           0.44       10.12
+slope                          12.48  20.93    0.67   -58.96           0.42       11.73
+slope x smoothness (Clenow)    12.03  20.90    0.65   -60.72           0.44       10.87
+gain x smoothness              12.13  20.83    0.65   -60.46           0.43       10.82
+gain without the biggest day   10.73  20.08    0.61   -55.94           0.46       10.01
+residual                       10.52  19.85    0.60   -59.91           0.42        8.63
+gain and residual, half each   11.44  20.54    0.63   -62.07           0.41       10.88
+30 strongest shares by how much of the six-month gain came on one day: average gain after 1 and 3 months, %
+            one  three
+group                
+steady    1.01   3.07
+middle    1.12   3.24
+one jump  0.78   2.57 
+one jump minus steady after 3 months: -0.64 points, t about -0.7 
+biggest day's share of the gain, median per group {'steady': 0.26, 'middle': 0.59, 'one jump': 1.23}

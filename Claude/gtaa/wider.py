@@ -100,9 +100,9 @@ PLANS = {
 }
 
 
-def simulate(px, plan, offset, cost=COST):
+def simulate(px, plan, offset, cost=COST, mom=None):
     r = px.ffill().pct_change(fill_method=None).fillna(0).to_numpy()
-    mom = sum(px / px.shift(M * k) - 1 for k in (3, 6, 12)) / 3
+    mom = sum(px / px.shift(M * k) - 1 for k in (3, 6, 12)) / 3 if mom is None else mom
     col = {a: i for i, a in enumerate(px)}
     days = [d for d in signal_days(px.index, offset) if px.index[d] >= pd.Timestamp(START)]  # every month all holdings go back to their target weight
     w, out, traded, log = {}, {}, 0, []

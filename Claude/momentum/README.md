@@ -256,3 +256,21 @@ Eleven ways to size the shares, four markets, five start days, after costs. Aver
 
 Minervini's trend template and an 8% trailing stop (`minervini.py`) cut the return from 12.2% to 6.9% and 5.5% a year, average of four markets. After a
 stop the money waits for the next monthly check, unlike in his own trading. A 25% stop gave 11.1% with a smaller worst fall (-38% against -47%).
+
+## Other ways to measure momentum (`slope.py`, `../gtaa/slope_rotation.py`)
+
+Same rules, only the ranking differs. Average of four markets, after costs:
+
+| | Return | Volatility | Return/volatility | Worst fall |
+|---|---|---|---|---|
+| Gain over 3, 6 and 12 months (chosen) | 12.2% | 22.0% | 0.64 | -47% |
+| Slope of the curve | 12.3% | 22.3% | 0.64 | -49% |
+| Slope x smoothness (Clenow) | 12.5% | 22.2% | 0.65 | -48% |
+| Gain without the biggest day | 12.4% | 21.4% | 0.66 | -45% |
+| Residual momentum | 12.7% | 20.2% | 0.70 | -44% |
+
+- Residual momentum is the best candidate, but its lead (0.08, 5-95% range -0.02 to 0.18) could be luck, it lowered the return in Europe and Helsinki,
+  and it needs daily prices for every share.
+- Among the 30 strongest shares, those whose gain came mostly from one day did not reliably do worse over the next three months (-1.0, +0.9, 0.0 and -0.6
+  points in the four markets, none beyond chance).
+- Rotation: slope is within 0.5 points of the gain over 1997-2026, better before 2010 and worse after. With the real ETFs it was better.
