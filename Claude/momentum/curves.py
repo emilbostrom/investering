@@ -11,7 +11,7 @@ from validate import _init
 
 RULES = Config(sell_rank=30, no_buys_downtrend=True)
 OFFSETS = (0, 4, 8, 12, 16)
-MARKETS = {"se": 5e6, "europe": 5e6, "helsinki": 1e6}
+MARKETS = {"se": 5e6, "europe": 5e6, "helsinki": 1e6, "nordic": 2e6}
 
 
 def one(a):
