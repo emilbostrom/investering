@@ -111,3 +111,9 @@ taken off for costs, and the luck of owning only ten shares is added to the vola
 - Splitting the 30% wins slightly when single-share luck is larger or momentum's lead halves. Quality adds nothing beyond that.
 - Trend funds after their own fees: 10% lowered both return and volatility with Lynx Dynamic and SEB Asset Selection. DBMF kept the
   return, but has only existed since 2019.
+
+## How large a stock part? (`stock_share.py`)
+
+Real monthly history 1997-2026 with the stock part moved to an assumed return and Börslabbet's 21% volatility. Return per volatility is best at
+0% in stocks if they earn 12% a year, 30% if they earn 15-18%, and 50% if they earn Börslabbet's 26%. The worst fall grows from about
+24% with 30% in stocks to 27% with 40% and 34% with 50% (stocks earning 15%).
