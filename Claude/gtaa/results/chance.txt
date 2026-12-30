@@ -1,0 +1,33 @@
+Assets: Faber's 5 + Sweden                +0.6  90% range  -2.0 to  +3.0   better in 65%
+Assets: 7, one or two per class           +1.6  90% range  +0.0 to  +3.0   better in 95%
+Assets: Börslabbet style (7)              -0.0  90% range  -2.8 to  +2.6   better in 52%
+Assets: Börslabbet + commodities          -0.1  90% range  -2.6 to  +2.2   better in 51%
+Without Sweden                            +0.2  90% range  -0.8 to  +1.1   better in 67%
+Without gold                              -0.2  90% range  -1.4 to  +1.0   better in 43%
+Without commodities                       -0.5  90% range  -1.9 to  +0.7   better in 30%
+Without property                          +0.2  90% range  -0.7 to  +1.0   better in 66%
+Without bonds                             +0.3  90% range  -2.3 to  +2.6   better in 58%
+Swedish bonds instead of US               +0.4  90% range  -1.6 to  +2.3   better in 65%
+Top 1                                     -3.9  90% range  -6.5 to  -1.2   better in 1%
+Top 2                                     -0.7  90% range  -1.9 to  +0.7   better in 19%
+Top 4                                     +0.6  90% range  -0.3 to  +1.5   better in 87%
+Top 5                                     +0.5  90% range  -0.7 to  +1.7   better in 77%
+Top 6                                     -0.1  90% range  -1.8 to  +1.5   better in 48%
+Momentum 1+3+6+12                         -0.2  90% range  -0.5 to  +0.2   better in 19%
+Momentum 3                                -2.1  90% range  -4.4 to  +0.2   better in 6%
+Momentum 6                                -0.8  90% range  -2.5 to  +0.8   better in 21%
+Momentum 12                               -1.4  90% range  -3.0 to  +0.3   better in 8%
+Trend: above 10-month average             -0.3  90% range  -0.6 to  -0.0   better in 4%
+Trend: momentum above zero                -0.2  90% range  -0.5 to  +0.1   better in 18%
+At most 2 share markets                   -1.0  90% range  -2.1 to  +0.0   better in 5%
+At most 1 share market                    -1.3  90% range  -3.6 to  +0.7   better in 16%
+One per class (1 share, 1 bond)           -1.1  90% range  -3.7 to  +1.2   better in 22%
+At most 2 shares, 1 bond                  -0.6  90% range  -2.3 to  +0.9   better in 25%
+Sweden always one of the 3                -0.3  90% range  -2.4 to  +1.8   better in 43%
+Sell below rank 4                         +0.4  90% range  -0.3 to  +1.1   better in 85%
+Sell below rank 5                         +0.7  90% range  -0.4 to  +1.7   better in 86%
+Sell below rank 6                         -0.1  90% range  -1.6 to  +1.3   better in 45%
+7 assets top 3 minus holding the 7        +2.8  90% range  +0.8 to  +4.8   better in 99%
+7 assets top 3 minus Swedish shares       +2.6  90% range  -3.8 to  +9.0   better in 74%
+7 assets top 3 minus US shares            +1.0  90% range  -3.0 to  +4.9   better in 63%
+base minus holding the 11                 +2.0  90% range  -0.7 to  +4.7   better in 89%

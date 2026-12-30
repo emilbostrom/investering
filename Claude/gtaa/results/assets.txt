@@ -1,0 +1,9 @@
+      return  worst fall  97-11  12-26  hold  hold fall  hold 97-11  hold 12-26
+0.05     9.5       -33.4    9.1    8.0   7.5      -35.1         5.9         7.9
+0.25    10.0       -27.5   10.3    8.7   7.9      -29.5         6.5         8.8
+0.50    10.3       -26.5   11.0    9.8   8.2      -26.9         7.1         9.4
+0.75    10.8       -25.5   12.0   10.7   8.6      -24.9         7.6        10.2
+0.95    11.5       -23.6   12.6   11.7   9.0      -19.0         8.1        10.8
+rotation beat holding the same assets: whole period 100%, 97-11 100%, 12-26 64%
+rank correlation of the sets between halves: -0.43
+my 7-asset set: 98% of random sets were worse; 97-11 76%, 12-26 91%

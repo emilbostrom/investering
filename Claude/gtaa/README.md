@@ -1,0 +1,74 @@
+# Asset rotation in the style of Meb Faber's GTAA
+
+Once a month, rank a few very different assets by their average 3, 6 and 12-month return in SEK. Own the best three, a third each.
+
+## Suggested rules
+
+1. Rank the seven assets below on the last trading day of the month. Trade the next day.
+2. Hold three, a third each, with at most two share markets.
+3. Keep a holding until it falls below rank 4.
+4. No extra trend filter.
+
+| Asset | ETF | Yahoo / exchange ticker | ISIN | Yearly fee |
+|---|---|---|---|---|
+| Swedish shares | XACT Sverige | XACT-SVERIGE.ST | SE0001056045 | 0.15% |
+| US shares | iShares Core S&P 500 | SXR8, Xetra | IE00B5BMR087 | 0.07% |
+| Emerging markets | iShares MSCI EM (Acc) | EUNM, Xetra | IE00B4L5YC18 (*) | about 0.18% (*) |
+| Property | iShares Developed Markets Property Yield | IQQ6, Xetra | IE00B1FZS350 | 0.59% |
+| Commodities | iShares Diversified Commodity Swap | EXXY, Xetra | DE000A0H0728 | 0.46% |
+| Gold | Xetra-Gold | 4GLD, Xetra | DE000A0S9GB0 | 0%, custody may be charged |
+| Long US government bonds | iShares $ Treasury 20+yr | IS04, Xetra | IE00BSKRJZ44 | 0.07% |
+
+(*) From memory, not confirmed by a source. Fees are mostly from third-party sites. Whether your broker offers each one has not been checked.
+
+    python today.py --held "Gold,Sweden,USA"
+
+prints the ranking and what to sell and buy. It stops if prices are old or jump oddly.
+
+## Results, April 1997 to December 2026
+
+In SEK, 0.25% cost on every purchase and sale, cash earns nothing. Each figure is the average of ten different trade days in the month.
+
+| | Yearly return | Range over trade days | Worst fall | 1997-2011 | 2012-2026 | Turnover |
+|---|---|---|---|---|---|---|
+| **Suggested rules** | 11.7% | 10.6 to 12.4% | -26% | 10.9% | 12.4% | 119% |
+| Same assets, plain top 3 | 11.7% | 10.4 to 12.8% | -27% | 12.0% | 11.4% | 206% |
+| At most one share market, sell below 4 | 10.7% | 9.9 to 11.9% | -25% | 10.2% | 11.2% | 135% |
+| Suggested rules + 10-month average | 10.3% | 8.6 to 11.7% | -24% | 11.2% | 9.4% | 141% |
+| Wider set of 11 assets, top 3 | 10.1% | 9.0 to 11.4% | -29% | 11.6% | 8.7% | 295% |
+| Hold the same 7, equal weights | 8.9% | | -25% | 7.9% | 9.8% | |
+| Swedish shares | 9.0% | | -73% | 6.5% | 11.6% | |
+| US shares | 11.0% | | -52% | 4.5% | 17.7% | |
+
+All variants: `results/variants.csv` and `results/seven_assets.csv`.
+
+## How far to trust it
+
+- **Expect less than 11.7%.** The seven assets were fixed before any result was seen, one or two per class, but they beat 98% of 80 random 7-asset sets drawn from the 11. The middle random set made 10.3%. Sets that did well in one half did not do well in the other (rank correlation -0.43).
+- **The basic idea holds up better than the details.** Rotation beat holding the same assets in all 80 sets over the whole period, but only in 64% of them since 2012.
+- **Most differences between variants are within chance** (`results/chance.txt`). Top 1 is clearly worse.
+- Selling below rank 4 was tried after seeing the first round of results. It is chosen because it nearly halves trading, not for return.
+- **With the real ETFs** (December 2011 to December 2026): 10.8%, against 8.6% for holding the seven, 11.8% for Swedish shares and 17.7% for US shares. Worst fall -22%, against -32% and -30%.
+- The rules lagged shares for most of the last ten years. Their advantage came mostly from 2000-2002 and 2008.
+
+## Compared with Börslabbet
+
+[Their study](https://borslabbet.se/global-trendfoljning/) uses the same momentum and top 3, on Sweden, Europe, USA, Japan, emerging markets, Swedish small caps, Swedish bonds, Swedish short rates and gold. They report 18.5% a year for 1972-2025 without costs, but 10.6% for 2010-2025, when a world index made 12.9%.
+
+My copy without small caps and short rates made 8.9% for 2010-2025 before costs, and 8.3% for 2000-2009 against their 13.2%. In 2000-2003 the copy had only two safe assets, so its third slot kept going to falling share markets. That is the likely reason for the gap, not a proven one. Like them, I found that a trend filter adds no return, and that top 3 beats top 1.
+
+## Data
+
+- Yahoo Finance, dividends included. US funds with long histories stand in for the ETFs: EWD, VFINX, VEIEX, VGSIX, PCRIX then DBC, VUSTX. `results/etf.txt` compares them with the real ETFs. They match well for shares and bonds, less well for property and commodities.
+- Commodities enter in 2003, when their history is long enough.
+- Swedish bonds before 2016 are US Treasury returns without the currency move, only a rough stand-in. The suggested rules do not use them.
+- USD/SEK before 2001 is from the Federal Reserve and gold before 2000 from a Kaggle file.
+- Taxes are not included.
+
+## Run it
+
+    pip install -r requirements.txt
+    python data.py --fx exchange_rates.csv --gold Daily_Gold_Price_on_World.csv   # the two Kaggle files named in data.py
+    python test_strategy.py
+    python backtest.py
+    python robust.py assets|chance|published|etf|combine
