@@ -44,9 +44,16 @@ def order(m, names):
     return list(x.sort_values(ascending=False, kind="stable").index)
 
 
-def take(rank, held, n, keep):
-    kept = [a for a in rank[:keep] if a in held][:n]
-    return kept + [a for a in rank if a not in kept][:n - len(kept)]
+US = {"USA", "Nasdaq", "US small", "US value", "US growth", *SECTORS}
+
+
+def take(rank, held, n, keep, max_us=None):
+    """Keep what is held and still ranks among the `keep` best, then fill up from the top, with at most max_us US markets."""
+    out = []
+    for a in [a for a in rank[:keep] if a in held] + rank:
+        if len(out) < n and a not in out and not (max_us is not None and a in US and sum(x in US for x in out) >= max_us):
+            out.append(a)
+    return out
 
 
 def flat(menu, n=3, keep=4):
@@ -54,7 +61,7 @@ def flat(menu, n=3, keep=4):
     return lambda m, held: {a: 1 / n for a in take(order(m, menu), held, n, keep)}
 
 
-def layered(menu, per=1, keep=2):
+def layered(menu, per=1, keep=2, max_us=None):
     """Today's rule decides how much goes to shares. That part then goes to the strongest of a wider share menu, `per` markets for each third."""
     state = []
 
@@ -62,7 +69,7 @@ def layered(menu, per=1, keep=2):
         state[:] = take(order(m, BASE), state, 3, 4)
         k = sum(a in SHARES for a in state)
         w = {a: 1 / 3 for a in state if a not in SHARES}
-        return {**w, **{a: 1 / 3 / per for a in take(order(m, menu), held, k * per, max(k * per * keep, 1))}} if k else w
+        return {**w, **{a: 1 / 3 / per for a in take(order(m, menu), held, k * per, max(k * per * keep, 1), max_us)}} if k else w
     f.state = state
     return f
 

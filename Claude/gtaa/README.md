@@ -166,3 +166,6 @@ sold when they fall below twice the number owned. A long list in one step fills 
 - **Without Nasdaq the gain is gone** in the real ETFs (10.7%) and halved in the long history. Nasdaq is on the list because it is known to have done well.
 - Better in 16 of 30 years. In a bootstrap 94% of draws had a higher return and 69% a higher return per volatility, before allowing for 14 tries.
 - `today.py --wide` runs it. Montrose: SXRV 4078, ZPRR 4675, QDVI 8153.
+
+**Chosen on 31 December 2026:** the half reviewed on the 1st keeps the ordinary rule, the half reviewed on the 15th uses two steps with at most two US share
+ETFs. The limit cost under 0.1 points a year in both tests. Monthly: `today.py --wide --now --held "..." --since <date of the first purchase's prices>`.

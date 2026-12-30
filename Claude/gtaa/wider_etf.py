@@ -13,6 +13,7 @@ FILE = data.CACHE / "wider_etf.parquet"
 MENU = w.SHARES + ("Nasdaq", "US small", "US value")
 G = MENU + ("US growth",)
 PLANS = {"Today: 7 ETFs, own 3": lambda: w.flat(w.BASE), "One list of 10, own 3": lambda: w.flat(w.BASE + MENU[3:], 3, 4), "Two steps, 6 share ETFs": lambda: w.layered(MENU),
+         "Two steps, 6 share ETFs, max 2 US": lambda: w.layered(MENU, max_us=2),
          "Two steps, Nasdaq added only": lambda: w.layered(w.SHARES + ("Nasdaq",)), "Two steps, no Nasdaq": lambda: w.layered(w.SHARES + MENU[4:]),
          "Always Nasdaq instead of USA": lambda: w.flat(tuple("Nasdaq" if a == "USA" else a for a in w.BASE))}
 
@@ -33,7 +34,7 @@ def build():
 
 def job(a):
     n, o, menu = a
-    p = PLANS[n]() if menu == "etf" else w.layered(G[:-1]) if n == "wide" else w.flat(w.BASE)
+    p = PLANS[n]() if menu == "etf" else w.flat(w.BASE) if n == "today" else w.layered(MENU, max_us=2 if "max" in n else None)
     w.START = "2012-01-01" if menu == "etf" else "1997-03-01"
     r, t, log = w.simulate(pd.read_parquet(FILE if menu == "etf" else w.FILE), p, o)
     return n, menu, r, t, log
@@ -42,9 +43,9 @@ def job(a):
 if __name__ == "__main__":
     build()
     with ProcessPoolExecutor(4) as ex:
-        res = list(ex.map(job, [(n, o, "etf") for n in PLANS for o in range(20)] + [(n, o, "long") for n in ("today", "wide") for o in range(20)], chunksize=5))
+        res = list(ex.map(job, [(n, o, "etf") for n in PLANS for o in range(20)] + [(n, o, "long") for n in ("today", "wide", "wide, max 2 US") for o in range(20)], chunksize=5))
     for title, names, menu, f, t in (("Real ETFs, February 2012 to December 2026, 20 start days", PLANS, "etf", "2012", "2026"), ("Real ETFs 2012-2018", PLANS, "etf", "2012", "2018"), ("Real ETFs 2019-2026", PLANS, "etf", "2019", "2026"),
-                                    ("Same six share markets, long history 1997-2026", ("today", "wide"), "long", "1997", "2026"), ("long history 1997-2009", ("today", "wide"), "long", "1997", "2009"), ("long history 2010-2026", ("today", "wide"), "long", "2010", "2026")):
+                                    ("Same six share markets, long history 1997-2026", ("today", "wide", "wide, max 2 US"), "long", "1997", "2026"), ("long history 1997-2009", ("today", "wide", "wide, max 2 US"), "long", "1997", "2009"), ("long history 2010-2026", ("today", "wide", "wide, max 2 US"), "long", "2010", "2026")):
         print(f"\n{title}\n", pd.DataFrame({n: pd.DataFrame([{**w.measures(r[f:t]), "lowest day %": w.measures(r[f:t])["return %"], "traded %/yr": q * 100} for k, m, r, q, _ in res if k == n and m == menu]).agg({"return %": "mean", "vol %": "mean", "ratio": "mean", "worst fall %": "mean", "lowest day %": "min", "traded %/yr": "mean"}) for n in names}).T.round(2).to_string())
     y = pd.DataFrame({n: pd.concat([(1 + r).groupby(r.index.year).prod() - 1 for k, m, r, *_ in res if k == n and m == "long"], axis=1).mean(axis=1) * 100 for n in ("today", "wide")})
     y["gain"] = y.wide - y.today

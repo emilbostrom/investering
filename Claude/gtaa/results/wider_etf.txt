@@ -3,46 +3,52 @@ US small largest day 10% on 2020-03-12 ; correlation of months with the US fund 
 US value largest day 10% on 2020-03-12 ; correlation of months with the US fund 0.841
 
 Real ETFs, February 2012 to December 2026, 20 start days
-                               return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
-Today: 7 ETFs, own 3             10.78  11.06   0.99        -22.51          8.99       121.12
-One list of 10, own 3            11.30  12.28   0.93        -25.06          9.36       219.54
-Two steps, 6 share ETFs          12.40  11.94   1.04        -21.29          9.96       156.11
-Two steps, Nasdaq added only     12.34  11.60   1.07        -20.92          9.50       118.60
-Two steps, no Nasdaq             10.68  11.52   0.94        -22.84          8.79       143.46
-Always Nasdaq instead of USA     11.46  11.36   1.01        -21.49          9.62       128.10
+                                    return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
+Today: 7 ETFs, own 3                  10.78  11.06   0.99        -22.51          8.99       121.12
+One list of 10, own 3                 11.30  12.28   0.93        -25.06          9.36       219.54
+Two steps, 6 share ETFs               12.41  11.94   1.04        -21.29          9.96       156.11
+Two steps, 6 share ETFs, max 2 US     12.33  11.83   1.05        -21.53          9.48       158.30
+Two steps, Nasdaq added only          12.34  11.60   1.07        -20.92          9.50       118.60
+Two steps, no Nasdaq                  10.68  11.52   0.94        -22.84          8.79       143.46
+Always Nasdaq instead of USA          11.46  11.36   1.01        -21.49          9.62       128.10
 
 Real ETFs 2012-2018
-                               return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
-Today: 7 ETFs, own 3              8.51  10.96   0.80        -18.21          6.06       121.12
-One list of 10, own 3            11.10  12.03   0.94        -18.54          9.52       219.54
-Two steps, 6 share ETFs          10.14  12.00   0.86        -17.76          6.72       156.11
-Two steps, Nasdaq added only     10.84  11.68   0.94        -17.24          7.00       118.60
-Two steps, no Nasdaq              8.97  11.50   0.81        -18.18          6.67       143.46
-Always Nasdaq instead of USA      9.64  11.45   0.85        -18.04          7.69       128.10
+                                    return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
+Today: 7 ETFs, own 3                   8.51  10.96   0.80        -18.21          6.06       121.12
+One list of 10, own 3                 11.10  12.03   0.94        -18.54          9.52       219.54
+Two steps, 6 share ETFs               10.14  12.00   0.86        -17.76          6.72       156.11
+Two steps, 6 share ETFs, max 2 US     10.04  11.77   0.87        -17.75          6.72       158.30
+Two steps, Nasdaq added only          10.84  11.68   0.94        -17.24          7.00       118.60
+Two steps, no Nasdaq                   8.97  11.50   0.81        -18.18          6.67       143.46
+Always Nasdaq instead of USA           9.64  11.45   0.85        -18.04          7.69       128.10
 
 Real ETFs 2019-2026
-                               return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
-Today: 7 ETFs, own 3             12.79  11.03   1.09        -22.51          9.32       121.12
-One list of 10, own 3            11.46  12.50   0.89        -24.98          8.73       219.54
-Two steps, 6 share ETFs          14.42  11.82   1.15        -21.20         11.92       156.11
-Two steps, Nasdaq added only     13.67  11.46   1.13        -20.92         10.52       118.60
-Two steps, no Nasdaq             12.20  11.47   1.01        -22.83          9.40       143.46
-Always Nasdaq instead of USA     13.06  11.21   1.10        -21.49         10.17       128.10
+                                    return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
+Today: 7 ETFs, own 3                  12.79  11.03   1.09        -22.51          9.32       121.12
+One list of 10, own 3                 11.47  12.50   0.89        -24.98          8.73       219.54
+Two steps, 6 share ETFs               14.42  11.82   1.15        -21.20         11.92       156.11
+Two steps, 6 share ETFs, max 2 US     14.37  11.81   1.15        -21.45         11.67       158.30
+Two steps, Nasdaq added only          13.67  11.46   1.13        -20.92         10.52       118.60
+Two steps, no Nasdaq                  12.20  11.47   1.01        -22.83          9.40       143.46
+Always Nasdaq instead of USA          13.06  11.21   1.10        -21.49         10.17       128.10
 
 Same six share markets, long history 1997-2026
-        return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
-today     11.25  12.31   0.94        -28.08          9.37       115.82
-wide      12.76  13.01   1.00        -26.96         11.36       143.78
+                 return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
+today              11.25  12.31   0.94        -28.08          9.37       115.82
+wide               12.76  13.01   1.00        -26.96         11.36       143.78
+wide, max 2 US     12.68  12.99   1.00        -26.96         11.23       144.45
 
 long history 1997-2009
-        return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
-today     11.49  13.27   0.91        -25.72          9.23       115.82
-wide      13.59  14.27   0.99        -24.78         10.86       143.78
+                 return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
+today              11.49  13.27   0.91        -25.72          9.23       115.82
+wide               13.59  14.27   0.99        -24.78         10.86       143.78
+wide, max 2 US     13.62  14.28   1.00        -24.78         11.24       144.45
 
 long history 2010-2026
-        return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
-today     11.07  11.58   0.98        -26.87          9.24       115.82
-wide      12.15  12.02   1.03        -25.58         10.15       143.78
+                 return %  vol %  ratio  worst fall %  lowest day %  traded %/yr
+today              11.07  11.58   0.98        -26.87          9.24       115.82
+wide               12.15  12.02   1.03        -25.58         10.15       143.78
+wide, max 2 US     11.99  11.97   1.02        -25.58         10.00       144.45
 
 Years where the wider list mattered most
        today  wide  gain

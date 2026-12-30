@@ -14,6 +14,14 @@ def test_two_steps():
     assert sum(w.layered(menu)(m, set()).values()) > .999
 
 
+def test_max_us():
+    m = pd.Series({"USA": .5, "Sweden": .4, "Emerging": .3, "Gold": 0, "Property": 0, "Commodities": 0, "Treasury 20y": 0, "Nasdaq": .8, "US small": .7, "US value": .6})
+    menu = w.SHARES + ("Nasdaq", "US small", "US value")
+    assert set(w.layered(menu)(m, set())) == {"Nasdaq", "US small", "US value"}
+    assert set(w.layered(menu, max_us=2)(m, set())) == {"Nasdaq", "US small", "Sweden"}
+    assert set(w.layered(menu, max_us=2)(m, {"USA", "Sweden"})) == {"USA", "Sweden", "Nasdaq"}
+
+
 def test_step_one_remembers():
     m = pd.Series({"Gold": .5, "Property": .4, "Commodities": .3, "USA": .2, "Sweden": 0, "Emerging": 0, "Treasury 20y": 0})
     p = w.layered(w.SHARES)

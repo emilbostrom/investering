@@ -18,7 +18,7 @@ MORE = {"Nasdaq": ("SXRV.DE", "EUR"), "US small": ("ZPRR.DE", "EUR"), "US value"
 
 def two_steps(px, held, since):
     """Step 1 (how many thirds go to shares) remembers its earlier choices, so it is replayed from the month you first bought. Then pick the shares."""
-    plan = wider.layered(wider.SHARES + tuple(MORE))
+    plan = wider.layered(wider.SHARES + tuple(MORE), max_us=2)
     last = px.index[-1]
     mom = sum(px / px.shift(M * k) - 1 for k in (3, 6, 12)) / 3
     months = (last.year - since.year) * 12 + last.month - since.month if since is not None else 0
