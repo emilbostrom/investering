@@ -9,8 +9,8 @@ top 10, sell anything that drops out of the top 20, and skip stocks that trade l
 
 1. **The momentum rule looks real but modest.** It beat the average stock in all four markets tested.
 2. **No tested rule keeps worst falls small.** Sweden still fell about 50% whatever the rules.
-3. **Best simple version:** your rules, plus no new buys while the market is below its 10-month average, plus
-   splitting the portfolio over two trade days a month. Keep the drawdown you can stand by limiting how much of your
+3. **Best simple version:** check monthly, hold 10, sell below rank 30, no new buys while the market is below its 10-month average, and
+   split the portfolio over two trade days a month. Keep the drawdown you can stand by limiting how much of your
    money goes in.
 4. **Fancier versions failed when tested on other markets.** Do not add them.
 
@@ -80,6 +80,42 @@ quickly. A trend filter is insurance against long bear markets: it pays rarely a
 stocks. Quality could still help, but this data has no fundamentals, so that is untested. As a rough substitute, removing
 the most volatile stocks removed the big winners and lowered the return.
 
+## Trading more often, and selling gradually
+
+Average of the four markets, five start days each, 0.35% cost per trade side (`frequency.py`).
+
+| Rule | Return before costs | After costs | Orders a year |
+|---|---|---|---|
+| **Monthly, sell below 20 (your rule)** | 13.8% | 12.5% | 41 |
+| Quarterly, sell below 20 | 13.4% | 12.5% | 29 |
+| Every 2 weeks, sell below 20 | 14.2% | 12.7% | 48 |
+| Weekly, sell below 20 | 13.8% | 12.0% | 54 |
+| Daily, sell below 20 | 12.3% | 10.2% | 65 |
+| Monthly, sell below 10 | 12.6% | 9.9% | 79 |
+| **Monthly, sell below 30** | 14.1% | 13.1% | 30 |
+| Monthly, sell below 40 | 13.8% | 13.0% | 24 |
+| **Monthly, sell in quarters from rank 15 to 30** | 14.8% | 13.7% | 41 |
+| Weekly, sell in quarters from rank 15 to 30 | 13.1% | 11.6% | 72 |
+| Monthly, weight follows rank | 12.2% | 9.4% | 301 |
+| Weekly, weight follows rank, move 25% each time | 11.9% | 9.6% | 1,211 |
+
+- **More frequent trading adds nothing, even before costs.** The signal covers 3 to 12 months and ages slowly: ranks
+  that were two weeks or a month old did as well as fresh ones.
+- **A wide gap between the buy and sell ranks matters most.** Selling below 10 was clearly worse (t = -3.1). Selling
+  below 30 or 40 was as good as below 20, with fewer orders.
+- **A gradual exit is about as good as a cliff.** Selling in quarters came out about 1 point better and was ahead in all
+  four markets, but the difference is not statistically reliable (t = 1.6). Nearby settings gave 12.2% to 13.8%.
+- **Fully continuous weights were clearly worse.** They keep trimming winners, and the winners make the profit.
+- Weekly checks reduced the worst fall by about 2 points on average. That does not pay for the extra trades.
+
+**Recommendation:** stay monthly and widen the exit to rank 30, all at once or in steps.
+
+Research agrees on the main points. Novy-Marx and Velikov found that a gap between buying and selling ranks is the most
+effective way to cut costs. Garleanu and Pedersen showed that with costs you should move only part of the way to the
+target, and more slowly when costs are high; that theory assumes costs that grow with trade size, which hardly applies to
+a small account. Gutierrez and Kelley found that extreme weekly moves tend to reverse briefly before momentum resumes,
+which is a reason not to react weekly.
+
 ## Weaknesses
 
 1. **Survivorship bias.** All four markets contain only companies that survived. Absolute returns are probably too high.
@@ -138,7 +174,7 @@ what the free data lacks. It also allows an honest quality test later.
 ## Next steps
 
 1. Send one Börsdata screener export, so a monthly script can be built around its real columns.
-2. Paper trade: your rules, no new buys in downtrend, two trade days a month.
+2. Paper trade: hold 10, sell below rank 30, no new buys in downtrend, two trade days a month.
 3. Test quality once enough exports are saved.
 
 ## Run it
@@ -150,6 +186,7 @@ python timing.py                                # effect of trade day, dependenc
 python research.py                              # 15 ideas from the literature, causes of randomness
 python validate.py --nordic <nasdaq archive> --helsinki <OMXHPI folder> --europe <stocks_eu/1d folder>
 python choose.py                                # simple rule sets, overfitting check
+python frequency.py                             # how often to trade, how to exit
 python trend_index.py <OMXS30 xlsx>             # trend filters on the index since 1987
 python test_strategy.py
 ```
@@ -169,6 +206,11 @@ python test_strategy.py
 - Stop-losses: [Alpha Architect](https://alphaarchitect.com/2016/08/taming-the-momentum-roller-coaster-fact-or-fiction/),
   [CXO Advisory](https://www.cxoadvisory.com/technical-trading/stop-losses-to-avoid-stock-momentum-crashes/)
 - Residual momentum: [Blitz, Huij, Martens](https://repub.eur.nl/pub/22252), [Swedish thesis](https://gupea.ub.gu.se/server/api/core/bitstreams/d5a80c6f-4c44-4009-a0de-8e95370185f8/content)
+- Trading costs and frequency: [Novy-Marx and Velikov](https://rpc.cfainstitute.org/research/financial-analysts-journal/2019/ip-v4-n1-4-comparing-cost-mitigation-techniques),
+  [Garleanu and Pedersen](https://www.nber.org/papers/w15205),
+  [Gutierrez and Kelley](https://ideas.repec.org/a/bla/jfinan/v63y2008i1p415-447.html),
+  [FTSE Russell](https://www.lseg.com/en/insights/ftse-russell/momentum-factor-does-it-pay-to-rebalance-more-frequently)
+- Montrose fees: [ISK-guiden](https://isk-guiden.se/maklare/montrose/)
 - Quality: [Quality Minus Junk](https://research-api.cbs.dk/ws/portalfiles/portal/60211462/lasse_heje_pedersen_et_al_quality_minus_junk_publishersversion.pdf)
 - Börsdata: [export](https://borsdata.se/en/info/dataexport/financial-reportdata-to-excel)
 

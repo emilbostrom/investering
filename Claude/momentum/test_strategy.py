@@ -61,6 +61,22 @@ def test_stop():
     assert calm.std() < base.std()                                            # hit often = more cash
 
 
+def test_frequency_engine_matches():
+    """The rule engine in frequency.py must reproduce the main engine for the base rule."""
+    import frequency as f
+    D = Data(toy(seed=7)); cfg = Config(); first = 252
+    f.G.update(D=D, cfg=cfg, first=first, up=D.trend(10))
+    f.G["R"] = f._ranks(range(first, len(D.dates)))
+    days = list(range(first + 21, len(D.dates) - 2, 21))
+    D.signal_days = lambda offset=0: days
+    a, b = run(D, cfg)[0], f.simulate(21, f.cliff(), 0)[0]
+    i = a.index.intersection(b.index)
+    assert len(i) > 250 and np.allclose(a[i], b[i], atol=2e-5), np.abs(a[i] - b[i]).max()
+    f.G["R"][-40:] = 9999.0                                        # scrambled future ranks
+    c = f.simulate(21, f.fade(), 0)[0]; f.G["R"] = f._ranks(range(first, len(D.dates)))
+    assert np.allclose(c[:-65], f.simulate(21, f.fade(), 0)[0][:-65])
+
+
 def test_split_vs_crash():
     d = pd.bdate_range("2020-01-01", periods=60); c = pd.DataFrame({"a": [100.] * 50 + [10.] * 10, "b": [100.] * 50 + [10.] * 10}, d)
     t = pd.DataFrame(1e6, d, ["a", "b"]); t.loc[d[50], "b"] = 5e7
