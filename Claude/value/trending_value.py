@@ -58,7 +58,7 @@ def cheapness(d, shareholder_yield=True):
     return ranks.mean(axis=1).rank(pct=True) * 100, ranks
 
 
-def rank(d, share=.2, shareholder_yield=True):
+def rank(d, share=.4, shareholder_yield=True):
     """The cheapest `share` of the companies, strongest first by the average 3/6/12-month return."""
     d = d.assign(cheap=cheapness(d, shareholder_yield)[0], momentum=d[["m3", "m6", "m12"]].mean(axis=1, skipna=False))
     d = d.nlargest(int(np.ceil(len(d) * share)), "cheap")
@@ -78,7 +78,7 @@ def main():
     ap.add_argument("--amount", type=float, default=0, help="SEK in the whole strategy, to size the positions")
     ap.add_argument("--n", type=int, default=10)
     ap.add_argument("--sell-rank", type=int, default=20)
-    ap.add_argument("--cheapest", type=float, default=20, help="percent of the companies that count as cheap")
+    ap.add_argument("--cheapest", type=float, default=40, help="percent of the companies that count as cheap")
     ap.add_argument("--min-value", type=float, default=2000, help="lowest market value, MSEK")
     ap.add_argument("--min-msek", type=float, default=5, help="lowest trading per day, MSEK")
     ap.add_argument("--dividend-only", action="store_true", help="leave out buybacks and new shares, as Börslabbet does")

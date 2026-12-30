@@ -1,0 +1,30 @@
+106 companies in 2023-05, 147 now. 2023-05-02 to 2026-12-30
+
+                                 return %  volatility %  worst fall %  start month, low  high
+trending value, cheapest 40%         17.7          11.9         -15.9              13.8  25.7
+trending value, cheapest 20%         23.7          11.7         -16.7              21.2  27.8
+10 cheapest, no momentum             23.8          14.0         -19.8              13.4  32.8
+momentum, monthly                     2.5          22.2         -36.8               2.5   2.5
+cheapest 40%, all of them            17.7          13.1         -19.5              14.9  21.9
+most expensive 40%, all of them       6.9          16.4         -26.1               6.1   8.0
+all companies, yearly                11.5          13.8         -20.4              10.0  13.4
+Swedish index (ETF)                  14.3          12.4         -21.9                        
+
+correlation
+            rotation  momentum  value 40%  value 20%  index
+rotation       1.00      0.10       0.26       0.28   0.53
+momentum       0.10      1.00       0.61       0.55   0.38
+value 40%      0.26      0.61       1.00       0.92   0.67
+value 20%      0.28      0.55       0.92       1.00   0.72
+index          0.53      0.38       0.67       0.72   1.00
+
+rotation / momentum / value
+                          return %  volatility %  return/volatility  worst fall, month ends %
+70 / 30 / 0, value 40%      10.36         11.01               0.95                     -7.49
+70 / 20 / 10, value 40%     12.10         10.28               1.17                     -7.06
+70 / 15 / 15, value 40%     12.97         10.01               1.27                     -6.85
+100 / 0 / 0, value 40%      13.68         11.58               1.17                    -11.11
+70 / 30 / 0, value 20%      10.36         11.01               0.95                     -7.49
+70 / 20 / 10, value 20%     12.69         10.26               1.22                     -7.21
+70 / 15 / 15, value 20%     13.86          9.99               1.36                     -7.07
+100 / 0 / 0, value 20%      13.68         11.58               1.17                    -11.11
