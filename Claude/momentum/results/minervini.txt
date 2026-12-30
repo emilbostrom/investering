@@ -1,0 +1,26 @@
+Average of four markets
+                           CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %  Turnover x/yr
+plan                                                                                
+yours                      12.17  21.95    0.64   -46.61       -18.03           1.07
+with his trend template     6.91  17.10    0.50   -38.05       -18.96           2.74
+with an 8% trailing stop    5.49  13.71    0.47   -32.86       -11.83           2.18
+with a 25% trailing stop   11.13  18.49    0.67   -38.47       -18.64           1.07
+template and 8% stop        4.94  12.81    0.45   -31.08       -11.30           2.38
+
+ CAGR % 
+ market                       se  europe  helsinki  nordic
+plan                                                     
+yours                     13.72   14.21     10.98    9.79
+with his trend template    4.43    9.03      8.55    5.61
+with an 8% trailing stop   4.44    6.22      7.39    3.90
+with a 25% trailing stop  11.08   10.93     13.01    9.49
+template and 8% stop       3.84    5.84      6.04    4.04
+
+ Sharpe 
+ market                      se  europe  helsinki  nordic
+plan                                                    
+yours                     0.63    0.79      0.60    0.54
+with his trend template   0.31    0.62      0.67    0.40
+with an 8% trailing stop  0.35    0.53      0.64    0.35
+with a 25% trailing stop  0.60    0.68      0.83    0.57
+template and 8% stop      0.32    0.52      0.60    0.37

@@ -253,3 +253,6 @@ Eleven ways to size the shares, four markets, five start days, after costs. Aver
   63-88% of the draws, before allowing for it being the best of ten alternatives. Not worth the extra work for now.
 - Resetting to equal weights every month and giving the strongest shares more were no better than equal weights at purchase.
 - Trending value, May 2023-December 2026: inverse volatility at purchase lowered volatility from 17.5% to 16.8%. Far too short to rely on.
+
+Minervini's trend template and an 8% trailing stop (`minervini.py`) cut the return from 12.2% to 6.9% and 5.5% a year, average of four markets. After a
+stop the money waits for the next monthly check, unlike in his own trading. A 25% stop gave 11.1% with a smaller worst fall (-38% against -47%).

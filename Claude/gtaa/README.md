@@ -141,3 +141,8 @@ The plan (70/15/15) against simple portfolios, monthly, SEK. The world index is 
 - The lead over the world index was earned before March 2009. Since then: world 13.4%, plan 11.7%.
 - If the active parts earn 3 points less than tested, the plan beats the world index in 44% of simulated ten-year periods, against 83% without a cut.
 - Funds that run these ideas have mostly trailed the world index (end of `results/review.txt`).
+
+## Why has the index won since 2010? (`why_index.py`)
+
+US shares 16.2% a year, the rest of the world 8.7%, rotation 11.4%, world index 12.4%. In 2000-2009 the US lost 2.9% a year and the rotation made 9.4%.
+The rotation had 52% of its money in shares on average. An equal-risk mix in Dalio's style made 8.3% a year 1997-2026 with 9.6% volatility.
