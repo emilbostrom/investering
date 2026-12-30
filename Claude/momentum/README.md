@@ -216,3 +216,20 @@ python test_strategy.py
 
 The Antonacci, Clenow and Faber rules are implemented from general knowledge of their published work, simplified.
 These pages were read through web search summaries, not in full. This is research, not financial advice.
+
+## Monthly list from a Börsdata export
+
+    python monthly.py export.csv --held "Yubico,Sectra" --amount 100000
+
+The export needs Börsdata ID, name and the 3, 6 and 12-month returns. Trading volume, market value and F-Score are read from
+Börsdata when those columns hold real values. If they say "-Premium-", they come from Yahoo Finance, and the F-Score is
+calculated from the last two annual accounts.
+
+Rules used by default: average 3/6/12-month return, at least 5 MSEK traded per day, one share class per company, own 10, sell
+below rank 30, no new buys while OMXSPI is below its 10-month average, and no new buys with an F-Score of 0-3. A low F-Score
+does not force a sale. A share with missing accounts is flagged, not removed.
+
+- The F-Score rule has **not been backtested**: Yahoo's account history is too short.
+- The script places no orders. `tickers.csv` stores the Yahoo ticker for each company. Tickers are matched by comparing Yahoo's
+  returns with Börsdata's, and can be corrected by hand.
+- Do not commit the export, it is Börsdata's data.
