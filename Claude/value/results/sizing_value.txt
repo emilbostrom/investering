@@ -1,0 +1,7 @@
+                               return %  volatility %  ratio  worst fall %
+equal                             29.80         17.47   1.59        -15.02
+inverse volatility                30.53         16.80   1.68        -13.97
+equal, 20 shares                  25.95         15.76   1.55        -18.29
+inverse volatility, 20 shares     26.59         15.29   1.63        -18.18
+inverse volatility had the better ratio in 12 of 12 start months
+check, equal, first start month, how_often.py: 23.22 here: 23.22

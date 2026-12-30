@@ -1,0 +1,76 @@
+check, Sweden, old and new engine: 10.97 10.97
+
+Average of four markets
+                                       CAGR %  Vol %  Sharpe  MaxDD %  turn   big  better ratio in, of 4
+plan                                                                                                   
+Equal at purchase (yours)              12.17  21.95    0.64   -46.61  1.07  0.17                      0
+Equal, reset every month               11.21  21.02    0.62   -46.57  1.52  0.10                      0
+Equal, trim above 15%                  12.23  21.21    0.65   -45.35  1.12  0.14                      2
+Inverse volatility, at purchase        11.68  20.47    0.64   -43.94  1.04  0.18                      1
+Mild inverse volatility, at purchase   11.85  21.20    0.64   -45.06  1.06  0.17                      1
+Inverse volatility, every month        11.97  20.01    0.67   -43.34  1.81  0.15                      4
+Least volatile mix, every month        12.46  19.45    0.70   -42.49  1.83  0.17                      4
+More in the strongest, at purchase     12.16  22.31    0.63   -46.77  1.05  0.19                      0
+Equal, 15 shares                       12.01  20.54    0.66   -46.95  0.84  0.14                      3
+Equal, 20 shares                       10.21  19.70    0.60   -47.99  0.69  0.11                      1
+Inverse volatility, 20 shares          10.03  18.61    0.61   -44.20  0.67  0.11                      1
+
+ CAGR % 
+ market                                   se  europe  helsinki  nordic
+plan                                                                 
+Equal at purchase (yours)             13.72   14.21     10.98    9.79
+Equal, reset every month              11.60   13.90     10.64    8.70
+Equal, trim above 15%                 14.16   14.04     10.84    9.86
+Inverse volatility, at purchase       13.64   13.51     10.60    8.97
+Mild inverse volatility, at purchase  13.55   13.71     10.84    9.29
+Inverse volatility, every month       13.14   13.46     11.37    9.89
+Least volatile mix, every month       15.40   13.91     11.31    9.20
+More in the strongest, at purchase    13.77   13.81     10.92   10.15
+Equal, 15 shares                      13.38   12.68     11.45   10.53
+Equal, 20 shares                      10.04   12.91      8.30    9.60
+Inverse volatility, 20 shares         10.21   12.06      8.68    9.16
+
+ Vol % 
+ market                                   se  europe  helsinki  nordic
+plan                                                                 
+Equal at purchase (yours)             25.70   19.26     20.79   22.02
+Equal, reset every month              23.99   18.66     20.86   20.57
+Equal, trim above 15%                 24.38   18.88     20.30   21.27
+Inverse volatility, at purchase       23.19   18.25     20.20   20.23
+Mild inverse volatility, at purchase  24.86   18.53     20.36   21.04
+Inverse volatility, every month       22.61   17.93     20.21   19.29
+Least volatile mix, every month       22.51   17.28     19.26   18.74
+More in the strongest, at purchase    26.27   19.41     20.51   23.04
+Equal, 15 shares                      23.86   18.15     20.64   19.51
+Equal, 20 shares                      22.11   17.58     20.27   18.85
+Inverse volatility, 20 shares         19.93   16.60     20.34   17.56
+
+ Sharpe 
+ market                                  se  europe  helsinki  nordic
+plan                                                                
+Equal at purchase (yours)             0.63    0.79      0.60    0.54
+Equal, reset every month              0.58    0.79      0.59    0.51
+Equal, trim above 15%                 0.67    0.79      0.61    0.55
+Inverse volatility, at purchase       0.67    0.79      0.60    0.53
+Mild inverse volatility, at purchase  0.64    0.79      0.61    0.53
+Inverse volatility, every month       0.66    0.79      0.63    0.59
+Least volatile mix, every month       0.75    0.84      0.65    0.56
+More in the strongest, at purchase    0.62    0.76      0.61    0.53
+Equal, 15 shares                      0.65    0.75      0.63    0.61
+Equal, 20 shares                      0.54    0.78      0.49    0.58
+Inverse volatility, 20 shares         0.59    0.77      0.51    0.59
+
+ MaxDD % 
+ market                                   se  europe  helsinki  nordic
+plan                                                                 
+Equal at purchase (yours)            -48.12  -39.10    -58.20  -41.03
+Equal, reset every month             -49.95  -39.82    -58.08  -38.43
+Equal, trim above 15%                -45.67  -38.75    -56.93  -40.06
+Inverse volatility, at purchase      -40.49  -36.27    -58.04  -40.97
+Mild inverse volatility, at purchase -44.10  -36.68    -58.47  -40.98
+Inverse volatility, every month      -42.22  -38.73    -57.12  -35.30
+Least volatile mix, every month      -42.08  -36.76    -56.75  -34.37
+More in the strongest, at purchase   -51.19  -39.11    -56.36  -40.42
+Equal, 15 shares                     -48.99  -39.34    -63.63  -35.83
+Equal, 20 shares                     -52.31  -39.00    -64.22  -36.42
+Inverse volatility, 20 shares        -43.28  -35.11    -64.22  -34.18

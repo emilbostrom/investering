@@ -1,0 +1,36 @@
+
+se, 2016-12 to 2025-10, average start day
+                                  momentum volatility %  momentum ratio  better than equal in % of draws  whole return %  whole volatility %  whole worst fall %
+Equal at purchase (yours)                        23.68            0.69                             0.00           12.18               11.48              -14.60
+Equal, trim above 15%                            22.57            0.73                            84.75           12.25               11.19              -14.81
+Equal, 15 shares                                 21.38            0.72                            63.05           11.95               10.79              -13.77
+Inverse volatility, at purchase                  20.25            0.76                            83.55           11.98               10.88              -14.34
+Inverse volatility, every month                  20.35            0.74                            71.30           11.85               10.64              -14.65
+Least volatile mix, every month                  20.26            0.84                            87.75           12.51               10.77              -14.88
+
+nordic, 2016-12 to 2025-10, average start day
+                                  momentum volatility %  momentum ratio  better than equal in % of draws  whole return %  whole volatility %  whole worst fall %
+Equal at purchase (yours)                        20.51            0.57                             0.00           10.79               10.41              -15.32
+Equal, trim above 15%                            19.79            0.59                            71.55           10.78               10.30              -14.36
+Equal, 15 shares                                 17.99            0.66                            87.00           10.87               10.01              -14.22
+Inverse volatility, at purchase                  18.98            0.56                            45.65           10.48               10.08              -14.96
+Inverse volatility, every month                  17.83            0.63                            80.30           10.71                9.88              -13.55
+Least volatile mix, every month                  17.48            0.61                            62.70           10.49                9.85              -13.80
+
+helsinki, 2001-01 to 2023-10, average start day
+                                  momentum volatility %  momentum ratio  better than equal in % of draws  whole return %  whole volatility %  whole worst fall %
+Equal at purchase (yours)                        18.94            0.65                             0.00           11.07               10.92              -23.73
+Equal, trim above 15%                            18.46            0.66                            63.20           11.02               10.83              -23.73
+Equal, 15 shares                                 19.17            0.66                            57.55           11.19               11.02              -23.68
+Inverse volatility, at purchase                  18.21            0.65                            51.60           10.94               10.77              -23.51
+Inverse volatility, every month                  18.45            0.68                            74.90           11.18               10.82              -23.36
+Least volatile mix, every month                  17.26            0.72                            86.35           11.13               10.58              -22.48
+
+europe, 2001-01 to 2026-11, average start day
+                                  momentum volatility %  momentum ratio  better than equal in % of draws  whole return %  whole volatility %  whole worst fall %
+Equal at purchase (yours)                        16.48            0.91                             0.00           12.23               10.54              -21.06
+Equal, trim above 15%                            16.03            0.92                            74.85           12.17               10.46              -21.02
+Equal, 15 shares                                 15.39            0.87                            20.85           11.73               10.37              -21.58
+Inverse volatility, at purchase                  15.50            0.92                            60.60           12.00               10.36              -20.65
+Inverse volatility, every month                  14.89            0.94                            80.40           11.95               10.29              -20.80
+Least volatile mix, every month                  14.54            0.99                            86.85           12.09               10.18              -20.36

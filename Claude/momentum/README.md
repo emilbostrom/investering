@@ -236,3 +236,20 @@ does not force a sale. A share with missing accounts is flagged, not removed.
 - The script places no orders. `tickers.csv` stores the Yahoo ticker for each company. Tickers are matched by comparing Yahoo's
   returns with Börsdata's, and can be corrected by hand.
 - Do not commit the export, it is Börsdata's data.
+
+## Different weights? (`sizing.py`, `../gtaa/sizing_whole.py`, `../value/sizing_value.py`)
+
+Eleven ways to size the shares, four markets, five start days, after costs. Averages of the four markets:
+
+| | Return | Volatility | Return/volatility | Worst fall | Replaced per year |
+|---|---|---|---|---|---|
+| Equal at purchase (chosen) | 12.2% | 22.0% | 0.64 | -47% | 107% |
+| Trim above 15% | 12.2% | 21.2% | 0.65 | -45% | 112% |
+| Inverse volatility, at purchase | 11.7% | 20.5% | 0.64 | -44% | 104% |
+| Inverse volatility, every month | 12.0% | 20.0% | 0.67 | -43% | 181% |
+| Least volatile mix, every month | 12.5% | 19.5% | 0.70 | -42% | 183% |
+
+- With 70% in the rotation, the best of them lowers the volatility of the whole portfolio from 10.8% to 10.4%. In a bootstrap it beat equal weights in
+  63-88% of the draws, before allowing for it being the best of ten alternatives. Not worth the extra work for now.
+- Resetting to equal weights every month and giving the strongest shares more were no better than equal weights at purchase.
+- Trending value, May 2023-December 2026: inverse volatility at purchase lowered volatility from 17.5% to 16.8%. Far too short to rely on.
