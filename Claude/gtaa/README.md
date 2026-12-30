@@ -146,3 +146,23 @@ The plan (70/15/15) against simple portfolios, monthly, SEK. The world index is 
 
 US shares 16.2% a year, the rest of the world 8.7%, rotation 11.4%, world index 12.4%. In 2000-2009 the US lost 2.9% a year and the rotation made 9.4%.
 The rotation had 52% of its money in shares on average. An equal-risk mix in Dalio's style made 8.3% a year 1997-2026 with 9.6% volatility.
+
+## More share markets in the rotation (`wider.py`, `wider_check.py`, `wider_etf.py`)
+
+Fifteen designs, whole groups added at a time. 1997-2026, ten start days, 0.25% per trade:
+
+| | Return | Volatility | Return/volatility | Worst fall |
+|---|---|---|---|---|
+| Today: 7 assets, own 3 | 11.4% | 12.2% | 0.96 | -27% |
+| 16 countries added, own 3 | 9.0% | 15.9% | 0.63 | -32% |
+| 10 US sectors added, own 3 | 10.6% | 14.6% | 0.78 | -35% |
+| Two steps, sectors, 2 per third | 12.1% | 12.6% | 0.99 | -27% |
+| Two steps, styles | 12.8% | 13.1% | 1.00 | -26% |
+
+**Two steps:** the usual rule (7 assets, own 3, sell below 4) decides how many thirds go to shares. Those thirds go to the strongest of a wider share list,
+sold when they fall below twice the number owned. A long list in one step fills all places with similar shares and loses the protection.
+
+- With real ETFs 2012-2026 (Sweden, USA, emerging, Nasdaq 100, US small, US value): 12.4% against 10.8%, volatility 11.9% against 11.1%, worst fall -21% against -23%.
+- **Without Nasdaq the gain is gone** in the real ETFs (10.7%) and halved in the long history. Nasdaq is on the list because it is known to have done well.
+- Better in 16 of 30 years. In a bootstrap 94% of draws had a higher return and 69% a higher return per volatility, before allowing for 14 tries.
+- `today.py --wide` runs it. Montrose: SXRV 4078, ZPRR 4675, QDVI 8153.

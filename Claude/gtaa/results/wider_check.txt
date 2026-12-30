@@ -1,0 +1,54 @@
+Different menus
+                                                            all return %  all ratio  -2009 return %  -2009 ratio  2010- return %  2010- ratio
+Two steps, styles, no Nasdaq                                      12.08       1.00           12.57         1.01           11.71         1.01
+Two steps, styles, no Nasdaq or growth                            11.56       0.97           11.71         0.95           11.45         1.00
+Two steps, sectors, 2 per third, no tech                          11.54       0.95           10.64         0.88           12.22         1.02
+Two steps, sectors, 2 per third, no tech or communication         11.33       0.93           10.14         0.85           12.23         1.01
+60% shares always, sectors, no tech                               11.46       0.99           10.43         0.89           12.25         1.07
++ Nasdaq only, own 3                                              13.04       0.98           14.33         0.96           12.09         1.02
+Two steps, sectors + Nasdaq, 2 per third                          12.85       1.02           12.17         0.94           13.37         1.09
+Two steps, sectors + styles, 2 per third                          12.98       1.01           12.49         0.94           13.36         1.08
+
+Twice the cost
+                                  all return %  all ratio  -2009 return %  -2009 ratio  2010- return %  2010- ratio
+Today: 7 assets, own 3                  10.24       0.86           10.73         0.86            9.89         0.86
+Two steps, styles                       11.55       0.91           12.57         0.93           10.79         0.90
++ styles, own 3                         12.21       0.89           13.88         0.90           10.99         0.90
+Two steps, sectors, 2 per third         10.86       0.88           10.07         0.83           11.46         0.93
++ sectors, own 5                        11.09       0.86           10.32         0.76           11.67         0.97
+60% shares always, sectors, 3           11.34       0.97            9.94         0.84           12.40         1.07
+
+Two steps, one market left out at a time (4 start days)
+                                all return %  all ratio  -2009 return %  -2009 ratio  2010- return %  2010- ratio
+sectors without Tech                  11.04       0.90           10.50         0.87           11.45         0.93
+sectors without Health                11.53       0.93           10.79         0.88           12.10         0.99
+sectors without Energy                10.93       0.90           10.26         0.85           11.44         0.95
+sectors without Financials            11.72       0.95           11.03         0.91           12.24         1.00
+sectors without Utilities             12.00       0.97           11.40         0.92           12.47         1.01
+sectors without Staples               11.76       0.95           10.89         0.89           12.41         1.01
+sectors without Consumer              11.73       0.96           10.98         0.91           12.31         1.02
+sectors without Industrials           11.69       0.94           10.98         0.89           12.23         0.99
+sectors without Materials             11.72       0.95           10.93         0.89           12.32         1.00
+sectors without Communication         11.67       0.94           10.91         0.90           12.24         0.99
+styles without US growth              12.57       0.98           13.80         1.00           11.67         0.97
+styles without US value               13.10       1.01           14.53         1.03           12.05         0.99
+styles without US small               12.96       1.00           13.47         0.97           12.59         1.04
+styles without Nasdaq                 11.90       0.98           12.66         1.01           11.35         0.96
+
+Bootstrap against today's rule, % of draws with a higher return and a higher ratio
+                                      return  ratio
+Today: 7 assets, own 3                  0.0    0.0
++ Europe, Japan, world ex US, own 3    39.0   31.0
++ styles, own 3                        81.0   39.0
++ sectors, own 3                       29.0    2.0
++ sectors, own 5                       63.0   33.0
++ countries, own 3                      8.0    0.0
++ countries, own 5                     16.0    2.0
++ everything, own 5                    33.0    4.0
+Two steps, styles                      94.0   69.0
+Two steps, sectors, 1 per third        71.0   26.0
+Two steps, sectors, 2 per third        79.0   60.0
+Two steps, countries, 2 per third      10.0    4.0
+Two steps, everything, 2 per third     50.0   11.0
+60% shares always, sectors, 3          64.0   65.0
+60% shares always, everything, 4       30.0   29.0
