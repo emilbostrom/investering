@@ -1,0 +1,32 @@
+
+Rotation, long, 1997-03 to 2026-12, 20 start days
+            return %  worst day  best day  volatility %  worst fall %  gap best-worst day over 3 years, points/yr
+one day         11.3        9.5      12.6          12.3         -28.1                                         8.0
+two halves      11.3       10.8      11.7          12.0         -26.5                                         4.2
+share of the holdings that are the same in both halves: 89%
+
+Rotation, etf, 2012-02 to 2026-12, 20 start days
+            return %  worst day  best day  volatility %  worst fall %  gap best-worst day over 3 years, points/yr
+one day         10.6        8.2      12.7          10.8         -23.2                                         8.0
+two halves      10.8       10.3      11.1          10.6         -22.7                                         3.3
+share of the holdings that are the same in both halves: 86%
+
+Momentum, se, 2016-11 to 2025-11, 5 start days
+            return %  worst day  best day  volatility %  worst fall %  gap best-worst day over 3 years, points/yr
+one day         14.2       11.3      16.2          24.3         -48.1                                        12.1
+two halves      14.6       13.8      16.1          24.0         -47.7                                         4.2
+
+Momentum, europe, 2000-12 to 2026-12, 5 start days
+            return %  worst day  best day  volatility %  worst fall %  gap best-worst day over 3 years, points/yr
+one day         14.7       13.3      15.7          16.9         -39.1                                         5.3
+two halves      14.7       14.0      15.1          16.7         -38.6                                         2.4
+
+Momentum, helsinki, 2000-12 to 2023-11, 5 start days
+            return %  worst day  best day  volatility %  worst fall %  gap best-worst day over 3 years, points/yr
+one day         11.4       10.5      12.2          19.3         -58.2                                         7.3
+two halves      11.3       10.8      12.1          19.1         -57.6                                         2.6
+
+Momentum, nordic, 2016-11 to 2025-11, 5 start days
+            return %  worst day  best day  volatility %  worst fall %  gap best-worst day over 3 years, points/yr
+one day         10.1        7.5      11.5          21.0         -41.0                                         9.3
+two halves      10.3        9.4      11.2          20.5         -40.3                                         4.4

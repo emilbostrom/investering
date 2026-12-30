@@ -117,3 +117,10 @@ taken off for costs, and the luck of owning only ten shares is added to the vola
 Real monthly history 1997-2026 with the stock part moved to an assumed return and Börslabbet's 21% volatility. Return per volatility is best at
 0% in stocks if they earn 12% a year, 30% if they earn 15-18%, and 50% if they earn Börslabbet's 26%. The worst fall grows from about
 24% with 30% in stocks to 27% with 40% and 34% with 50% (stocks earning 15%).
+
+## One trade day or two halves? (`two_days.py`)
+
+Run each strategy as two halves with separate holdings, ten trading days apart (eight for momentum). Return, volatility and worst fall barely
+change, but the choice of day matters far less: over three years the best and worst day differed by 8.0 points a year with one day and 3.3-4.2
+with two halves for the rotation, and 5.3-12.1 against 2.4-4.4 for momentum. Each half follows the monthly rules, so the trading costs per krona
+are the same apart from minimum fees.
