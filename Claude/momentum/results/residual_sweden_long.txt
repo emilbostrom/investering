@@ -1,0 +1,78 @@
+
+Sweden, over 5 MSEK a day, 2001-2026, from 2001-07-03
+                                              CAGR %  Vol %  Sharpe  MaxDD %  lowest day
+yours: gain 3, 6, 12                          13.57  23.39    0.66   -47.93       12.89
+residual, 12 months, skip 1 (tested before)   15.95  21.43    0.80   -47.43       14.51
+residual, 9 months, skip 1                    15.04  21.09    0.77   -45.58       14.18
+market kept, divided by volatility            15.46  21.46    0.78   -47.08       13.95
+all shares                                    11.05  20.50    0.61   -61.30       11.05
+
+Sweden, over 5 MSEK a day, 2001-2008, from 2001-07-03
+                                              CAGR %  Vol %  Sharpe  MaxDD %  lowest day
+yours: gain 3, 6, 12                          14.53  19.95    0.78   -38.63       13.70
+residual, 12 months, skip 1 (tested before)   15.17  19.90    0.81   -42.15       12.21
+residual, 9 months, skip 1                    14.79  19.22    0.82   -39.49       12.62
+market kept, divided by volatility            14.37  20.47    0.76   -44.50       12.77
+all shares                                     4.17  22.82    0.29   -61.30        4.17
+
+Sweden, over 5 MSEK a day, 2009-2015, from 2009-01-02
+                                              CAGR %  Vol %  Sharpe  MaxDD %  lowest day
+yours: gain 3, 6, 12                          22.44  22.15    1.03   -28.83       20.05
+residual, 12 months, skip 1 (tested before)   21.73  19.39    1.11   -27.16       21.01
+residual, 9 months, skip 1                    23.00  19.79    1.15   -25.73       21.22
+market kept, divided by volatility            20.94  19.42    1.08   -27.30       19.76
+all shares                                    21.84  20.66    1.06   -29.47       21.84
+
+Sweden, over 5 MSEK a day, 2016-2026, from 2016-01-04
+                                              CAGR %  Vol %  Sharpe  MaxDD %  lowest day
+yours: gain 3, 6, 12                           7.65  26.20    0.41   -46.76        4.70
+residual, 12 months, skip 1 (tested before)   12.96  23.60    0.64   -47.39       11.65
+residual, 9 months, skip 1                    10.44  23.03    0.55   -44.31        8.31
+market kept, divided by volatility            12.86  23.29    0.64   -45.07       11.22
+all shares                                     9.49  18.60    0.58   -38.65        9.49
+
+years, residual better than gain in 16 of 26 
+                                              2001  2002  2003  2004  2005  2006  2007  2008  2009  2010  2011  2012  2013  2014  2015  2016  2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
+yours: gain 3, 6, 12                           -2   -11    45    14    50    63    -2   -16    45    20    -4    26    39    -6    50   -13    22   -14    32    82    51   -15   -14    16     2   -20
+residual, 12 months, skip 1 (tested before)    -3    -8    47    16    61    57    -7   -17    31    17     4    20    39    11    35   -16    31   -12    49    52    59   -11    -6    25     9    -1
+all shares                                     -1   -19    38    21    47    32    -7   -44    77    26   -16    20    30    13    21     8     8    -5    38    32    26   -27    10     9     9    11
+bootstrap, better than gain in % of draws (return, ratio): {'residual, 12 months, skip 1 (tested before)': (85, 95), 'residual, 9 months, skip 1': (73, 88), 'market kept, divided by volatility': (81, 94)}
+
+Sweden, over 1 MSEK a day, 2001-2026, from 2001-07-03
+                                              CAGR %  Vol %  Sharpe  MaxDD %  lowest day
+yours: gain 3, 6, 12                          16.98  25.22    0.75   -59.35       14.29
+residual, 12 months, skip 1 (tested before)   18.86  20.43    0.95   -44.27       16.92
+residual, 9 months, skip 1                    19.75  20.76    0.97   -42.66       17.97
+market kept, divided by volatility            18.97  20.41    0.95   -39.85       17.28
+all shares                                    12.31  19.20    0.70   -60.27       12.31
+
+Sweden, over 1 MSEK a day, 2001-2008, from 2001-07-03
+                                              CAGR %  Vol %  Sharpe  MaxDD %  lowest day
+yours: gain 3, 6, 12                          20.18  20.61    1.00   -37.19       17.83
+residual, 12 months, skip 1 (tested before)   19.03  18.31    1.05   -37.12       17.96
+residual, 9 months, skip 1                    17.95  18.18    1.00   -35.51       15.60
+market kept, divided by volatility            16.22  18.01    0.93   -36.54       13.82
+all shares                                     3.85  21.20    0.28   -60.27        3.85
+
+Sweden, over 1 MSEK a day, 2009-2015, from 2009-01-02
+                                              CAGR %  Vol %  Sharpe  MaxDD %  lowest day
+yours: gain 3, 6, 12                          32.23  22.30    1.37   -30.57       29.76
+residual, 12 months, skip 1 (tested before)   30.54  19.12    1.49   -26.99       28.04
+residual, 9 months, skip 1                    29.27  19.55    1.41   -29.55       26.36
+market kept, divided by volatility            29.18  18.53    1.48   -26.63       27.08
+all shares                                    25.79  19.06    1.30   -30.36       25.79
+
+Sweden, over 1 MSEK a day, 2016-2026, from 2016-01-04
+                                              CAGR %  Vol %  Sharpe  MaxDD %  lowest day
+yours: gain 3, 6, 12                           6.21  29.53    0.35   -59.35        2.56
+residual, 12 months, skip 1 (tested before)   11.88  22.49    0.61   -43.01        8.82
+residual, 9 months, skip 1                    15.33  23.04    0.73   -41.92       12.93
+market kept, divided by volatility            14.79  22.96    0.72   -39.85       11.86
+all shares                                    10.39  17.75    0.65   -38.85       10.39
+
+years, residual better than gain in 13 of 26 
+                                              2001  2002  2003  2004  2005  2006  2007  2008  2009  2010  2011  2012  2013  2014  2015  2016  2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
+yours: gain 3, 6, 12                            0     3    34    15    50   103     7   -19    40    39     1    36    61    -1    66   -14    50   -11    13   100    48   -26   -24     2    19   -24
+residual, 12 months, skip 1 (tested before)    -2     3    42    26    41    75     7   -18    36    51     0    19    53     5    64   -15    25    -3    46    40    60   -16    -6    18    15    -2
+all shares                                     -3   -17    40    25    48    25    -7   -45    88    28   -19    21    39    13    35    11    10    -1    39    37    28   -28    12     8     7     8
+bootstrap, better than gain in % of draws (return, ratio): {'residual, 12 months, skip 1 (tested before)': (73, 95), 'residual, 9 months, skip 1': (80, 97), 'market kept, divided by volatility': (73, 96)}

@@ -18,3 +18,8 @@ se, 'cheap' by weak five-year return, from 2021-01
                                               CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %
 yours: gain 3, 6, 12                           0.80  23.49    0.15   -50.82       -19.60
 residual, 12 months, skip 1 (tested before)    2.98  22.18    0.24   -50.91       -16.36
+
+selong, 'cheap' by weak five-year return, from 2005-05
+                                              CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %
+yours: gain 3, 6, 12                          14.71  26.15    0.66   -52.19       -20.84
+residual, 12 months, skip 1 (tested before)   17.59  23.41    0.81   -52.90       -20.75

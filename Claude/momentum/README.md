@@ -297,3 +297,16 @@ Same rules, only the ranking differs. Average of four markets, after costs:
 - Among cheap shares (`--cheap`, weak five-year return as a stand-in) it was better in all four markets.
 - Live scores rank shares like the backtest does (rank correlation 0.99, 9.4 of the ten strongest the same in Sweden).
 - `monthly.py --rank gain` gives the old ranking. The export must hold every share that trades over 5 MSEK a day, the weak ones too: they make up the market.
+
+### Sweden since 2001 (`sweden_long.py`, `residual_check.py --sweden 5`)
+
+Yahoo prices with dividends for 500 of today's Swedish shares, July 2001 to December 2026, over 5 MSEK a day (40 shares in 2001, 208 in 2026), after costs:
+
+| | 2001-2026 | 2001-2008 | 2009-2015 | 2016-2026 | Volatility | Worst fall |
+|---|---|---|---|---|---|---|
+| Gain over 3, 6 and 12 months | 13.6% | 14.5% | 22.4% | 7.7% | 23.4% | -48% |
+| Residual, 12 months without the latest | 16.0% | 15.2% | 21.7% | 13.0% | 21.4% | -47% |
+| All these shares, no costs | 11.1% | 4.2% | 21.8% | 9.5% | 20.5% | -61% |
+
+Residual momentum was better in 16 of 26 years, with a better return per volatility in all three periods. Its higher return came mainly from 2016 on. Companies that
+left the exchange are missing, so all the returns are too high, the more so the further back. The F-Score rule is in no backtest: there is no free history of it.
