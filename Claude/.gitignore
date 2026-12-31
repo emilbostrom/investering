@@ -1,0 +1,5 @@
+
+# Börsdata workbooks are licensed data, and this repository is public
+borsdata/*.xlsx
+borsdata/*.csv
+borsdata/*.parquet
