@@ -1,0 +1,12 @@
+first day 2001-07-03 
+                                               2001-2021 2001-2008 2009-2021 2022-2026 low-high day 2001-21 vol 2001-21 worst fall 2001-21 100 becomes, 2001-21
+our old rules, costs, 5 MSEK                       19.2      14.5      22.1      -7.2                18-21        22.9              -44.9               3544.2
++ no costs                                         20.2      15.2      23.2      -6.2                19-22        22.9              -44.7               4162.4
++ always buy, swap to the top 10 each quarter      18.1      11.7      22.0      -3.9                17-20        24.8              -63.0               3545.0
++ smaller shares, 1 MSEK                           27.2      14.5      35.3     -10.7                27-28        26.1              -64.0              13977.0
++ smaller still, 0.5 MSEK                          29.8      19.3      36.4     -11.4                29-30        25.9              -60.8              22436.9
+the 1 MSEK step with costs of 0.35%                25.6      13.0      33.5     -12.1                25-27        26.1              -65.0              10735.1
+the 1 MSEK step with costs of 1%                   22.5      10.3      30.3     -14.7                22-24        26.1              -66.9               6559.6
+the 1 MSEK step, residual ranking                  27.1      16.2      34.0       2.3                26-30        23.0              -63.3              20754.6
+all shares, 5 MSEK                                 13.6       4.2      19.5       1.2                14-14        20.8              -61.3               1385.1
+all shares, 1 MSEK                                 15.5       3.9      22.9       0.1                15-15        19.3              -60.3               1945.6

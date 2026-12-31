@@ -310,3 +310,17 @@ Yahoo prices with dividends for 500 of today's Swedish shares, July 2001 to Dece
 
 Residual momentum was better in 16 of 26 years, with a better return per volatility in all three periods. Its higher return came mainly from 2016 on. Companies that
 left the exchange are missing, so all the returns are too high, the more so the further back. The F-Score rule is in no backtest: there is no free history of it.
+
+### Why Börslabbet's backtests are higher (`why_borslabbet.py`)
+
+[Their study](https://borslabbet.se/borslabbets-strategier/) reports 31.3% a year for momentum, 2001-2021, quarterly. Swedish shares from Yahoo, average of five trade days:
+
+| | July 2001-2021 | 2022-2026 |
+|---|---|---|
+| Our old ranking, after costs, over 5 MSEK a day | 19.2% | -7.2% |
+| No costs | 20.2% | -6.2% |
+| Also always buy and swap to the top 10 each quarter | 18.1% | -3.9% |
+| Also shares trading over 1 MSEK a day | 27.2% | -10.7% |
+| Also over 0.5 MSEK a day | 29.8% | -11.4% |
+
+The gap is mostly smaller companies in a period that ended at the top. Their F-Score filter and market value limit are not copied. Missing companies flatter both.
