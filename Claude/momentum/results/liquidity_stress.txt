@@ -1,0 +1,27 @@
+                 cost of a trade  double  spread  spread x2  three days later  2% a year go bankrupt  5% a year go bankrupt    vol  ratio  worst fall  from 2022
+selong 5.0 MSEK             0.27    0.40   16.14      15.83             15.79                  16.14                  15.95  21.43   0.81      -47.41       2.46
+       2.0 MSEK             0.33    0.51   18.06      17.54             18.60                  17.85                  17.22  21.05   0.89      -46.37       0.00
+       1.0 MSEK             0.36    0.58   18.82      18.15             19.70                  18.65                  17.71  20.43   0.95      -44.28       0.78
+       0.5 MSEK             0.39    0.63   20.07      19.31             21.02                  19.89                  18.64  19.91   1.02      -41.92       0.11
+                   cost of a trade  double  spread  spread x2    vol  ratio  worst fall  from 2022
+selong   5.0 MSEK             0.26    0.38    6.74       6.46  21.08   0.41      -59.06      -2.54
+         2.0 MSEK             0.32    0.49    9.15       8.64  21.69   0.51      -57.42       1.97
+         1.0 MSEK             0.36    0.57   11.82      11.12  21.90   0.62      -56.59       2.96
+         0.5 MSEK             0.41    0.67   16.96      16.04  21.90   0.83      -47.26       0.04
+nordic   5.0 MSEK             0.25    0.35    8.60       8.39  18.02   0.55      -30.12       3.20
+         2.0 MSEK             0.32    0.49    5.49       5.04  18.05   0.38      -29.10       0.31
+         1.0 MSEK             0.38    0.62    5.43       4.76  18.08   0.38      -33.97      -0.21
+         0.5 MSEK             0.41    0.67    4.80       4.03  18.42   0.35      -30.88       0.76
+helsinki 5.0 MSEK             0.26    0.36    5.78       5.64  18.68   0.39      -49.52        NaN
+         2.0 MSEK             0.32    0.49    3.59       3.36  18.13   0.29      -51.89        NaN
+         1.0 MSEK             0.37    0.60    1.83       1.48  18.34   0.19      -58.73        NaN
+         0.5 MSEK             0.43    0.71    3.56       3.14  18.35   0.28      -59.63        NaN
+Rules with the F-Score from yearly accounts (borslabbet_live.py's data), May 2023 to December 2026
+F limit 0 limit 5 a year 9.4 vol 16.7 worst -20.4 2025-26 -1.5
+F limit 0 limit 2 a year 6.3 vol 16.2 worst -23.1 2025-26 -5.8
+F limit 0 limit 1 a year 9.2 vol 14.9 worst -15.5 2025-26 11.4
+F limit 0 limit 0.5 a year 5.8 vol 14.3 worst -15.1 2025-26 -0.2
+F limit 4 limit 5 a year 5.9 vol 11.4 worst -12.4 2025-26 6.5
+F limit 4 limit 2 a year 3.5 vol 12.1 worst -11.3 2025-26 -1.2
+F limit 4 limit 1 a year 2.5 vol 14.1 worst -14.9 2025-26 -3.1
+F limit 4 limit 0.5 a year -0.0 vol 12.0 worst -21.3 2025-26 -11.0

@@ -337,3 +337,19 @@ about 20%. Our copy (own 10, sell below 20, 0.5% per swap, over 2,000 MSEK, no f
 
 The monthly correlation with their portfolio is 0.8 with a limit, 0.6 without. So a stricter limit explains part of the gap, but they don't publish theirs. From May 2023
 to 2024 no limit did best (39% against 10-12%). Our yearly scores are cruder than Börsdata's. No rule is changed.
+
+### A lower trading limit for a small portfolio (`liquidity_check.py`, `liquidity_stress.py`)
+
+Rules in force, only the limit changed, 0.35% per trade, return a year:
+
+| MSEK a day | Sweden 2001-26 | 2001-08 | 2009-15 | 2016-21 | 2022-26 | Nordic 2016-25 | Helsinki 2001-23 |
+|---|---|---|---|---|---|---|---|
+| 5 | 16.0% | 15.2% | 21.7% | 22.7% | 2.3% | 10.4% | 6.4% |
+| 2 | 18.0% | 18.2% | 27.6% | 23.5% | -0.1% | 12.4% | 7.7% |
+| 1 | 18.9% | 19.0% | 30.5% | 22.0% | 0.8% | 13.4% | 10.8% |
+| 0.5 | 20.2% | 22.0% | 30.5% | 24.6% | 0.3% | 15.3% | 13.2% |
+
+- Costs do not stop it: with each share's own gap between bid and ask, a trade costs 0.27% at 5 MSEK and 0.36% at 1 MSEK. Volatility and worst falls are no higher.
+- The gain is before 2016, where the missing companies matter most. With the F-Score rule since May 2023 a lower limit was worse (5.9% at 5, 2.5% at 1).
+- Among cheap shares it helped in Sweden but hurt in Helsinki and the other Nordic markets.
+- No rule is changed.
