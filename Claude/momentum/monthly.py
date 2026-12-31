@@ -2,6 +2,7 @@
 
     python monthly.py export.csv --held "Yubico,Sectra" --amount 100000
 
+Shares are ranked by residual momentum (residual.py) from Yahoo's daily prices; --rank gain uses the average 3/6/12-month return as before.
 Börsdata gives names and 3/6/12-month returns. Trading volume, market value and F-Score come from
 Börsdata when the export holds real values, otherwise from Yahoo Finance. Places no orders.
 """
@@ -17,6 +18,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+import residual
 
 HERE = Path(__file__).parent
 TICKERS = HERE / "tickers.csv"  # Börsdata ID -> Yahoo ticker, found automatically; may be edited by hand
@@ -68,7 +71,8 @@ def chart(ticker):
     try:
         r = j["chart"]["result"][0]
         q = r["indicators"]["quote"][0]
-        return pd.DataFrame({"close": q["close"], "volume": q["volume"]}, index=pd.to_datetime(r["timestamp"], unit="s").normalize()).dropna()
+        return pd.DataFrame({"close": q["close"], "volume": q["volume"], "total": r["indicators"].get("adjclose", [{"adjclose": q["close"]}])[0]["adjclose"]},
+                         index=pd.to_datetime(r["timestamp"], unit="s").normalize()).dropna().loc[lambda x: ~x.index.duplicated(keep="last")]
     except (TypeError, KeyError, IndexError):
         return None
 
@@ -176,6 +180,7 @@ def main():
     ap.add_argument("--sell-rank", type=int, default=30)
     ap.add_argument("--min-msek", type=float, default=5, help="lowest trading per day")
     ap.add_argument("--min-f", type=int, default=4)
+    ap.add_argument("--rank", choices=("residual", "gain"), default="residual")
     a = ap.parse_args()
     d = read_export(a.export)
     held = [x.strip() for x in a.held.split(",") if x.strip()]
@@ -188,9 +193,18 @@ def main():
         raise SystemExit("Could not get a current Stockholm index from Yahoo.")
     uptrend = index.close.iloc[-1] > index.close.iloc[-210:].mean()
 
+    own = a.rank == "residual"
+    pool = residual.enough(d, a.min_msek) if own else d  # everything is needed to work out the market
     rows, unknown, at = [], [], 0
+    if own and len(pool) < 80:
+        raise SystemExit(f"Only {len(pool)} shares trade enough. Residual momentum needs an export with the weak shares too.")
+    if own:
+        found, unknown = residual.prices(pool, known)
+        rows = [{**{k: v for k, v in r.items() if k != "px"}, "price": r["px"].close.iloc[-1], "date": r["px"].index[-1], "gain": r["momentum"],
+                 "msek": (r["px"].close * r["px"].volume).iloc[-50:].median() / 1e6} for r in found]
+        score, odd = residual.scores(found)
     todo = lambda i: i < len(d)
-    while todo(at) and sum(r["msek"] >= a.min_msek for r in rows) < a.sell_rank + 5:
+    while not own and todo(at) and sum(r["msek"] >= a.min_msek for r in rows) < a.sell_rank + 5:
         part = d.iloc[at:at + 24]
         at += 24
         with ThreadPoolExecutor(6) as ex:
@@ -213,6 +227,10 @@ def main():
         print("Trading volume: Börsdata")
     else:
         print("Trading volume: Yahoo")
+    if own:
+        s["momentum"] = s["name"].map(score)
+        short = s.loc[s.momentum.isna(), "name"]
+        s = s.dropna(subset=["momentum"])
     s = one_per_company(s[s.msek >= a.min_msek]).sort_values("momentum", ascending=False).head(a.sell_rank).reset_index(drop=True)
 
     own_f = s["f"].notna().mean() > .8
@@ -228,10 +246,11 @@ def main():
     keep, sell, buy, skipped = decide(s, held, uptrend, a.n, a.sell_rank, a.min_f)
 
     s["note"] = ["; ".join(filter(None, ["F-Score incomplete, look at it yourself" if r.checks < 9 else "", "old accounts" if o and not own_f else "",
-                 f"prices differ {r.gap:.0%} from Börsdata" if r.gap > .05 else "", "price is not current" if (pd.Timestamp.today() - r.date).days > 5 else ""]))
+                 f"prices differ {r.gap:.0%} from Börsdata" if r.gap > .05 else "", "price is not current" if (pd.Timestamp.today() - r.date).days > 5 else "",
+                 odd.get(r.name, "") if own else ""]))
                  for r, o in zip(s.itertuples(), old)]
     s["do"] = ["BUY" if x in buy else "keep" if x in keep else "low F" if x in skipped else "" for x in s["name"]]
-    show = pd.DataFrame({"company": s["name"], "ticker": s.ticker, "momentum %": s.momentum.round(0), "MSEK/day": s.msek.round(0),
+    show = pd.DataFrame({"company": s["name"], "ticker": s.ticker, **({"strength": s.momentum.round(2), "gain %": s.gain.round(0)} if own else {"momentum %": s.momentum.round(0)}), "MSEK/day": s.msek.round(0),
                          "value MSEK": s.mvalue.round(0), "F": [f"{f}/{c}" for f, c in zip(s["f"], s.checks)], "price": s.price.round(2), "do": s["do"], "note": s.note})
     show.index += 1
     print(f"Stockholm is {'above' if uptrend else 'below'} its 10-month average: {'new buys allowed' if uptrend else 'no new buys'}\n")
@@ -244,8 +263,10 @@ def main():
         slot = a.amount / a.n
         p = s.set_index("name").price
         print(f"\n{slot:.0f} SEK each:", ", ".join(f"{int(slot // p[x])} {x}" for x in buy))
-    cut = s.momentum.min()
+    cut = -np.inf if own else s.momentum.min()
     miss = [x for x in unknown if x in held or d.set_index("name").momentum[x] > cut]
+    if own and len(short):
+        print("\nToo short a price history to rank:", ", ".join(short))
     if miss:
         print("\nNot found on Yahoo, so left out. Add their ticker to tickers.csv if you want them:", ", ".join(miss))
     if set(miss) & set(sell):

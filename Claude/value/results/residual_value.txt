@@ -1,0 +1,16 @@
+size of the lists, value, first and last review: [42, 59]
+
+Trending value, Sweden, May 2023 to December 2026
+           return %  lowest  highest  volatility %  worst fall %  replaced %/yr
+gain          29.9    23.2     34.8          13.7         -15.0          111.1
+residual      30.5    22.1     40.0          11.8         -12.5           96.1
+both          28.5    22.2     32.3          12.0         -13.1           87.7 
+residual better in 6 of 12 start months
+
+Momentum, Sweden, the same years and shares
+           return %  lowest  highest  volatility %  worst fall %  replaced %/yr
+gain           2.2    -4.7      9.5          25.8         -39.1          177.6
+residual      11.0     7.5     14.6          14.5         -17.6          125.1 
+residual better in 12 of 12 start months
+
+Momentum on data newer than the archive used so far, November 2025 to December 2026, equal weights, before costs, %: {'gain': np.float64(-8.0), 'residual': np.float64(2.6)}

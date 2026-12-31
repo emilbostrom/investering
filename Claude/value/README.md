@@ -68,3 +68,10 @@ USA 1964-2009, 25 shares: 21.2% a year, worst fall 51%, all shares 11.2%.
 ## Differences from `strategies/borsdata_value.py`
 That script counts buybacks twice (alone and inside shareholder yield), puts missing figures last, does not filter on size or
 trading, and always keeps at least 20 cheap companies. It is left unchanged.
+
+## Residual momentum (`residual_value.py`)
+
+Since 31 December 2026 the cheap companies are ranked by residual momentum (`../momentum/residual.py`), `--rank gain` gives the old way. May 2023 to
+December 2026, quarterly reviews: 30.5% a year with 11.8% volatility against 29.9% and 13.7%, better in 6 of 12 start months. The return is no evidence, the
+lower volatility fits the longer tests in `../momentum/README.md`. The value and momentum strategies now share 3.2 companies on average, 1.8 before, but
+together had lower volatility (11.2% against 15.4%).

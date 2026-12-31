@@ -225,7 +225,7 @@ The export needs Börsdata ID, name and the 3, 6 and 12-month returns. Trading v
 Börsdata when those columns hold real values. If they say "-Premium-", they come from Yahoo Finance, and the F-Score is
 calculated from the last two annual accounts.
 
-Rules used by default: average 3/6/12-month return, at least 5 MSEK traded per day, one share class per company, own 10, sell
+Rules used by default: residual momentum over 12 months without the latest, at least 5 MSEK traded per day, one share class per company, own 10, sell
 below rank 30, no new buys while OMXSPI is below its 10-month average, and no new buys with an F-Score of 0-3. A low F-Score
 does not force a sale. A share with missing accounts is flagged, not removed.
 
@@ -274,3 +274,26 @@ Same rules, only the ranking differs. Average of four markets, after costs:
 - Among the 30 strongest shares, those whose gain came mostly from one day did not reliably do worse over the next three months (-1.0, +0.9, 0.0 and -0.6
   points in the four markets, none beyond chance).
 - Rotation: slope is within 0.5 points of the gain over 1997-2026, better before 2010 and worse after. With the real ETFs it was better.
+
+## Residual momentum is now the ranking (chosen 31 December 2026)
+
+`residual_check.py`, all markets, five start days, after costs:
+
+| | Return | Volatility | Return/volatility | Worst fall |
+|---|---|---|---|---|
+| Gain over 3, 6 and 12 months (before) | 12.2% | 22.0% | 0.64 | -47% |
+| **Residual, 12 months without the latest (now)** | 13.1% | 20.0% | 0.72 | -44% |
+| Residual, 9 months without the latest | 12.5% | 19.4% | 0.71 | -42% |
+| Residual, beta from two years | 12.7% | 20.1% | 0.70 | -44% |
+| Same, market not removed | 12.9% | 20.4% | 0.69 | -46% |
+| Residual, latest month included | 11.8% | 20.2% | 0.66 | -45% |
+| Residual, 3, 6 and 12 months | 9.8% | 19.2% | 0.60 | -44% |
+| Residual, 6 months | 7.9% | 18.8% | 0.52 | -46% |
+
+- Better return per volatility in all four markets and in 95% of bootstrap draws, a higher return in 75%. The return was lower in Europe and Helsinki.
+- It depends on the long window: with 3, 6 and 12 months or 6 months it is worse than before. Most of the gain comes from dividing by volatility and skipping
+  the latest month, less from removing the market.
+- New data, November 2025 to December 2026, Sweden: +2.6% against -8.0%.
+- Among cheap shares (`--cheap`, weak five-year return as a stand-in) it was better in all four markets.
+- Live scores rank shares like the backtest does (rank correlation 0.99, 9.4 of the ten strongest the same in Sweden).
+- `monthly.py --rank gain` gives the old ranking. The export must hold every share that trades over 5 MSEK a day, the weak ones too: they make up the market.

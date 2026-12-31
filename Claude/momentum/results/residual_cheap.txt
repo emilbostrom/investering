@@ -1,0 +1,20 @@
+
+europe, 'cheap' by weak five-year return, from 2004-12
+                                              CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %
+yours: gain 3, 6, 12                           7.46  20.00    0.46   -53.04       -20.78
+residual, 12 months, skip 1 (tested before)    9.12  18.12    0.57   -49.76       -13.21
+
+helsinki, 'cheap' by weak five-year return, from 2004-12
+                                              CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %
+yours: gain 3, 6, 12                           1.32  19.53    0.17   -59.94       -21.20
+residual, 12 months, skip 1 (tested before)    1.94  19.34    0.20   -60.35       -17.29
+
+nordic, 'cheap' by weak five-year return, from 2020-12
+                                              CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %
+yours: gain 3, 6, 12                           9.62  20.14    0.56   -24.79       -11.72
+residual, 12 months, skip 1 (tested before)   10.78  19.00    0.63   -25.19       -11.96
+
+se, 'cheap' by weak five-year return, from 2021-01
+                                              CAGR %  Vol %  Sharpe  MaxDD %  Worst mth %
+yours: gain 3, 6, 12                           0.80  23.49    0.15   -50.82       -19.60
+residual, 12 months, skip 1 (tested before)    2.98  22.18    0.24   -50.91       -16.36
