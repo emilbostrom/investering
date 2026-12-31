@@ -324,3 +324,16 @@ left the exchange are missing, so all the returns are too high, the more so the 
 | Also over 0.5 MSEK a day | 29.8% | -11.4% |
 
 The gap is mostly smaller companies in a period that ended at the top. Their F-Score filter and market value limit are not copied. Missing companies flatter both.
+
+### Börslabbet's real momentum portfolio (`borslabbet_live.py`, `borslabbet_portfolio.py`)
+
+[Their page](https://borslabbet.se/backtest-av-borslabbets-momentumportfolj/) shows +61.9% from January 2025 to December 2026, the exchange +31.5%. From 2022 to 2024 their long chart falls
+about 20%. Our copy (own 10, sell below 20, 0.5% per swap, over 2,000 MSEK, no financials, F-Score from yearly accounts) over the same two years:
+
+| F-Score limit | None | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|
+| Month end | -16% | -8% | 7% | 20% | 19% |
+| Six trading days, lowest to highest | -28 to -3% | -18 to 2% | 3 to 27% | 20 to 55% | -37 to 25% |
+
+The monthly correlation with their portfolio is 0.8 with a limit, 0.6 without. So a stricter limit explains part of the gap, but they don't publish theirs. From May 2023
+to 2024 no limit did best (39% against 10-12%). Our yearly scores are cruder than Börsdata's. No rule is changed.
