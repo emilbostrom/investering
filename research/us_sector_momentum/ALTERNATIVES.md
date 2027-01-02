@@ -122,3 +122,28 @@ python alt_etf.py spdr            # spdr|ssga|ucits|now (now = current ranking)
 python alt_stocks.py 0            # 0|1, needs the README data
 python alt_pain.py
 ```
+
+## Follow-up: top 2 and top 3, two signals, 0.40% per trade
+
+`python alt_sector_variants.py spdr|ucits|faber|now`. Equal parts, checked monthly, average of 7 start days. Cost is charged on every buy and every sell.
+
+| US sector ETFs, 2013–2026 | Return | Sharpe | Worst fall | Turnover/yr | Range by start day |
+|---|---:|---:|---:|---:|---:|
+| SPY (no cost) | 14.3% | 0.77 | −34% | – | – |
+| Top 2, 9+12m skipping last month, keep in top 4 | 13.6% | 0.69 | −35% | 1.6× | 11.0–15.7% |
+| Top 3, 9+12m skipping last month, keep in top 6 | 12.8% | 0.68 | −35% | 1.0× | 11.3–13.7% |
+| Top 2, 3+6+12m, keep in top 4 | 12.1% | 0.63 | −33% | 2.1× | 9.7–14.3% |
+| Top 3, 3+6+12m, keep in top 6 | 12.2% | 0.66 | −35% | 1.3× | 10.9–13.7% |
+| Top 2, 9+12m, strict | 9.7% | 0.49 | −34% | 3.4× | 8.8–11.0% |
+| Top 3, 9+12m, strict | 10.7% | 0.57 | −32% | 2.8× | 9.4–11.8% |
+| Top 2, 3+6+12m, strict | 7.1% | 0.37 | −34% | 4.7× | 5.2–8.0% |
+| Top 3, 3+6+12m, strict | 9.5% | 0.52 | −33% | 3.5× | 8.2–10.8% |
+
+Faber (2010) reproduced on his data (10 French sectors, 1/3/6/9/12-month blend, top 3, strict monthly):
+
+| | US market | No cost | 0.40% per trade |
+|---|---:|---:|---:|
+| 1928–2009 (his sample) | 8.7% | 13.1% | 9.7% |
+| 2010–2026 (after publication) | 14.1% | 15.0% | 11.2% |
+
+The iShares sector ETFs trade on Xetra and were all buyable at Avanza on 2 January 2027: QDVE, QDVG, QDVH, QDVF, QDVK, 2B7D, 2B7C, 2B7B, 2B7A, IU5C. No S&P 500 real estate fund was found.
