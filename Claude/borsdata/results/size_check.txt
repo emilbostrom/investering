@@ -1,0 +1,11 @@
+now most helpful shares: Fast Balder, Plejd, Hexpol, Hexatronic, Bonesupport, PowerCell, Evolution, Sinch, Saab, Lundin Gold
+new most helpful shares: Hexpol, Plejd, Mycronic, Avanza Bank, Fast Balder, Active Biotech, Bonesupport, Hexatronic, Evolution, Vitec Software
+                          return  2008-2012  2013-2018  2019-2026  owned under 5 MSEK to 2018  from 2019
+now                         15.2       15.4        8.9       20.3                         0.0        0.0
+new                         19.8       22.3       17.7       20.0                        38.2       17.2
+new, cost 0.7%              18.8       21.6       16.7       18.8                        38.2       17.2
+new, cost 1%                17.9       20.9       15.8       17.7                        38.2       17.2
+now, without its 5 best     12.2       13.3        7.3       15.4                         0.0        0.0
+new, without its 5 best     16.9       16.3       16.2       17.8                        37.5       17.6
+now, without its 10 best    10.4       13.4        7.1       11.2                         0.0        0.0
+new, without its 10 best    14.6       14.6       15.6       14.0                        35.6       18.7

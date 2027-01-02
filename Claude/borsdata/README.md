@@ -41,5 +41,7 @@ Since April 2008, after 0.35% costs, average of several trading days:
 
 - Limits: 1 MSEK a day together with at least 2,000 MSEK in market value gave momentum 19.8%, but all of the gain came before 2019 (20.0% against 20.3% since). 1 MSEK alone was worse since 2019 (14.2%).
   The same cost was used at every limit, which flatters the smaller shares.
+  Checked in `size_check.py`: it keeps its lead with costs of 1% (17.9%) and without its ten best shares (14.6% against 10.4%), so it isn't luck with a few shares.
+  Decided before seeing the other countries' accounts: suggest this rule only if it also beats 5 MSEK a day, at 0.35% against 0.7% in costs, on average and in at least two of Denmark, Finland and Norway.
 - Weaknesses: companies that have left the exchange are missing, so returns are too high, most for small companies and early years. EV/EBIT replaces EV/EBITDA. The trend filter uses the average of the traded shares
   instead of the Stockholm index. Until 2016 accounts are annual only. Few companies passed the value limits at first (18 cheap ones in 2008).
