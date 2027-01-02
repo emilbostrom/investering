@@ -2,6 +2,8 @@
 
 *1 January 2027. Research, not investment advice.*
 
+**Follow-up:** [the rule tested on the Börsdata list with narrow industries](BORSDATA_LIST.md).
+
 ## Conclusion
 
 1. **The idea as first stated did not work.** Ranking on 2 weeks + 1 month + 3 months, taking the 3 strongest sectors and the 3 strongest stocks in each, and trading every two weeks lagged the S&P 500 by about 7 points a year in 2013–2026 (7.2% vs 14.3%), at only 0.10% cost per trade. It also lagged at zero cost.
