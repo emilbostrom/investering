@@ -147,3 +147,16 @@ Faber (2010) reproduced on his data (10 French sectors, 1/3/6/9/12-month blend, 
 | 2010–2026 (after publication) | 14.1% | 15.0% | 11.2% |
 
 The iShares sector ETFs trade on Xetra and were all buyable at Avanza on 2 January 2027: QDVE, QDVG, QDVH, QDVF, QDVK, 2B7D, 2B7C, 2B7B, 2B7A, IU5C. No S&P 500 real estate fund was found.
+
+## Why it trails the index since 2013
+
+`python alt_why.py`. Top 3, 9+12 months skipping the last, hold rule, US sector ETFs 2013–2026:
+
+| Step | Return/yr |
+|---|---:|
+| S&P 500 | 14.3% |
+| All sectors in equal parts (no selection) | 12.6% |
+| Top 3 by momentum, no costs | 13.7% |
+| Same, 0.40% per trade | 12.8% |
+
+The largest drag is giving up the index's market-value weights (technology returned 20.4% a year), then costs. In 2002–2012 equal parts returned 5.9% against 4.0% for SPY, so the same feature helped.
