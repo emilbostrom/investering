@@ -176,3 +176,21 @@ The periods overlap heavily and contain only a handful of separate crashes, so t
 
 ETFs, October 2007 to August 2012: the market fell 55% and then returned to 0%. Momentum fell 49% and ended at +2%. With the filter it fell 4% and ended at +26%.
 In 2020 the filter lost: −15% over the crash and recovery, against +1% for the market.
+
+## Against the asset rotation (`Claude/gtaa`, branch `claude/magical-planck-oboy32`)
+
+`python alt_vs_rotation.py DIR`, where DIR is a copy of `Claude/gtaa` with its price cache built. In SEK, 0.40% per trade, average of ten start days.
+Rotation = both halves as in `RULES.md`, with the older US funds that stand in for the ETFs. Sector momentum = top 3, 9+12 months skipping the last, hold rule.
+
+| | S&P 500 | Rotation | Sector momentum | Sectors + filter | Half S&P 500, half rotation |
+|---|---:|---:|---:|---:|---:|
+| Feb 2000 – 2026, return/yr | 8.9% | 10.6% | 9.3% | 8.4% | 10.0% |
+| Feb 2000 – 2012 | −0.4% | 8.7% | 1.6% | 3.9% | 4.5% |
+| 2013 – 2026 | 18.3% | 12.3% | 16.9% | 12.7% | 15.4% |
+| Return/volatility, 2000 – 2026 | 0.69 | 0.91 | 0.69 | 0.67 | 0.89 |
+| Worst fall | −52% | −26% | −46% | −32% | −36% |
+| Oct 2007 – Mar 2009 | −37% | +18% | −28% | +35% | −11% |
+| 2007 – 2012 replay, then the 2013 – 2026 pace, per year | 9.4% | 10.9% | 9.2% | 9.5% | 10.6% |
+
+The rotation's second half includes Nasdaq 100, chosen with hindsight. Without it: 10.4% for 2000–2026 and 11.8% since 2013.
+Every 10-year period starting after March 2009 favoured the S&P 500 over the rotation.
