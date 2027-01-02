@@ -169,3 +169,8 @@ sold when they fall below twice the number owned. A long list in one step fills 
 
 **Chosen on 31 December 2026:** the half reviewed on the 1st keeps the ordinary rule, the half reviewed on the 15th uses two steps with at most two US share
 ETFs. The limit cost under 0.1 points a year in both tests. Monthly: `today.py --wide --now --held "..." --since <date of the first purchase's prices>`.
+
+## What each asset adds (`commodities.py`)
+
+Left out one at a time, first half's rule. Without commodities the return was 12.4% instead of 11.9% from 2004 and 12.0% instead of 10.7% with the real ETFs from 2012, with the same
+worst fall, but 2022 would have been -6% instead of +5% (-9% instead of 0% with the real ETFs). They are insurance against inflation, not a source of return. No rule is changed.

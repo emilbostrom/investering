@@ -1,0 +1,28 @@
+
+long, left out:
+               return    vol  ratio  worst fall  to 2011  2012-2019  2020-   2022
+nothing        11.86  17.39   0.73      -25.86    12.09      12.56  11.18   5.33
+Sweden         12.00  16.39   0.77      -24.75    11.91      12.42  11.99   4.81
+USA            10.87  17.08   0.69      -26.21    13.02       8.95  11.03   7.80
+Emerging       12.56  17.02   0.78      -28.08    11.46      13.51  13.11   6.46
+Property       12.06  16.86   0.76      -23.80    13.76      10.35  12.46  11.45
+Commodities    12.42  17.60   0.75      -25.90    13.63      13.20  10.56  -5.74
+Gold           10.20  18.45   0.62      -32.86     8.32      12.83   9.73   4.75
+Treasury 20y   11.46  18.40   0.68      -29.37     9.84      12.32  12.68   5.78
+share of the months held: {'USA': 0.59, 'Sweden': 0.55, 'Property': 0.5, 'Emerging': 0.43, 'Gold': 0.42, 'Commodities': 0.31, 'Treasury 20y': 0.21}
+on its own, % a year: {'Sweden': 10.4, 'USA': 12.4, 'Emerging': 8.9, 'Property': 9.6, 'Commodities': 4.9, 'Gold': 11.2, 'Treasury 20y': 4.9} 
+commodities' correlation: {'Sweden': 0.1, 'USA': 0.24, 'Emerging': 0.32, 'Property': 0.09, 'Commodities': 1.0, 'Gold': 0.2, 'Treasury 20y': -0.17}
+
+etf, left out:
+               return    vol  ratio  worst fall  to 2011  2012-2019  2020-  2022
+nothing        10.69  13.52   0.82      -22.53      NaN      10.03  11.65 -0.00
+Sweden         11.27  13.40   0.86      -20.85      NaN       8.84  14.39  4.17
+USA             9.40  12.58   0.78      -21.04      NaN       6.26  13.29  2.94
+Emerging       12.07  12.64   0.97      -20.23      NaN       9.94  14.76  4.07
+Property       10.75  13.25   0.84      -21.89      NaN       9.24  12.73  7.35
+Commodities    11.99  13.63   0.90      -22.53      NaN      12.03  12.16 -8.68
+Gold           11.52  13.77   0.86      -22.58      NaN      11.16  12.15 -3.91
+Treasury 20y   11.48  13.75   0.86      -23.33      NaN      10.74  12.54 -0.70
+share of the months held: {'USA': 0.84, 'Sweden': 0.61, 'Property': 0.48, 'Gold': 0.43, 'Emerging': 0.33, 'Commodities': 0.21, 'Treasury 20y': 0.1}
+on its own, % a year: {'Sweden': 9.5, 'USA': 15.1, 'Emerging': 7.6, 'Property': 4.6, 'Commodities': 5.5, 'Gold': 11.6, 'Treasury 20y': 0.3} 
+commodities' correlation: {'Sweden': 0.01, 'USA': 0.26, 'Emerging': 0.2, 'Property': 0.14, 'Commodities': 1.0, 'Gold': 0.24, 'Treasury 20y': -0.1}
