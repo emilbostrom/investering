@@ -1,0 +1,43 @@
+limits from 2008-04-02 
+                                            return   low  high   vol ratio worst fall 2008-2012 2013-2018 2019-2026 2022-24 2025-26 swapped owned      choice
+momentum, 5 MSEK a day                      15.24 13.34 17.36 21.19  0.78     -47.19     15.37      8.86     20.25    2.08   10.10    1.25  8.62   62/94/207
+momentum, 2 MSEK a day                      14.94 11.78 17.66 21.62  0.75     -47.61     18.02     12.46     15.06   -4.37    7.60    1.37  8.46  74/128/251
+momentum, 1 MSEK a day                      16.49 14.77 18.43 21.01  0.83     -44.79     19.62     17.10     14.23   -5.63   13.26    1.45  8.48  80/168/297
+momentum, 0.5 MSEK a day                    17.06 15.92 18.59 20.65  0.87     -46.47     22.29     17.68     13.64   -9.62   11.40    1.55  8.56  97/198/356
+momentum, 5 MSEK a day, over 1,000 MSEK     16.21 14.86 17.61 21.12  0.82     -46.83     15.34     10.12     21.59    1.80   11.38    1.21  8.64   60/94/206
+momentum, 5 MSEK a day, over 2,000 MSEK     15.83 14.82 16.44 20.89  0.81     -46.85     15.94     10.67     19.83    2.56    9.18    1.17  8.68   58/91/201
+momentum, 5 MSEK a day, over 4,000 MSEK     16.37 14.92 18.17 20.69  0.84     -47.18     16.05     10.47     21.22    1.99   12.30    1.11  8.75   54/86/191
+momentum, 2 MSEK a day, over 2,000 MSEK     19.12 18.24 20.12 20.88  0.94     -46.58     18.18     19.64     19.29   -0.69   13.40    1.19  8.49  68/116/229
+momentum, 1 MSEK a day, over 1,000 MSEK     18.17 16.57 18.88 20.81  0.91     -44.22     23.42     18.57     14.88   -3.50    8.89    1.35  8.51  73/154/270
+momentum, 1 MSEK a day, over 2,000 MSEK     19.83 17.70 20.99 20.45  0.99     -44.38     22.31     17.70     20.04    1.66   13.40    1.24  8.61  70/134/242
+momentum, 1 MSEK a day, over 4,000 MSEK     17.71 16.87 19.46 19.71  0.93     -44.61     16.51     11.90     23.06    3.29   14.35    1.14  8.55  58/113/211
+momentum, 0.5 MSEK a day, over 2,000 MSEK   19.12 17.47 22.02 20.00  0.98     -44.63     21.15     19.74     17.51   -0.48   12.04    1.28  8.46  75/148/246
+momentum, 5 MSEK a day, company size known  15.24 13.34 17.36 21.19  0.78     -47.19     15.37      8.86     20.25    2.08   10.10    1.25  8.62   61/94/207
+value, 5 MSEK a day                         14.94 13.67 18.14 21.94  0.74     -57.18      8.66     11.27     21.71    7.84   32.52    0.92 10.00    18/30/60
+value, 2 MSEK a day                         14.70 13.64 16.34 21.59  0.74     -55.12      9.29     12.19     19.97    7.81   31.03    1.03 10.00    20/39/70
+value, 1 MSEK a day                         15.39 13.23 18.18 21.27  0.78     -54.33     10.12     13.22     20.30    8.04   31.44    1.08 10.00    21/45/72
+value, 0.5 MSEK a day                       16.51 15.49 18.35 20.98  0.83     -53.97      9.79     14.65     22.09    8.58   31.23    1.13 10.00    23/48/74
+value, 5 MSEK a day, over 1,000 MSEK        16.13 14.41 19.79 22.64  0.77     -56.52     10.03     12.03     23.15    6.99   34.55    0.97 10.00    19/31/60
+value, 5 MSEK a day, over 500 MSEK          16.09 13.56 18.82 22.68  0.77     -56.59     10.66     11.31     23.24    6.10   36.03    0.97 10.00    19/31/60
+value, 1 MSEK a day, over 1,000 MSEK        17.16 15.09 19.94 22.33  0.82     -55.00      8.71     16.96     22.57   -0.27   35.41    1.10 10.00    22/52/83
+value, 1 MSEK a day, over 500 MSEK          20.14 17.81 21.46 23.02  0.91     -55.17     10.74     20.29     25.97   -1.06   39.93    1.12 10.00    25/56/88
+against the first row, resampled: points a year (5%, middle, 95%), better return in, better ratio in
+  momentum, 2 MSEK a day                          -4.1   -0.2    3.3   47%  34%
+  momentum, 1 MSEK a day                          -3.7    1.4    6.0   68%  71%
+  momentum, 0.5 MSEK a day                        -3.4    2.0    7.2   73%  72%
+  momentum, 5 MSEK a day, over 1,000 MSEK         -0.1    0.9    2.2   93%  97%
+  momentum, 5 MSEK a day, over 2,000 MSEK         -0.8    0.6    1.9   75%  90%
+  momentum, 5 MSEK a day, over 4,000 MSEK         -1.3    1.1    3.6   77%  82%
+  momentum, 2 MSEK a day, over 2,000 MSEK          1.2    3.9    6.8   99%  99%
+  momentum, 1 MSEK a day, over 1,000 MSEK         -1.6    3.0    7.6   86%  84%
+  momentum, 1 MSEK a day, over 2,000 MSEK          1.8    4.6    7.9   100%  100%
+  momentum, 1 MSEK a day, over 4,000 MSEK         -0.2    2.5    5.2   94%  92%
+  momentum, 0.5 MSEK a day, over 2,000 MSEK        0.3    3.9    7.7   96%  97%
+  momentum, 5 MSEK a day, company size known       0.0    0.0    0.0   0%  0%
+  value, 2 MSEK a day                             -2.1   -0.1    2.0   48%  54%
+  value, 1 MSEK a day                             -1.5    0.6    2.6   67%  75%
+  value, 0.5 MSEK a day                           -0.5    1.6    3.9   89%  92%
+  value, 5 MSEK a day, over 1,000 MSEK            -0.0    1.2    2.7   95%  81%
+  value, 5 MSEK a day, over 500 MSEK              -0.2    1.2    2.8   91%  78%
+  value, 1 MSEK a day, over 1,000 MSEK            -1.0    2.3    6.0   87%  72%
+  value, 1 MSEK a day, over 500 MSEK               0.7    5.3   10.3   97%  90%
