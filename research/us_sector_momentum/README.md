@@ -2,7 +2,7 @@
 
 *1 January 2027. Research, not investment advice.*
 
-**Follow-up:** [the rule tested on the Börsdata list with narrow industries](BORSDATA_LIST.md).
+**Follow-ups:** [the rule on the Börsdata list](BORSDATA_LIST.md) · [alternative methods compared, 1926–2026](ALTERNATIVES.md)
 
 ## Conclusion
 

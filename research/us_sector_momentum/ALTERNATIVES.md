@@ -1,0 +1,124 @@
+# Alternatives: which sector momentum method holds up?
+
+*2 January 2027. Research, not investment advice. Background: [README](README.md), [Börsdata test](BORSDATA_LIST.md).*
+
+## Conclusion
+
+The best-supported method is the plainest one: **hold the three strongest broad sectors on 9–12 month momentum, check monthly, and sell a sector only when it falls out of the top six.**
+It trades about once a year per position, which is why it survives costs.
+
+- On hindsight-free industry data it returned 10.8% a year in 2000–2026 against 8.5% for the US market.
+- With real ETFs the lead was smaller: 10.5% against 9.6% in 2002–2026. Since 2013 it has lagged slightly: 13.7% against 14.3%.
+- A realistic expectation is **0–2% a year above the index, with long stretches behind it**. No version has a statistically reliable edge after 2000.
+
+Suggested use: keep a broad index fund as the core and put at most half of the US equity part in the sector strategy.
+
+## How it was tested
+
+- Industry data: Ken French, daily, 1926 to October 2026, value-weighted, including delisted companies. 12 broad and 49 narrow industries.
+- 1927–1999 was used for choosing, 2000–2026 for judging. About 200 settings were run in total.
+- Signal at the close, trade at the next day's close, 0.10% cost per trade unless noted, cash earns T-bills.
+- Several start days are averaged, because the start day alone matters a lot.
+
+## Published methods compared
+
+49 industries, 0.10% cost. Simple version of each rule.
+
+| Method | 1927–1999 | 2000–2026 | Sharpe 2000– | Worst fall 2000– | 2013–2026 |
+|---|---:|---:|---:|---:|---:|
+| US market | 10.2% | 8.5% | 0.41 | −55% | 14.8% |
+| 12-month industry momentum (Moskowitz & Grinblatt) | 15.6% | 12.5% | 0.56 | −59% | 16.0% |
+| Residual industry momentum | 13.9% | 12.1% | 0.55 | −59% | 16.6% |
+| 12–7 month momentum (Novy-Marx) | 15.5% | 10.5% | 0.47 | −59% | 15.8% |
+| 3/6/9/12-month blend (similar to Faber) | 15.1% | 11.3% | 0.53 | −52% | 14.1% |
+| 12-month momentum + market above 10-month average (Faber) | 13.3% | 10.9% | 0.60 | −24%* | 11.3% |
+| Each industry above its own 10-month average, else cash | 9.8% | 7.7% | 0.57 | −21% | 8.6% |
+| Channel trend following (Zarattini & Antonacci), max 200% | 15.1% | 5.7% | 0.34 | −25% | 4.5% |
+
+\* Lucky start days. Depending on the start day the worst fall was −24% to −42%, and the return 8.8% to 13.1% a year.
+
+**The best-known recent paper does not hold up.** [A Century of Profitable Industry Trends](https://cmtassociation.org/wp-content/uploads/2026/02/Dow-Winner-A-Century-of-Profitable-Trends.pdf) reports 18.2% a year since 1926.
+That excludes trading costs. My version reproduces it without costs for the early decades.
+The effect fits an old market feature: daily industry returns used to be positively autocorrelated (0.16 in 1964–1999) and no longer are (−0.03 since 2000).
+The paper's own ETF test for 2005–2024 returned 7.7% a year against 10.0% for SPY. [A Columbia replication](https://arxiv.org/pdf/2412.14361v2) also found it failed out of sample.
+
+## The recommended rule
+
+Fixed before the ETF tests, and built to avoid depending on one lucky setting:
+
+1. Score each sector as the average rank of three signals: 12-month momentum, 9-month momentum (both skip the latest month) and residual momentum.
+2. Hold the top 3, equal weight. Keep a sector while it ranks in the top 6.
+3. Split the money into four parts, each checked monthly in a different week. With small amounts, one monthly check is fine but adds luck.
+
+| Always invested, top 3 | Strategy | Market | Worst fall, strategy / market |
+|---|---:|---:|---:|
+| 12 industries 1930–1999 | 12.6% | 10.1% | −74% / −80% |
+| 12 industries 2000–2026 | 10.8% | 8.5% | −47% / −55% |
+| 12 industries 2013–2026 | 15.9% | 14.8% | −35% / −34% |
+| US sector ETFs (SPDR) 2002–2012, 0.05% cost | 6.6% | 4.0% | −53% / −55% |
+| US sector ETFs (SPDR) 2013–2026, 0.05% cost | 13.7% | 14.3% | −35% / −34% |
+| EU-listed iShares sector ETFs 2019–2026, 0.05% cost | 15.7% | 15.7% | −31% / −34% |
+| EU-listed iShares sector ETFs 2019–2026, 0.40% cost | 15.0% | 15.7% | −31% / −34% |
+
+- The 49-industry version beat the market in **every decade from the 1930s to the 2020s**.
+- Patience needed (12 industries, since 2000): ahead in 63% of 1-year, 72% of 3-year and 82% of 10-year periods. Worst 3-year stretch: −7.6% a year against the market. Longest time below its relative peak: 11 years.
+- Bootstrap, 12 industries since 2000: 94% chance that the return beats the market, 90% for the Sharpe ratio. Since 2013: 72% and 43%.
+- 31 narrower State Street ETFs gave no improvement (14.3% vs 14.3% since 2013).
+
+## Is the market filter worth it?
+
+Hold cash, in thirds, when the market is below its 150, 200 and 250-day averages.
+
+| 12 industries | Return | Volatility | Sharpe | Worst fall |
+|---|---:|---:|---:|---:|
+| 2000–2026, always invested | 10.8% | 20% | 0.52 | −47% |
+| 2000–2026, with filter | 9.3% | 14% | 0.57 | −32% |
+| 2013–2026, always invested | 15.9% | 19% | 0.78 | −35% |
+| 2013–2026, with filter | 11.4% | 15% | 0.67 | −32% |
+
+It lowers risk, and saved 2008 (−1% against −48% with 49 industries), but it has cost about 4.5% a year since 2013. Use it only if a −50% fall would make you sell. Holding fewer equities does a similar job more simply.
+
+## With individual stocks
+
+Three strongest sectors, stocks from historical S&P 500 members. SPY returned 14.3% in 2013–2026.
+
+| 2013–2026, 0.10% cost | Return | Sharpe | Turnover |
+|---|---:|---:|---:|
+| SPY | 14.3% | 0.77 | – |
+| 3 most traded stocks per sector | 15.2% | 0.73 | 1.1× |
+| 5 most traded | 13.4% | 0.67 | 1.1× |
+| 10 most traded | 13.9% | 0.71 | 1.1× |
+| 3 with best residual momentum | 15.3% | 0.68 | 3.1× |
+| 5 with best residual momentum | 15.1% | 0.69 | 2.6× |
+
+Stocks added risk and no clear return, and these figures are flattered by missing delisted companies (see README). Sector ETFs are simpler.
+
+## Ranking on 31 December 2026
+
+| Rank | Sector | US ETF | EU-listed (iShares, London) | 12-month momentum, skipping December |
+|---|---|---|---|---:|
+| 1 | Health care | XLV | IUHC | 17.6% |
+| 2 | Consumer staples | XLP | IUCS | 18.1% |
+| 3 | Energy | XLE | IUES | 43.1% |
+| 4 | Technology | XLK | IUIT | 14.3% |
+
+SPY was 3.2% below its 150-day and 1.5% below its 200-day average, and level with its 250-day average.
+
+## Limits
+
+- All of this was designed by someone who knows how 2000–2026 turned out. The split by period reduces that problem but does not remove it.
+- French industries cannot be bought directly. The ETF results are the better guide to what you would get.
+- Returns are in dollars, before Swedish tax and the SEK/USD effect.
+- US-listed ETFs are generally not sold to EU retail investors, so the EU-listed ones are the relevant choice. I did not verify each fund's availability at Avanza or Montrose.
+
+## Run it
+
+```bash
+sh download.sh && python alt_download.py
+python alt_tests.py 49 A          # published methods: 49|12, A-D
+python alt_robust.py 49           # settings grid and walk-forward
+python alt_final.py main 12       # main|luck|boot|decades, 49|12
+python alt_etf.py spdr            # spdr|ssga|ucits|now (now = current ranking)
+python alt_stocks.py 0            # 0|1, needs the README data
+python alt_pain.py
+```
