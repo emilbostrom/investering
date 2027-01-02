@@ -174,3 +174,10 @@ ETFs. The limit cost under 0.1 points a year in both tests. Monthly: `today.py -
 
 Left out one at a time, first half's rule. Without commodities the return was 12.4% instead of 11.9% from 2004 and 12.0% instead of 10.7% with the real ETFs from 2012, with the same
 worst fall, but 2022 would have been -6% instead of +5% (-9% instead of 0% with the real ETFs). They are insurance against inflation, not a source of return. No rule is changed.
+
+## Weights on 3, 6 and 12 months (`month_weights.py`)
+
+Equal weights gave 11.6% a year from 1997 and 10.7% with the real ETFs from 2012. Six other weightings of all three or of 12 with one more gave 11.3 to 11.7% and 9.7 to 12.1%. The best weighting was a
+different one in each of the four periods from 1997, so equal weights stay. A single window of 3 months was clearly worse.
+
+`today.py` now reads the signal on the last day the exchanges were open. Before, a weekday holiday at the month end, such as New Year's Eve, was counted as a trading day.

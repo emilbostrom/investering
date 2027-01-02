@@ -22,7 +22,7 @@ def two_steps(px, held, since):
     last = px.index[-1]
     mom = sum(px / px.shift(M * k) - 1 for k in (3, 6, 12)) / 3
     months = (last.year - since.year) * 12 + last.month - since.month if since is not None else 0
-    month_end = (last + pd.offsets.BDay(1)).month != last.month
+    month_end = (last + pd.offsets.BDay(2)).month != last.month  # two, as the last weekday can be a holiday
     for back in range(months, -1, -1):
         d = last - pd.DateOffset(months=back)
         d = d + pd.offsets.BMonthEnd(0) if month_end else d
@@ -50,6 +50,8 @@ if __name__ == "__main__":
     px = pd.DataFrame({k: on(s) * (on(eur) if ETF[k][1] == "EUR" else 1) for k, s in raw.items()})
     if not a.now:
         px = px[:days[-1].replace(day=1) - pd.Timedelta(days=1)]
+    traded = [d for d in px.index[-15:] if sum(d in s.index for s in raw.values()) > len(raw) / 2]
+    px = px[:traded[-1]]  # the last day the exchanges were open, not a holiday such as New Year's Eve
     old = {k: s.index[s.index <= px.index[-1]][-1] for k, s in raw.items()}
     late = [k for k, d in old.items() if (px.index[-1] - d).days > 5]
     if late:
