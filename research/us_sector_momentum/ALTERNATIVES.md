@@ -160,3 +160,19 @@ The iShares sector ETFs trade on Xetra and were all buyable at Avanza on 2 Janua
 | Same, 0.40% per trade | 12.8% |
 
 The largest drag is giving up the index's market-value weights (technology returned 20.4% a year), then costs. In 2002–2012 equal parts returned 5.9% against 4.0% for SPY, so the same feature helped.
+
+## What if another 2008 comes?
+
+`python alt_crash.py`. Top 3, 9+12 months skipping the last, hold rule, 0.40% per trade. Filter = cash in thirds when the market is below its 150/200/250-day averages.
+
+| 12 industries, 10-year periods starting 1928 or later | Market | Momentum | Momentum + filter |
+|---|---:|---:|---:|
+| With a 40%+ fall: median return/yr | 7.1% | 7.3% | 7.7% |
+| With a 40%+ fall: share beating the market | – | 73% | 76% |
+| Largest fall under 30%: median return/yr | 14.5% | 16.7% | 12.6% |
+| Largest fall under 30%: share beating the market | – | 94% | 14% |
+
+The periods overlap heavily and contain only a handful of separate crashes, so the percentages overstate the certainty.
+
+ETFs, October 2007 to August 2012: the market fell 55% and then returned to 0%. Momentum fell 49% and ended at +2%. With the filter it fell 4% and ended at +26%.
+In 2020 the filter lost: −15% over the crash and recovery, against +1% for the market.
