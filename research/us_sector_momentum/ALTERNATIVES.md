@@ -194,3 +194,24 @@ Rotation = both halves as in `RULES.md`, with the older US funds that stand in f
 
 The rotation's second half includes Nasdaq 100, chosen with hindsight. Without it: 10.4% for 2000–2026 and 11.8% since 2013.
 Every 10-year period starting after March 2009 favoured the S&P 500 over the rotation.
+
+## US index and rotation at different weights
+
+`python alt_index_weights.py DIR long|etf`. SEK, 0.40% per trade, back to the chosen weights each March, average of ten start days. Each cell: return per year / volatility / worst fall.
+
+| S&P 500 | Rotation | Apr 1997 – 2026 | Apr 1997 – 2012 | 2013 – 2026 |
+|---:|---:|---:|---:|---:|
+| 0% | 100% | 11.9% / 12.2% / −26% | 11.6% / 13.0% / −24% | 12.3% / 11.2% / −24% |
+| 10% | 90% | 11.9% / 11.9% / −26% | 11.1% / 12.6% / −25% | 12.9% / 11.1% / −25% |
+| 20% | 80% | 11.9% / 11.8% / −28% | 10.5% / 12.4% / −27% | 13.5% / 11.1% / −25% |
+| 30% | 70% | 11.9% / 11.8% / −30% | 9.9% / 12.4% / −30% | 14.1% / 11.2% / −26% |
+| 40% | 60% | 11.8% / 11.9% / −33% | 9.2% / 12.4% / −33% | 14.7% / 11.4% / −26% |
+| 50% | 50% | 11.7% / 12.2% / −36% | 8.6% / 12.6% / −36% | 15.3% / 11.6% / −27% |
+| 60% | 40% | 11.6% / 12.5% / −39% | 7.9% / 12.9% / −39% | 15.9% / 11.9% / −27% |
+| 70% | 30% | 11.5% / 12.9% / −42% | 7.2% / 13.3% / −42% | 16.5% / 12.2% / −28% |
+| 80% | 20% | 11.3% / 13.4% / −45% | 6.4% / 13.9% / −45% | 17.1% / 12.7% / −29% |
+| 90% | 10% | 11.1% / 14.0% / −49% | 5.7% / 14.6% / −49% | 17.6% / 13.1% / −29% |
+| 100% | 0% | 11.0% / 14.6% / −52% | 4.9% / 15.3% / −52% | 18.2% / 13.6% / −30% |
+
+With the ETFs that can be bought (2013–2026): 0% index 12.0% / 11.2% / −21%, 50% index 15.2% / 11.7% / −25%, 100% index 18.2% / 13.6% / −30%. Older US funds fill in before some of the ETFs started.
+At 0.25% per trade the rotation alone returned 12.4% for 1997–2026 and 12.7% for 2013–2026.
