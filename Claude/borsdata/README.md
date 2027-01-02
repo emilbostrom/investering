@@ -7,6 +7,11 @@ Börsdata Pro has no REST API, but its Google Sheets add-on works. `collect.gs` 
 - **Companies that have left the exchange are not included** (checked with the prices of 30 June 2008 and 2 January 2018), so the survivorship bias stays.
 - The data is licensed and this repository is public: never commit it.
 
+## Denmark, Finland and Norway
+
+`addNordic` adds the accounts of their 616 companies to the same sheet, after the Swedish ones and without clearing anything. The month-end prices are already there. They are meant for testing the rules on companies
+the rules weren't chosen from. Yahoo has daily prices for 608 of them (`.CO`, `.HE`, `.OL`), and 607 agree with Börsdata's latest price.
+
 ## The full history (fetched 2 January 2027)
 
 903 Swedish companies, 40,371 reports (annual 2006-2025, rolling twelve months mostly from the end of 2016) and month-end prices from December 2006. The data is private: it is in `data/`, which git ignores.

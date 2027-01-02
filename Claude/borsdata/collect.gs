@@ -1,8 +1,10 @@
 // Collects Börsdata's history in this Google Sheet with the Börsdata add-on's own functions.
 // Paste it under Extensions > Apps Script, then run "test" first and "start" after that.
+// When that is DONE, "addNordic" adds the accounts of Denmark, Finland and Norway to the same sheet and keeps everything there.
 // It continues by itself every ten minutes until the sheet "status" says DONE. "stop" ends it early.
 
 const COUNTRIES = ['Sverige'];
+const NORDIC = ['Danmark', 'Finland', 'Norge'];
 const FIRST_MONTH = '2006-12';
 const MAX_MINUTES = 4;   // Google stops a run after six
 const ROWS = 45;         // rows kept free for each report table
@@ -10,6 +12,30 @@ const REPORTS_AT_ONCE = 16, DAYS_AT_ONCE = 4, WAIT_SECONDS = 60, TRIES = 3;
 
 function test() { begin_(3, 2); }
 function start() { begin_(1e9, 1e9); }
+
+// Clears nothing. The prices of these countries came with the Swedish ones. Safe to run again: companies already in the queue are skipped.
+function addNordic() {
+  const book = SpreadsheetApp.getActive(), props = PropertiesService.getDocumentProperties();
+  if (['companies', 'reports', 'prices', 'problems', 'status', 'work', 'queue'].some(n => !book.getSheetByName(n)) || book.getSheetByName('reports').getLastRow() < 2 || !props.getProperty('next')) {
+    throw new Error('Run this in the sheet that holds the Swedish data. Nothing was changed.');
+  }
+  const queue = book.getSheetByName('queue'), last = queue.getLastRow();
+  const known = new Set(queue.getRange(1, 1, last, 2).getDisplayValues().map(j => j[0] + j[1]));
+  const jobs = [];
+  companies_(book.getSheetByName('companies').getDataRange().getValues(), NORDIC).forEach(i => ['R12', 'Year'].forEach(t => { if (!known.has(t + i)) jobs.push([t, i, 0]); }));
+  if (jobs.length) {
+    queue.getRange(last + 1, 2, jobs.length, 1).setNumberFormat('@');
+    write_(queue, last + 1, jobs);
+  }
+  stop();
+  ScriptApp.newTrigger('run').timeBased().everyMinutes(10).create();
+  run();
+}
+
+function companies_(list, countries) {
+  const at = n => list[0].indexOf(n);
+  return list.slice(1).filter(r => countries.includes(r[at('Country')]) && r[at('Instrument')] === 'Aktier').map(r => r[at('InstrumentId')]);
+}
 
 function stop() {
   ScriptApp.getProjectTriggers().forEach(t => { if (t.getHandlerFunction() === 'run') ScriptApp.deleteTrigger(t); });
@@ -29,8 +55,7 @@ function begin_(maxCompanies, maxMonths) {
   }
   const list = work.getDataRange().getValues();
   write_(book.getSheetByName('companies'), 1, list);
-  const at = n => list[0].indexOf(n);
-  const ids = list.slice(1).filter(r => COUNTRIES.includes(r[at('Country')]) && r[at('Instrument')] === 'Aktier').map(r => r[at('InstrumentId')]).slice(0, maxCompanies);
+  const ids = companies_(list, COUNTRIES).slice(0, maxCompanies);
   const jobs = [];
   ids.forEach(i => jobs.push(['R12', i, 0], ['Year', i, 0]));
   months_().slice(0, maxMonths).forEach(d => jobs.push(['price', d, 0]));

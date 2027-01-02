@@ -20,7 +20,7 @@ let pending = [];
 const sheets = {}, item = ['Helår', 'Omsättning', 'Rapport Datum', 'InstrumentId'];
 function answer(f) {
   calls[f] = (calls[f] || 0) + 1;
-  if (f === '=BD_INSTRUMENTS()') return [['InstrumentId', 'Name', 'Country', 'Instrument'], ...Array.from({ length: 60 }, (_, i) => [i + 1, 'S' + i, i % 3 ? 'Sverige' : 'Norge', i % 10 === 4 ? 'Pref' : 'Aktier'])];
+  if (f === '=BD_INSTRUMENTS()') return [['InstrumentId', 'Name', 'Country', 'Instrument'], ...Array.from({ length: 150 }, (_, i) => [i + 1, 'S' + i, i % 3 ? 'Sverige' : 'Norge', i % 10 === 4 ? 'Pref' : 'Aktier'])];
   let m = f.match(/REPORT_(\w+)\((\d+)\)/);
   if (m) {
     if (m[2] === '3') return [['#ERROR!']];
@@ -55,3 +55,16 @@ assert.strictEqual(months.length, 241); assert(days.includes('2018-12-28') && da
 assert.deepStrictEqual(rows('problems').map(r => r.slice(0, 2).join()).sort(), ['R12,3', 'Year,3']);
 assert.strictEqual(triggers.length, 0);
 console.log('ok', runs, 'runs,', rep.length - 1, 'reports,', rows('prices').length - 1, 'prices,', sheets.status.c['1,1']);
+
+// Denmark, Finland and Norway are added afterwards
+const before = { reports: rows('reports'), prices: rows('prices'), companies: rows('companies') };
+slow = 30; box.addNordic(); runs = 1;
+assert(!done() && triggers.length === 1, 'should need several runs');
+clock += 600000; box.addNordic();  // pressed twice by mistake
+while (!done()) { clock += 600000; box.run(); assert(++runs < 200); }
+const more = rows('reports'), north = before.companies.slice(1).filter(r => r[2] === 'Norge' && r[3] === 'Aktier').map(r => r[0]);
+assert.deepStrictEqual(more.slice(0, before.reports.length), before.reports); assert.deepStrictEqual(rows('prices'), before.prices); assert.deepStrictEqual(rows('companies'), before.companies);
+for (const i of north) for (const [t, n] of [['R12', 40], ['Year', 15]]) assert.strictEqual(more.filter(r => r[0] === t && r[5] === i).length, n, `${t} ${i}`);
+assert.strictEqual(more.length, before.reports.length + north.length * 55); assert.strictEqual(triggers.length, 0);
+const rest = sheets.reports; sheets.reports = new Sheet(); assert.throws(() => box.addNordic(), /Nothing was changed/); sheets.reports = rest;
+console.log('ok added', north.length, 'companies in', runs, 'runs');
