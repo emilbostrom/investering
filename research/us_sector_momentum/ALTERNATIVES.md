@@ -215,3 +215,20 @@ Every 10-year period starting after March 2009 favoured the S&P 500 over the rot
 
 With the ETFs that can be bought (2013–2026): 0% index 12.0% / 11.2% / −21%, 50% index 15.2% / 11.7% / −25%, 100% index 18.2% / 13.6% / −30%. Older US funds fill in before some of the ETFs started.
 At 0.25% per trade the rotation alone returned 12.4% for 1997–2026 and 12.7% for 2013–2026.
+
+## The full plan with 20% in the S&P 500
+
+`python alt_plan_index.py DIR FRENCH`. SEK, 0.40% per trade, back to target each March, average of ten start days, April 1997 to October 2026.
+European momentum and value portfolios less 2 points a year stand in for the Swedish share lists, so the two share parts are an approximation.
+
+| S&P 500 / rotation / momentum / value | Return | Volatility | Worst fall | 1997–2012 | 2013–2026 | Oct 2007 – Mar 2009 |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 / 70 / 15 / 15 (today) | 12.3% | 11.4% | −29% | 11.6% | 13.1% | −3% |
+| 10 / 60 / 15 / 15 | 12.2% | 11.3% | −29% | 11.0% | 13.6% | −8% |
+| 20 / 50 / 15 / 15 | 12.2% | 11.4% | −30% | 10.4% | 14.2% | −14% |
+| 30 / 40 / 15 / 15 | 12.1% | 11.6% | −31% | 9.7% | 14.8% | −19% |
+| 20 / 56 / 12 / 12 | 12.2% | 11.4% | −29% | 10.4% | 14.1% | −10% |
+| 20 / 70 / 5 / 5 | 12.1% | 11.6% | −28% | 10.5% | 13.9% | −1% |
+| S&P 500 only | 10.9% | 14.7% | −52% | 4.9% | 18.2% | −37% |
+
+If the rotation earns 2 points a year less than tested, 20 / 50 / 15 / 15 returns 11.1% and today's plan 10.8%.
